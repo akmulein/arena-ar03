@@ -3,11 +3,12 @@
 import importlib.util
 import json
 import os
+import platform
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
-from contextlib import closing
 from pathlib import Path
 
 import httpx
@@ -22,9 +23,9 @@ MODELS = (
     ),
     ("SLANet_plus", "PaddlePaddle/SLANet_plus", "bae6e5f8c3c4e7da0c0b7639fdf3228fe76184e2"),
     (
-        "PP-OCRv6_small_rec",
-        "PaddlePaddle/PP-OCRv6_small_rec",
-        "bd619643acac4b9650c040234da8d944476ee3f1",
+        "PP-OCRv6_tiny_rec",
+        "PaddlePaddle/PP-OCRv6_tiny_rec",
+        "0736086f72f666350ebcdc0c3a504eeac89cdfad",
     ),
 )
 
@@ -44,58 +45,55 @@ def exporter():
 
 
 def prepare_data(resources):
-    """Reuse original preparation and selection; reject a different frozen selection."""
+    """Reuse the complete frozen dataset; rebuilding is a separate operator action."""
     os.environ["AR03_RESOURCES"] = str(resources)
     sys.path[:0] = [str(CASE), str(CASE / "ways/baseline/runtime")]
-    import cv2
+    from dataset import prepare, storage
+    from dataset.config import PROCESSING_VERSION, SPLITS
 
-    from dataset import annotations, download, prepare, storage, subsets
-
-    cv2.setNumThreads(1)
     root = resources / "data"
-    root.mkdir(exist_ok=True)
-    for key in download.ARCHIVES:
-        download.download_archive(key, root)
-    if not prepare.dataset_is_complete(root, 42):
-        with closing(annotations.index_pdf(root)) as database:
-            for split in subsets.SIZES:
-                prepare.prepare(split, database, 42, root)
-    recipe = json.loads((CASE / "dataset/selection.json").read_text())
     directory = root / "subsets"
-    for split, size in subsets.SIZES.items():
+    exported = root / "arena"
+    required = (
+        f"prepared {PROCESSING_VERSION} dataset "
+        f"({SPLITS['train']} train / {SPLITS['public']} public / {SPLITS['private']} private) "
+        "is required; rebuild and activate it as the operator before bootstrapping"
+    )
+    expected_selection = CASE / "dataset/selection.json"
+    selection = root / "selection.json"
+    if not selection.exists():
+        selection = expected_selection
+    audit = directory / "arena-subsets-audit.json"
+    train = exported / f"train-{SPLITS['train']}.jsonl"
+    manifests = [
+        path
+        for split, size in SPLITS.items()
+        for path in (root / split / "manifest.jsonl", directory / f"{split}-{size}.jsonl")
+    ]
+    required_files = [selection, audit, train, *manifests]
+    if not all(path.is_file() for path in required_files):
+        raise ValueError(required)
+    recipe = json.loads(selection.read_text())
+    expected = json.loads(expected_selection.read_text())
+    if (
+        recipe.get("processing_version") != PROCESSING_VERSION
+        or expected.get("processing_version") != PROCESSING_VERSION
+        or json.loads(audit.read_text()).get("processing_version") != PROCESSING_VERSION
+        or not prepare.dataset_is_complete(root, 42)
+    ):
+        raise ValueError(required)
+    for split, size in SPLITS.items():
         frozen = recipe[split]
+        if frozen["manifest_sha256"] != expected[split]["manifest_sha256"]:
+            raise ValueError("prepared subset differs from the repository frozen selection")
         if storage.sha256_file(root / split / "manifest.jsonl") != frozen["source_manifest_sha256"]:
             raise ValueError("prepared source population differs from the frozen selection")
         manifest = directory / f"{split}-{size}.jsonl"
-        if not manifest.exists():
-            subsets.write_subset(root, split, size, 42, directory, frozen["max_pages_per_document"])
         if storage.sha256_file(manifest) != frozen["manifest_sha256"]:
-            raise ValueError("restored subset differs from the frozen selection")
-    audit = directory / "arena-subsets-audit.json"
-    if not audit.exists():
-        shutil.copyfile(CASE / "dataset/audit-record.json", audit)
+            raise ValueError("prepared subset differs from the frozen selection")
     data_export = exporter()
-    for split, size in subsets.SIZES.items():
+    for split, size in SPLITS.items():
         data_export.existing_audit(audit, directory / f"{split}-{size}.jsonl", split)
-    exported = root / "arena"
-    exported.mkdir(exist_ok=True)
-    if not (exported / "train-500.jsonl").exists():
-        with tempfile.TemporaryDirectory(dir=resources) as temporary:
-            destination = Path(temporary) / "train-500.jsonl"
-            data_export.export_dataset(
-                root=root,
-                manifest=directory / "train-500.jsonl",
-                split="train",
-                output=destination,
-                audit=audit,
-            )
-            destination.replace(exported / "train-500.jsonl")
-    identifiers = CASE / "dataset/pilot-train-ids.json"
-    target = exported / "evaluation-ids.json"
-    if target.exists() and json.loads(target.read_text()) != json.loads(identifiers.read_text()):
-        raise ValueError("existing pilot selection differs; refusing to replace it")
-    if not target.exists():
-        shutil.copyfile(identifiers, target)
 
 
 def download_file(url, destination):
@@ -114,6 +112,45 @@ def download_file(url, destination):
         temporary.replace(destination)
     finally:
         temporary.unlink(missing_ok=True)
+
+
+def dataset_release_url():
+    """A clone uses its own repository's fixed, public dataset release."""
+    try:
+        remote = subprocess.check_output(
+            ["git", "-C", str(ARENA), "config", "--get", "remote.origin.url"],
+            text=True, stderr=subprocess.DEVNULL,
+        ).strip()
+    except subprocess.CalledProcessError:
+        remote = ""
+    match = re.fullmatch(r"(?:https://github\.com/|git@github\.com:)([\w.-]+/[\w.-]+)/?", remote)
+    if not match:
+        raise ValueError("use --dataset-url or --dataset-archive for the frozen 400-page release")
+    repository = match[1].rstrip("/").removesuffix(".git")
+    return (f"https://github.com/{repository}/releases/download/ar03-dataset-v2/"
+            "ar03-data-100-100-200-v2.tar.gz")
+
+
+def install_prepared_data(args, resources):
+    if (resources / "data").exists():
+        return
+    sys.path[:0] = [str(CASE), str(CASE / "ways/baseline/runtime")]
+    from dataset.bundle import install_dataset
+
+    archive = getattr(args, "dataset_archive", None)
+    if archive is None:
+        url = getattr(args, "dataset_url", None) or dataset_release_url()
+        archive = resources / "downloads/ar03-data-100-100-200-v2.tar.gz"
+        download_file(url, archive)
+    install_dataset(archive, resources / "data", expected_selection=CASE / "dataset/selection.json")
+
+
+def native_architecture():
+    architecture = {"aarch64": "arm64", "arm64": "arm64",
+                    "x86_64": "amd64", "amd64": "amd64"}.get(platform.machine().lower())
+    if architecture is None:
+        raise ValueError("AR-03 requires an ARM64 or AMD64 host")
+    return architecture
 
 
 def prepare_models(resources):
@@ -148,16 +185,16 @@ def inspect_image(reference):
     if result.returncode:
         return None
     record = json.loads(result.stdout)[0]
-    if record["Os"] != "linux" or record["Architecture"] != "arm64":
-        raise ValueError("the fixed AR-03 image configuration requires Linux ARM64")
+    if record["Os"] != "linux" or record["Architecture"] != native_architecture():
+        raise ValueError("AR-03 images must use native Linux ARM64 or AMD64")
     return record["Id"]
 
 
 def prepare_research_python(compose, environment, resources):
-    """Install only NumPy into the existing writable researcher volume, offline."""
+    """Install only NumPy into the researcher workspace, offline."""
     execute = compose + ["exec", "-T", "--user", "10001:10001", "researcher"]
     probe = (
-        "import sys; sys.path.insert(0,'/codex/research-packages'); "
+        "import sys; sys.path.insert(0,'/workspace/.research-packages'); "
         "import numpy; assert numpy.__version__=='2.3.5'"
     )
     present = subprocess.run(
@@ -173,13 +210,16 @@ def prepare_research_python(compose, environment, resources):
     wheel = next(
         row
         for row in metadata.json()["urls"]
-        if "-cp313-cp313-manylinux" in row["filename"] and row["filename"].endswith("aarch64.whl")
+        if "-cp313-cp313-manylinux" in row["filename"]
+        and row["filename"].endswith(
+            "aarch64.whl" if native_architecture() == "arm64" else "x86_64.whl"
+        )
     )
     cached = resources / "research-wheels" / wheel["filename"]
     download_file(wheel["url"], cached)
     writer = (
         "import sys; from pathlib import Path; "
-        "p=Path('/codex/research-wheels')/sys.argv[1]; "
+        "p=Path('/workspace/.research-wheels')/sys.argv[1]; "
         "p.parent.mkdir(parents=True,exist_ok=True); p.write_bytes(sys.stdin.buffer.read())"
     )
     with cached.open("rb") as stream:
@@ -201,8 +241,8 @@ def prepare_research_python(compose, environment, resources):
             "--no-cache-dir",
             "--no-compile",
             "--target",
-            "/codex/research-packages",
-            "/codex/research-wheels/" + wheel["filename"],
+            "/workspace/.research-packages",
+            "/workspace/.research-wheels/" + wheel["filename"],
         ],
         env=environment,
         check=True,
@@ -213,24 +253,25 @@ def prepare_images(resources):
     from security import PINS
 
     sys.path.insert(0, str(CASE))
-    from train import configure_local_docker
+    from operatorctl import configure_docker
 
-    configure_local_docker(resources / "build")
+    configure_docker(resources / "build")
     path = resources / "images.json"
     images = json.loads(path.read_text()) if path.exists() else dict(PINS)
+    architecture = native_architecture()
     for name, dockerfile in (
         ("researcher", "deploy/container.Dockerfile"),
         ("runner", "harness/Dockerfile"),
     ):
         installed = inspect_image(images[name])
         if installed is None:
-            tag = f"arena-ar03-{name}:arm64-reproduced"
+            tag = f"arena-ar03-{name}:{architecture}-reproduced"
             subprocess.run(
                 [
                     "docker",
                     "build",
                     "--platform",
-                    "linux/arm64",
+                    "linux/" + architecture,
                     "-t",
                     tag,
                     "-f",
@@ -249,12 +290,102 @@ def prepare_images(resources):
     temporary.replace(path)
 
 
+def prepare_researcher(resources):
+    """Install Arena's pinned Hermes client outside the repository and workspaces."""
+    from integrations.hermes.runtime import REVISION
+    from operatorctl import service_environment
+
+    source = resources / "researcher-runtime/hermes"
+    environment = service_environment()
+    if not source.exists():
+        source.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
+        subprocess.run(
+            [
+                "git",
+                "clone",
+                "--no-checkout",
+                "--filter=blob:none",
+                "https://github.com/NousResearch/hermes-agent.git",
+                str(source),
+            ],
+            env=environment,
+            check=True,
+        )
+        subprocess.run(
+            ["git", "-C", str(source), "fetch", "--depth", "1", "origin", REVISION],
+            env=environment,
+            check=True,
+        )
+        subprocess.run(
+            ["git", "-C", str(source), "checkout", "--detach", REVISION],
+            env=environment,
+            check=True,
+        )
+    installed = subprocess.check_output(
+        ["git", "-C", str(source), "rev-parse", "HEAD"], env=environment, text=True
+    ).strip()
+    if installed != REVISION:
+        raise ValueError("researcher runtime revision differs from Arena's pinned Hermes")
+    subprocess.run(
+        [
+            "uv",
+            "sync",
+            "--frozen",
+            "--python",
+            "3.14",
+            "--no-dev",
+            "--extra",
+            "ddgs",
+            "--project",
+            str(source),
+        ],
+        env=environment,
+        check=True,
+    )
+
+    # Match the stock Hermes image: Hermes dependencies take precedence, with
+    # Arena's frozen environment supplying missing packages on the same Python.
+    arena_environment = resources / "researcher-runtime/arena-venv"
+    subprocess.run(
+        ["uv", "sync", "--frozen", "--python", "3.14", "--no-dev", "--project", str(ARENA)],
+        env={**environment, "UV_PROJECT_ENVIRONMENT": str(arena_environment)},
+        check=True,
+    )
+    dependencies = subprocess.check_output(
+        [
+            str(arena_environment / "bin/python"),
+            "-c",
+            "import site; print(site.getsitepackages()[0])",
+        ],
+        env=environment,
+        text=True,
+    ).strip()
+    subprocess.run(
+        [
+            str(source / ".venv/bin/python"),
+            "-c",
+            "import site,sys; from pathlib import Path; "
+            "Path(site.getsitepackages()[0], 'arena.pth').write_text(sys.argv[1]+chr(10))",
+            dependencies,
+        ],
+        env=environment,
+        check=True,
+    )
+
+
 def bootstrap(args):
     resources = external_resources(args.resources)
     resources.mkdir(parents=True, exist_ok=True, mode=0o700)
-    steps = {"data": prepare_data, "models": prepare_models, "images": prepare_images}
+    steps = {
+        "data": prepare_data,
+        "models": prepare_models,
+        "images": prepare_images,
+        "researcher": prepare_researcher,
+    }
     selected = list(steps) if args.step == "all" else [args.step]
     for step in selected:
         print(f"Preparing operator resources: {step}", file=sys.stderr, flush=True)
+        if step == "data":
+            install_prepared_data(args, resources)
         steps[step](resources)
     print(json.dumps({"prepared_steps": selected, "campaign_started": False}))

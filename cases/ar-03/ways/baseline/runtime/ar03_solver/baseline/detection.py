@@ -1,43 +1,41 @@
-import os
+import time
 from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
 
+from ar03_solver.runtime import CPU_THREADS
+
+
+MODEL_PATH = Path(
+    "/assets/models/DocLayout-YOLO/doclayout_yolo_docstructbench_imgsz1024.pt"
+)
+
 
 @lru_cache(maxsize=1)
 def table_detector():
+    if not MODEL_PATH.is_file():
+        raise FileNotFoundError(f"YOLO weights not found: {MODEL_PATH}")
+
+    import torch
     from doclayout_yolo import YOLOv10
 
-    default_path = (
-        Path(__file__).resolve().parents[1]
-        / "models/DocLayout-YOLO"
-        / "doclayout_yolo_docstructbench_imgsz1024.pt"
-    )
-
-    model_path = Path(
-        os.environ.get(
-            "AR03_TABLE_MODEL_PATH",
-            str(default_path),
-        )
-    ).expanduser()
-
-    if not model_path.is_file():
-        raise FileNotFoundError(
-            f"YOLO weights not found: {model_path}"
-        )
-
-    return YOLOv10(str(model_path))
+    torch.set_num_threads(CPU_THREADS)
+    return YOLOv10(str(MODEL_PATH))
 
 
-def detect(image):
+def detect(image, *, timings=None):
     """Detect tables in deskewed BGR image."""
 
-    result = table_detector().predict(
+    started = time.perf_counter()
+    model = table_detector()
+    if timings is not None:
+        timings["yolo_load"] += time.perf_counter() - started
+    result = model.predict(
         image,
         imgsz=1024,
         conf=0.25,
-        device=os.environ.get("AR03_DETECTOR_DEVICE", "cpu"),
+        device="cpu",
         verbose=False,
     )[0]
 

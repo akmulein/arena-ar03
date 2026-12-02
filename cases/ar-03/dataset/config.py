@@ -9,31 +9,14 @@ RESOURCES = Path(
     os.environ.get("AR03_RESOURCES", str(REPOSITORY.parent / f"{REPOSITORY.name}-operator"))
 )
 ROOT = RESOURCES / "data"
-REPORTS_DIR = RESOURCES / "reports"
-METADATA_PATH = Path(__file__).resolve().with_name("dataset-files.json")
 
 REVISION = "35b1c097807e0b07ec5313879b85956b7b3890db"
-BASE = f"https://huggingface.co/datasets/bsmock/pubtables-1m/resolve/{REVISION}/"
 
 DEFAULT_SEED = 42
+PROCESSING_VERSION = "ar03-geometry-lossless-v2"
+IMAGE_SUFFIX = ".webp"
+SCALE_MIN = 0.825
+SCALE_MAX = 1.0
 
-# Local split -> (upstream image archive suffix, number of pages).
-SPLITS = {
-    "train": ("Train_Part1", 15_998),
-    "public": ("Val", 2_000),
-    "private": ("Test", 2_000),
-}
+SPLITS = {"train": 100, "public": 100, "private": 200}
 OFFICIAL_SPLITS = {"train": "train", "public": "val", "private": "test"}
-
-# These pages exceed the Arena input size limit.
-EXCLUDED_PAGES = frozenset({"PMC3287911_1", "PMC2727000_2"})
-
-# Archive key -> (local filename, upstream filename).
-ARCHIVES = {
-    "pdf": ("pdf.tar.gz", "PubTables-1M-PDF_Annotations.tar.gz"),
-    "filelists": ("filelists.tar.gz", "PubTables-1M-Detection_Filelists.tar.gz"),
-}
-
-MAX_DATA_BYTES = 118_000_000_000
-MIN_FREE_BYTES = 2_000_000_000
-MIN_PREPARE_FREE_BYTES = 10 * 1024**3

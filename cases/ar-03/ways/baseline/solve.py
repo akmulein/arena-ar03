@@ -7,12 +7,19 @@ import ctypes
 import json
 import os
 import sys
-import tempfile
+import time
 from pathlib import Path
 
 MAX_INPUT_CHARS = 500_000
 MAX_OUTPUT_BYTES = 1024 * 1024
+MAX_TASK_BYTES = 8 * 1024 * 1024
 RUNTIME = Path(__file__).resolve().parent / "runtime"
+sys.path.insert(0, str(RUNTIME))
+
+# Package initialization sets native CPU limits before importing NumPy/OpenCV.
+from ar03_solver.runtime import configure_cpu_threads  # noqa: E402
+
+configure_cpu_threads()
 
 
 def decode_input(value: str) -> bytes:
@@ -31,35 +38,38 @@ def decode_input(value: str) -> bytes:
 
 
 def solve_request(task: dict, *, solver=None) -> dict:
+    started = stage = time.perf_counter()
     encoded = decode_input(task["input"])
     if task.get("parameters", {}):
         raise ValueError("baseline has no candidate-controlled parameters")
-    device = os.environ.get("AR03_DETECTOR_DEVICE", "cpu")
-    if device not in ("cpu", "mps"):
-        raise ValueError("unsupported detector device")
+    timings = {"input_decode": time.perf_counter() - stage}
+    stage = time.perf_counter()
     import cv2
+    import numpy as np
 
     if solver is None:
-        sys.path.insert(0, str(RUNTIME))
         from ar03_solver.baseline.pipeline import solve
 
         solver = solve
-    with tempfile.TemporaryDirectory(prefix="ar03-page-") as directory:
-        image_path = Path(directory) / "page.jpg"
-        image_path.write_bytes(encoded)
-        image = cv2.imread(str(image_path))
+    timings["imports"] = time.perf_counter() - stage
+    stage = time.perf_counter()
+    image = cv2.imdecode(np.frombuffer(encoded, dtype=np.uint8), cv2.IMREAD_COLOR)
     if image is None:
         raise OSError("cannot decode input image")
+    timings["image_decode"] = time.perf_counter() - stage
     detections = []
     try:
-        prediction = solver(image, detections=detections)
+        prediction = solver(image, detections=detections, timings=timings)
         error = None
     except (RuntimeError, ValueError) as failure:
         prediction = {"tables": []}
         error = str(failure)
+    stage = time.perf_counter()
     answer = json.dumps({"prediction": prediction, "detections": detections, "error": error},
                         ensure_ascii=False, separators=(",", ":"), allow_nan=False)
-    result = {"answer": answer}
+    timings["serialize"] = time.perf_counter() - stage
+    timings["total"] = time.perf_counter() - started
+    result = {"answer": answer, "timings": timings}
     # Match the stock runner's final ASCII-escaped envelope, not only the inner JSON.
     if len(json.dumps(result).encode()) + 1 > MAX_OUTPUT_BYTES:
         raise ValueError("answer exceeds Arena stdout limit")
@@ -86,14 +96,40 @@ def diagnostics_to_stderr():
             os.close(saved)
 
 
-def main() -> None:
-    raw = sys.stdin.buffer.read(8 * 1024 * 1024 + 1)
-    if len(raw) > 8 * 1024 * 1024:
+def respond(raw, *, solver=None):
+    if len(raw) > MAX_TASK_BYTES:
         raise ValueError("task exceeds Arena stdin limit")
     task = json.loads(raw)
+    if not isinstance(task, dict):
+        raise ValueError("task must be a JSON object")
     with diagnostics_to_stderr():
-        result = solve_request(task)
-    print(json.dumps(result, ensure_ascii=False, separators=(",", ":"), allow_nan=False))
+        result = solve_request(task, solver=solver)
+    encoded = json.dumps(
+        result, ensure_ascii=False, separators=(",", ":"), allow_nan=False,
+    ).encode()
+    if len(encoded) + 1 > MAX_OUTPUT_BYTES:
+        raise ValueError("answer exceeds Arena stdout limit")
+    return encoded + b"\n"
+
+
+def serve(source, output, *, solver=None):
+    """Serve a bounded JSON request per line while retaining loaded models."""
+    while raw := source.readline(MAX_TASK_BYTES + 2):
+        if raw.endswith(b"\n"):
+            raw = raw[:-1]
+        output.write(respond(raw, solver=solver))
+        output.flush()
+
+
+def main() -> None:
+    if sys.argv[1:] == ["--serve"]:
+        serve(sys.stdin.buffer, sys.stdout.buffer)
+    elif sys.argv[1:]:
+        raise ValueError("only --serve is supported")
+    else:
+        raw = sys.stdin.buffer.read(MAX_TASK_BYTES + 1)
+        sys.stdout.buffer.write(respond(raw))
+        sys.stdout.buffer.flush()
 
 
 if __name__ == "__main__":

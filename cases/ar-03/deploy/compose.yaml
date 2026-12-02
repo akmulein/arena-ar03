@@ -22,15 +22,15 @@ services:
       HTTPS_PROXY: http://172.29.83.30:3128
       NO_PROXY: 172.29.83.20,127.0.0.1,localhost
       AR03_API: http://172.29.83.20:8080
-      CODEX_HOME: /codex
+      PYTHONPATH: /workspace/.research-packages:/opt/arena
       ARENA_SEARCH_JOURNAL: /search/search.sqlite3
       MLFLOW_TRACKING_URI: ""
     volumes: !override
       - ${AR03_OPERATOR_ROOT:?Set operator root}/research-workspace:/workspace
       - ${AR03_OPERATOR_ROOT}/search:/search:ro
       - ${AR03_OPERATOR_ROOT}/research-token:/run/secrets/submit-token:ro
-      - ${AR03_OPERATOR_ROOT}/private/data/train.jsonl:/workspace/cases/ar-03/_local/train-500.jsonl:ro
-      - codex-auth:/codex
+      - ${AR03_OPERATOR_ROOT}/private/data/train.jsonl:/workspace/cases/ar-03/_local/train.jsonl:ro
+      - ${AR03_OPERATOR_ROOT}/private/metric:/workspace/cases/ar-03/metric:ro
     mem_limit: 4g
     pids_limit: 256
     command: [sleep, infinity]
@@ -88,5 +88,3 @@ networks:
     ipam:
       config: [{subnet: 172.29.83.0/24}]
   outbound: {}
-volumes:
-  codex-auth: {}

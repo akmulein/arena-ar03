@@ -13,7 +13,7 @@ import threading
 import time
 from collections.abc import Callable, Sequence
 from concurrent.futures import Future, ThreadPoolExecutor
-from contextlib import ExitStack
+from contextlib import ExitStack, nullcontext
 from copy import deepcopy
 from dataclasses import dataclass
 from pathlib import Path
@@ -36,6 +36,7 @@ from evaluator.capacity import CapacityError, acquire_slot
 from evaluator.checkpoints import read_document, write_example, write_metadata
 from evaluator.client import pack_candidate, request
 from evaluator.contracts import Candidate, Example, StrictModel
+from evaluator.dataset_index import load_indexed_examples
 from evaluator.execution import make_runner, solver_metadata
 from evaluator.judge import ModelClient
 from evaluator.metric_package import load_metric, metric_package_provenance
@@ -66,14 +67,18 @@ class TrainSettings:
     dataset_id: str
     conditions_id: str
     tracking: bool = True
+    example_ids: tuple[str, ...] | None = None
+    dataset_index_path: Path | None = None
 
     @classmethod
     def from_env(cls) -> "TrainSettings":
         tracking = os.getenv("ARENA_TRAIN_TRACKING", "true") == "true"
-        return cls(Settings.from_env(), tracking=tracking, **{
-            name: os.environ["ARENA_" + name.upper()]
-            for name in ("campaign_id", "case_id", "dataset_id", "conditions_id")
-        })
+        return cls(
+            Settings.from_env(), tracking=tracking,
+            campaign_id=os.environ["ARENA_CAMPAIGN_ID"], case_id=os.environ["ARENA_CASE_ID"],
+            dataset_id=os.environ["ARENA_DATASET_ID"],
+            conditions_id=os.environ["ARENA_CONDITIONS_ID"],
+        )
 
 
 class TrainSubmission(StrictModel):
@@ -108,6 +113,8 @@ def _metrics(record: dict[str, Any]) -> dict[str, Any]:
             resources.append(record["preparation"]["resources"]["solver"])
         if role == "judge" and "resources" in record.get("aggregation", {}):
             resources.append(record["aggregation"]["resources"]["judge"])
+        if role in record.get("session_resources", {}):
+            resources.append(record["session_resources"][role])
         metrics[f"{role}_tokens"] = sum(item["usage"]["total_tokens"] for item in resources)
         metrics[f"{role}_seconds"] = sum(item["wall_seconds"] for item in resources)
         metrics[f"{role}_unreported_attempts"] = sum(
@@ -139,8 +146,15 @@ def create_app(
     complete: Callable[[list[dict[str, str]]], str] | None = None,
 ) -> FastAPI:
     settings = configuration.evaluation
-    examples = [Example.model_validate_json(line) for line in
-                settings.dataset_path.read_bytes().splitlines() if line.strip()]
+    if (configuration.example_ids is None) != (configuration.dataset_index_path is None):
+        raise ValueError("indexed train selection needs both example IDs and an index path")
+    if configuration.example_ids is not None and configuration.dataset_index_path is not None:
+        examples = load_indexed_examples(
+            settings.dataset_path, configuration.dataset_index_path, configuration.example_ids,
+        )
+    else:
+        examples = [Example.model_validate_json(line) for line in
+                    settings.dataset_path.read_bytes().splitlines() if line.strip()]
     by_id = {example.id: example for example in examples}
     if len(by_id) != len(examples) or any(not key.strip() for key in by_id):
         raise ValueError("train dataset must have unique nonblank IDs")
@@ -302,10 +316,16 @@ def create_app(
                     except BlockingIOError:
                         continue
                     if ("active_stage" not in record and not record.get("active_stages")
-                            and record.get("aggregation", {}).get("status") == "complete"):
+                            and record.get("aggregation", {}).get("status") == "complete"
+                            and record.get("evaluation_session_finalized", True)):
                         record.update(status="FINISHED", end_time_ns=time.time_ns())
                     else:
                         recover_active(record)
+                        if record.get("evaluation_session_finalized") is False:
+                            resource = record.setdefault("session_resources", {}).setdefault(
+                                "solver", {"usage": empty_usage(), "wall_seconds": 0.0},
+                            )
+                            resource["wall_seconds_complete"] = False
                         record.update(status="FAILED", error="interrupted",
                                       end_time_ns=time.time_ns())
                     record["metrics"] = _metrics(record)
@@ -435,7 +455,7 @@ def create_app(
                 }
                 publish(local, "solver")
                 try:
-                    solved = runner(candidate_dir, example.input)
+                    solved = evaluation_runner(candidate_dir, example.input)
                     if not isinstance(solved, SolveResult) or not isinstance(solved.answer, str):
                         raise ValueError("solver must return a measured answer")
                     row["answer"] = solved.answer
@@ -545,66 +565,82 @@ def create_app(
                     if slot is not None:
                         slot.close()
 
+        # Reusable workers belong to one evaluation; ordinary runners keep per-call execution.
+        session_factory = getattr(runner, "evaluation_session", None)
+        evaluation_runner = runner
+        if callable(session_factory):
+            record["evaluation_session_finalized"] = False
         try:
-            with ThreadPoolExecutor(max_workers=min(slots, len(record["example_ids"]))) as pool:
-                futures = [pool.submit(worker)
-                           for _ in range(min(slots, len(record["example_ids"])))]
-                errors = []
-                for future in futures:
-                    try:
-                        future.result()
-                    except Exception as error:
-                        errors.append(error)
-                if errors:
-                    raise errors[0]
-            model_access = MetricModelAccess(
-                settings.model, settings.runner_model_base_url, usage_dir,
-                settings.model_timeout, settings.retry_delay,
-            ) if uses_model else None
-            judge_usage = empty_usage()
-            started = time.time_ns()
-            aggregation: dict[str, Any] = {"status": "failed"}
-            record["aggregation"] = aggregation
-            record["active_stage"] = {"role": "aggregation", "start_time_ns": started}
-            persist(record, record_path)
-            aggregation_slot = None
-            try:
-                while True:
-                    try:
-                        aggregation_slot = acquire_slot(slot_dir, slots)
-                        break
-                    except CapacityError:
-                        stopped.wait(0.05)
-                score = aggregate_results(
-                    metric, record["examples"], model_access=model_access, usage=judge_usage,
-                )
-                aggregation.update(status="complete", score=score)
-                record["metrics"]["score"] = score
-            except CommandMetricError as error:
-                aggregation["diagnostics"] = error.diagnostics
-                raise
-            finally:
-                if aggregation_slot is not None:
-                    aggregation_slot.close()
-                run_ids = getattr(model_access, "run_ids", [])
-                aggregation["resources"] = {"judge": {
-                    "usage": judge_usage,
-                    "wall_seconds": (time.time_ns() - started) / 1e9,
-                    "usage_complete": aggregation.get("diagnostics", {}).get(
-                        "model_usage_complete", True,
-                    ), "run_ids": run_ids,
-                }}
-                collect_calls(record, run_ids, "judge")
-                _call(record, "aggregation", started, record["example_ids"], aggregation,
-                      failed=aggregation["status"] != "complete")
-                record.pop("active_stage", None)
+            session: Any = session_factory() if callable(session_factory) else nullcontext(runner)
+            with session as evaluation_runner:
+                with ThreadPoolExecutor(max_workers=min(slots, len(record["example_ids"]))) as pool:
+                    futures = [pool.submit(worker)
+                               for _ in range(min(slots, len(record["example_ids"])))]
+                    errors = []
+                    for future in futures:
+                        try:
+                            future.result()
+                        except Exception as error:
+                            errors.append(error)
+                    if errors:
+                        raise errors[0]
+                model_access = MetricModelAccess(
+                    settings.model, settings.runner_model_base_url, usage_dir,
+                    settings.model_timeout, settings.retry_delay,
+                ) if uses_model else None
+                judge_usage = empty_usage()
+                started = time.time_ns()
+                aggregation: dict[str, Any] = {"status": "failed"}
+                record["aggregation"] = aggregation
+                record["active_stage"] = {"role": "aggregation", "start_time_ns": started}
                 persist(record, record_path)
+                aggregation_slot = None
+                try:
+                    while True:
+                        try:
+                            aggregation_slot = acquire_slot(slot_dir, slots)
+                            break
+                        except CapacityError:
+                            stopped.wait(0.05)
+                    score = aggregate_results(
+                        metric, record["examples"], model_access=model_access, usage=judge_usage,
+                    )
+                    aggregation.update(status="complete", score=score)
+                    record["metrics"]["score"] = score
+                except CommandMetricError as error:
+                    aggregation["diagnostics"] = error.diagnostics
+                    raise
+                finally:
+                    if aggregation_slot is not None:
+                        aggregation_slot.close()
+                    run_ids = getattr(model_access, "run_ids", [])
+                    aggregation["resources"] = {"judge": {
+                        "usage": judge_usage,
+                        "wall_seconds": (time.time_ns() - started) / 1e9,
+                        "usage_complete": aggregation.get("diagnostics", {}).get(
+                            "model_usage_complete", True,
+                        ), "run_ids": run_ids,
+                    }}
+                    collect_calls(record, run_ids, "judge")
+                    _call(record, "aggregation", started, record["example_ids"], aggregation,
+                          failed=aggregation["status"] != "complete")
+                    record.pop("active_stage", None)
+                    persist(record, record_path)
             record["status"] = "FINISHED"
         except Exception as error:
             record.update(status="FAILED", error={
                 "type": type(error).__name__, "message": str(error)[:2000],
             })
         finally:
+            if callable(session_factory):
+                record["evaluation_session_finalized"] = getattr(
+                    evaluation_runner, "evaluation_finalized", False,
+                )
+                record["session_resources"] = getattr(evaluation_runner, "evaluation_resources", {})
+                if record["status"] == "RUNNING":
+                    record.update(status="FAILED", error={
+                        "type": "InterruptedEvaluation", "message": "evaluation interrupted",
+                    })
             record.pop("active_stage", None)
             record.pop("active_stages", None)
             record["end_time_ns"] = time.time_ns()

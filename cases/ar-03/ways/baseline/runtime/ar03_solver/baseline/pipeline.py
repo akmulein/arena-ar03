@@ -1,3 +1,5 @@
+import time
+
 import cv2
 
 from ar03_solver.baseline.detection import detect
@@ -8,13 +10,24 @@ from ar03_solver.common.geometry import transform_box
 from ar03_solver.common.schema import validate
 
 
-def solve(image, *, detections=None):
-    """Recognize tables in a document image."""
+def solve(image, *, detections=None, timings=None):
+    """Recognize detected tables in a document image."""
 
+    if timings is None:
+        timings = {}
+    timings.update(dict.fromkeys((
+        "preprocess", "yolo", "slanet", "ocr", "postprocess",
+        "yolo_load", "slanet_load", "ocr_load",
+    ), 0.0))
+    started = time.perf_counter()
     cv2.setNumThreads(1)
 
+    stage = time.perf_counter()
     deskewed, inverse = preprocess(image)
-    boxes = detect(deskewed)
+    timings["preprocess"] = time.perf_counter() - stage
+    stage = time.perf_counter()
+    boxes = detect(deskewed, timings=timings)
+    timings["yolo"] = time.perf_counter() - stage
 
     tables = []
     height, width = image.shape[:2]
@@ -26,12 +39,16 @@ def solve(image, *, detections=None):
         )
 
     for box in boxes:
-        table = recover(box, deskewed)
+        stage = time.perf_counter()
+        table = recover(box, deskewed, timings=timings)
+        timings["slanet"] += time.perf_counter() - stage
 
         if table is None:
             continue
 
-        recognize(deskewed, table)
+        stage = time.perf_counter()
+        recognize(deskewed, table, timings=timings)
+        timings["ocr"] += time.perf_counter() - stage
 
         table["bbox"] = transform_box(
             table["bbox"],
@@ -50,4 +67,10 @@ def solve(image, *, detections=None):
 
         tables.append(table)
 
-    return validate({"tables": tables})
+    result = validate({"tables": tables})
+    timings["postprocess"] = time.perf_counter() - started - sum(
+        timings[name] for name in ("preprocess", "yolo", "slanet", "ocr")
+    )
+    for name in ("yolo", "slanet", "ocr"):
+        timings[name] -= timings[name + "_load"]
+    return result

@@ -29,25 +29,19 @@ def aggregate_payload(payload):
     seen = set()
     for report in reports:
         example_id = report["example_id"]
-
         if not isinstance(example_id, str) or not example_id or example_id in seen:
             raise ValueError("AR-03 aggregation requires unique example IDs")
-        
         if report.get("failure"):
             raise ValueError("AR-03 aggregation cannot omit a failed page")
-        
         seen.add(example_id)
         statistics = report["statistics"]
         quality = statistics["quality"]
         counters = statistics["counters"]
         recognition_error = statistics["recognition_error"]
-
         if type(recognition_error) is not bool:
             raise ValueError("AR-03 recognition_error must be a boolean")
-        
         if report.get("score") != quality["teds"]:
             raise ValueError("AR-03 report score differs from page TEDS")
-        
         results.append({
             **{key: quality[key] for key in QUALITY_FIELDS},
             **{key: counters[key] for key in COUNTER_FIELDS},
@@ -57,12 +51,10 @@ def aggregate_payload(payload):
             # This placeholder satisfies source summarize; its timing fields are omitted.
             "seconds": 0.0,
         })
-
     summary = summarize(
         results, fingerprint="arena-command-metric", split="arena",
         population_pages=len(results), sampling="complete supplied set",
     )
-
     return {
         "score": summary["teds"],
         "statistics": {key: summary[key] for key in SUMMARY_FIELDS},
@@ -75,7 +67,6 @@ def main():
         json.dump(result, sys.stdout, ensure_ascii=False, allow_nan=False, separators=(",", ":"))
         sys.stdout.write("\n")
         return 0
-    
     except Exception as error:
         sys.stderr.write(f"AR-03 aggregation failed ({type(error).__name__})\n")
         return 1

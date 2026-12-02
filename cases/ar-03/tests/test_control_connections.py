@@ -1,6 +1,7 @@
 """New operator/research API connections only; synthetic data and no models."""
 
 import base64
+import importlib
 import importlib.util
 import json
 import sys
@@ -26,7 +27,8 @@ CASE = Path(__file__).resolve().parents[1]
 
 
 @pytest.fixture
-def control():
+def control(monkeypatch):
+    monkeypatch.syspath_prepend(str(CASE / "deploy"))
     spec = importlib.util.spec_from_file_location("ar03_control", CASE / "deploy/control.py")
     control = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(control)
@@ -156,7 +158,7 @@ def evaluator_clients(operator_root, private, datasets, metric, journal):
                 token=split + "-token",
                 runner_image="unused-synthetic",
                 uses_model=False,
-                release_id="wire-v1",
+                release_id=f"wire-v1-{split}-{'warm' if split == 'train' else 'cold'}-v1",
                 finalists=1,
                 output_count=1,
                 split="public" if split == "public" else "private",
@@ -167,7 +169,7 @@ def evaluator_clients(operator_root, private, datasets, metric, journal):
             app = (
                 train_app(
                     TrainSettings(
-                        settings, "wire", "ar-03", "synthetic", "wire-v1", tracking=False
+                        settings, "wire", "ar-03", "synthetic", settings.release_id, tracking=False
                     ),
                     solve=fake_solve,
                 )
@@ -182,16 +184,37 @@ def evaluator_clients(operator_root, private, datasets, metric, journal):
 def api(
     control, evaluator_clients, operator_root, private, datasets, journal, proposal, monkeypatch
 ):
+    monkeypatch.syspath_prepend(str(CASE / "deploy"))
+    security = importlib.import_module("security")
+    deployment = {"fingerprint": "synthetic-deployment"}
+    monkeypatch.setattr(
+        security.SafetyGate, "snapshot",
+        lambda self, **kwargs: (deployment["fingerprint"], {}),
+    )
+    monkeypatch.setattr(security, "owned_runners", lambda root: [])
+
+    def approve(authorized=True):
+        state = {
+            "startup_fingerprint": security.startup_fingerprint(operator_root),
+            "fingerprint": deployment["fingerprint"], "authorized": authorized,
+        }
+        if authorized:
+            state["source_ref"] = "synthetic operator authorization"
+        security.atomic_json(private / "security/admission.json", state)
+
     constructor = httpx.Client
 
     def forward(request):
         split = request.url.host.split(".")[0]
-        return evaluator_clients[split].request(
+        response = evaluator_clients[split].request(
             request.method,
             request.url.raw_path.decode(),
             content=request.content,
             headers=request.headers,
         )
+        if request.method == "GET" and deployment.pop("revoke_result", False):
+            security.SafetyGate(operator_root).revoke()
+        return response
 
     def connection(**kwargs):
         return constructor(transport=httpx.MockTransport(forward), **kwargs)
@@ -207,12 +230,14 @@ def api(
             "private": private,
             "datasets": datasets,
             "journal": journal,
+            "approve": approve,
+            "deployment": deployment,
         }
 
 
 @pytest.fixture
 def registered(api):
-    (api["private"] / "authorized.json").write_text('{"synthetic_check":true}')
+    api["approve"]()
     response = api["broker"].post("/propose", headers=api["headers"], json=api["proposal"])
     assert response.status_code == 200, response.text
     api["candidate_id"] = response.json()["candidate_id"]
@@ -319,7 +344,7 @@ def test_human_stop_preserves_finalization(registered):
         json={"reason": "synthetic stop", "source_ref": "synthetic human instruction"},
     )
     assert response.status_code == 200, response.text
-    assert not (api["private"] / "authorized.json").exists()
+    assert not json.loads((api["private"] / "security/admission.json").read_text())["authorized"]
     result = finalize(api)
     assert result.status_code == 200 and set(result.json()) == {"status"}
 
@@ -334,7 +359,7 @@ def save_visualizations(api):
     spec.loader.exec_module(artifacts)
     source_config = {
         "output_root": str(private / "visualizations"),
-        "metric_runtime": str(CASE / "campaigns/campaign-01/metric/runtime"),
+        "metric_runtime": str(CASE / "metric/runtime"),
         "sources": [
             {
                 "split": split,
@@ -358,3 +383,70 @@ def save_visualizations(api):
             / f"synthetic-{split}"
             / "evaluation.json"
         ).is_file()
+
+
+def test_infrastructure_change_blocks_results_until_operator_readmission(registered):
+    api = registered
+    evaluate(api, "train")
+    measurement = api["journal"].export()["measurements"][-1]["measurement_id"]
+    api["deployment"]["fingerprint"] = "restarted"
+    result_path = "/result/" + measurement
+    assert api["broker"].get(result_path, headers=api["headers"]).status_code == 423
+    assert api["broker"].get("/progress", headers=api["headers"]).status_code == 423
+    assert not (api["private"] / "security/admission.json").exists()
+    api["approve"](authorized=False)  # Full verification alone is not research admission.
+    assert api["broker"].get(result_path, headers=api["headers"]).status_code == 423
+    authorized = api["broker"].post(
+        "/admin/authorize", headers={"Authorization": "Bearer admin-token"},
+        json={"source_ref": "synthetic fresh operator admission"},
+    )
+    assert authorized.status_code == 200
+    assert api["broker"].get(result_path, headers=api["headers"]).status_code == 200
+
+
+def test_pause_keeps_finished_feedback_but_blocks_new_evaluation(registered):
+    api = registered
+    evaluate(api, "train")
+    measurement = api["journal"].export()["measurements"][-1]["measurement_id"]
+    paused = api["broker"].post("/admin/pause", headers={"Authorization": "Bearer admin-token"})
+    assert paused.status_code == 200
+    assert api["broker"].get("/result/" + measurement, headers=api["headers"]).status_code == 200
+    response = api["broker"].post(
+        "/evaluate", headers=api["headers"],
+        json={"candidate_id": api["candidate_id"], "split": "train"},
+    )
+    assert response.status_code == 423
+
+
+def test_revoke_during_result_fetch_requires_fresh_verification_and_admission(
+    registered, monkeypatch,
+):
+    api = registered
+    submitted = api["broker"].post(
+        "/evaluate", headers=api["headers"],
+        json={"candidate_id": api["candidate_id"], "split": "train"},
+    )
+    measurement = submitted.json()["measurement"]
+    api["deployment"]["revoke_result"] = True
+    result_path = "/result/" + measurement
+    response = api["broker"].get(result_path, headers=api["headers"])
+    assert response.status_code == 423
+    assert api["journal"].status()["running"] == [measurement]
+    assert api["journal"].export()["measurements"][-1].get("score") is None
+
+    security = importlib.import_module("security")
+
+    def verified(self):
+        api["approve"](authorized=False)
+        return {"passed": 1, "total": 1, "authorized": False}
+
+    monkeypatch.setattr(security.SafetyGate, "verify", verified)
+    admin = {"Authorization": "Bearer admin-token"}
+    # A terminal backend record can be reverified before research publication resumes.
+    assert api["broker"].post("/admin/verify", headers=admin).status_code == 200
+    assert api["broker"].get(result_path, headers=api["headers"]).status_code == 423
+    assert api["broker"].post(
+        "/admin/authorize", headers=admin, json={"source_ref": "synthetic fresh admission"},
+    ).status_code == 200
+    assert api["broker"].get(result_path, headers=api["headers"]).status_code == 200
+    assert api["journal"].status()["running"] == []

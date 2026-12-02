@@ -1,26 +1,30 @@
 {
-  "status": "review_required",
+  "status": "passed",
   "dataset_revision": "35b1c097807e0b07ec5313879b85956b7b3890db",
   "seed": 42,
+  "processing_version": "ar03-geometry-lossless-v2",
   "errors": [],
-  "provenance": "Permitted fields of the existing frozen arena-subsets-audit.json; not a new audit.",
+  "provenance": "Permitted aggregate fields of the one-time active subset integrity check; closed membership remains operator-only.",
   "splits": {
     "train": {
-      "manifest_sha256": "574567f88177cc323d197638c5a5537501304e04eb701c22a85124a438cb331d",
+      "manifest_sha256": "ae5a6c0cba7622d48eecfc8238eef8254d4356b18f3bc3eed0e5472bab209cdb",
       "subset": {
-        "pages": 500
+        "pages": 100,
+        "documents": 100
       }
     },
     "public": {
-      "manifest_sha256": "671c2e6ed71338e06558ff680e4b0b08a8fd1985b051e6a5ae9801796c5524b7",
+      "manifest_sha256": "bbf13cc50764fec9405317b447ab49b125a7e22dcc0a27f9e665f631bb715475",
       "subset": {
-        "pages": 200
+        "pages": 100,
+        "documents": 100
       }
     },
     "private": {
-      "manifest_sha256": "34490608bc9382b8a398658ed6043e197c5c07b98bc619c1362e78f8f700da49",
+      "manifest_sha256": "b197bd8ad524bfc07a78ed6baf662ab426600a68d8938ffa24712f8ad0ade496",
       "subset": {
-        "pages": 200
+        "pages": 200,
+        "documents": 199
       }
     }
   }

@@ -4,9 +4,12 @@ import base64
 import importlib.util
 import json
 import math
+import os
 import re
 import shutil
+import stat
 import tempfile
+from contextlib import ExitStack
 from pathlib import Path
 
 from evaluator.search import Journal
@@ -50,35 +53,110 @@ def permitted_history(history):
     return result
 
 
-def copy_sources(source, destination, *, markdown_only=False):
-    """Only explicit researcher source trees; never follow links or copy hidden state."""
-    if source.is_symlink() or not source.is_dir():
-        raise ValueError("publication source must be a regular source directory")
-    for path in sorted(source.rglob("*")):
-        relative = path.relative_to(source)
-        if any(
-            part in {".git", "__pycache__", ".pytest_cache", ".ruff_cache"}
-            for part in relative.parts
-        ):
-            continue
-        if path.is_symlink():
-            raise ValueError("publication source contains a symlink")
-        if path.is_dir():
-            continue
-        if not path.is_file() or path.suffix not in TEXT_FILES:
+def _open_directory(parent_fd, relative):
+    relative = Path(relative)
+    if relative.is_absolute() or ".." in relative.parts:
+        raise ValueError("publication source must stay inside the researcher workspace")
+    descriptor = os.dup(parent_fd)
+    try:
+        for part in relative.parts:
+            child = os.open(part, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW, dir_fd=descriptor)
+            os.close(descriptor)
+            descriptor = child
+        return descriptor
+    except OSError:
+        os.close(descriptor)
+        raise ValueError("publication source directory has a symlink or invalid parent") from None
+
+
+def _copy_source_file(source_fd, name, target):
+    descriptor = os.open(name, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK, dir_fd=source_fd)
+    try:
+        info = os.fstat(descriptor)
+        if not stat.S_ISREG(info.st_mode):
             raise ValueError("publication source contains a non-source file")
-        if any(
-            part.startswith(".") or "token" in part.lower() or "secret" in part.lower()
-            for part in relative.parts
-        ):
-            raise ValueError("publication source contains a restricted path")
-        if markdown_only and path.suffix != ".md":
-            raise ValueError("only Markdown research notes are published")
-        path.read_text(encoding="utf-8")
-        target = destination / relative
+        # Validation and copying use the same inode even if its name is replaced.
+        with os.fdopen(descriptor, "rb", closefd=False) as source:
+            contents = source.read()
         target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(path, target)
-        target.chmod(0o755 if path.stat().st_mode & 0o111 else 0o644)
+        target.write_bytes(contents)
+        target.chmod(0o755 if info.st_mode & 0o111 else 0o644)
+    finally:
+        os.close(descriptor)
+
+
+def _copy_directory(source_fd, destination, *, markdown_only=False):
+    for name in sorted(os.listdir(source_fd)):
+        if name in {".git", "__pycache__", ".pytest_cache", ".ruff_cache"}:
+            continue
+        info = os.stat(name, dir_fd=source_fd, follow_symlinks=False)
+        if stat.S_ISLNK(info.st_mode):
+            raise ValueError("publication source contains a symlink")
+        if name.startswith(".") or "token" in name.lower() or "secret" in name.lower():
+            raise ValueError("publication source contains a restricted path")
+        if stat.S_ISDIR(info.st_mode):
+            copy_sources(
+                name, destination / name, workspace_fd=source_fd, markdown_only=markdown_only,
+            )
+            continue
+        suffix = Path(name).suffix
+        if suffix not in TEXT_FILES:
+            raise ValueError("publication source contains a non-source file")
+        if markdown_only and suffix != ".md":
+            raise ValueError("only Markdown research notes are published")
+        _copy_source_file(source_fd, name, destination / name)
+
+
+def copy_sources(source, destination, *, workspace_fd, markdown_only=False):
+    """Copy only beneath a pinned workspace descriptor, without following any link."""
+    descriptor = _open_directory(workspace_fd, source)
+    try:
+        _copy_directory(descriptor, destination, markdown_only=markdown_only)
+    except OSError:
+        raise ValueError("publication source changed or contains an invalid file") from None
+    finally:
+        os.close(descriptor)
+
+
+def publish_workspace_sources(root, staged, skill):
+    workspace = root / "research-workspace/cases/ar-03"
+    with ExitStack() as opened:
+        descriptor = os.open(root, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
+        opened.callback(os.close, descriptor)
+        workspace_fd = _open_directory(descriptor, "research-workspace/cases/ar-03")
+        opened.callback(os.close, workspace_fd)
+        entries = set(os.listdir(workspace_fd))
+        if "ways" in entries:
+            copy_sources("ways", staged / "drafts", workspace_fd=workspace_fd)
+        if "campaigns" in entries:
+            campaigns_fd = _open_directory(workspace_fd, "campaigns")
+            opened.callback(os.close, campaigns_fd)
+            for name in sorted(os.listdir(campaigns_fd)):
+                info = os.stat(name, dir_fd=campaigns_fd, follow_symlinks=False)
+                if stat.S_ISLNK(info.st_mode):
+                    raise ValueError("publication source contains a symlink")
+                if not stat.S_ISDIR(info.st_mode):
+                    continue
+                campaign_fd = _open_directory(campaigns_fd, name)
+                try:
+                    if "board" in os.listdir(campaign_fd):
+                        copy_sources(
+                            "board", staged / "research" / name / "board",
+                            workspace_fd=campaign_fd, markdown_only=True,
+                        )
+                finally:
+                    os.close(campaign_fd)
+        if skill is not None:
+            skill = Path(skill)
+            if ".." in skill.parts:
+                raise ValueError("Skill must stay inside the permitted researcher workspace")
+            try:
+                relative = skill.absolute().relative_to(workspace)
+            except ValueError:
+                raise ValueError("Skill must stay inside the researcher workspace") from None
+            copy_sources(relative, staged / "skill", workspace_fd=workspace_fd)
+            if not (staged / "skill/SKILL.md").is_file():
+                raise ValueError("Skill must already exist in the permitted researcher workspace")
 
 
 def publication_secrets(root):
@@ -93,11 +171,9 @@ def publication_secrets(root):
 
 def check_publication(directory, secrets):
     for path in directory.rglob("*"):
-        if path.is_symlink():
-            raise ValueError("publication must not contain symlinks")
         if path.is_file():
             relative = path.relative_to(directory)
-            if path.suffix not in TEXT_FILES | {".svg"} or any(
+            if path.suffix not in TEXT_FILES | {".svg", ".csv"} or any(
                 part.startswith(".") for part in relative.parts
             ):
                 raise ValueError("publication contains a restricted file")
@@ -129,11 +205,20 @@ def export_campaign(args):
     journal = Journal(root / "search/search.sqlite3")
     history = journal.export()
     state = history["campaign"]
-    if state["running"] or (root / "private/security/permission.json").exists():
+    try:
+        admission = json.loads((root / "private/security/admission.json").read_text())
+    except FileNotFoundError:
+        authorized = False
+    except (OSError, ValueError):
+        raise ValueError("invalid security admission; publication is blocked") from None
+    else:
+        if not isinstance(admission, dict) or type(admission.get("authorized")) is not bool:
+            raise ValueError("invalid security admission; publication is blocked")
+        authorized = admission["authorized"]
+    if state["running"] or authorized:
         raise ValueError("pause the campaign and finish accepted evaluations before export")
     if not state["stopped"] and not state["finalization"] and state["remaining_proposals"]:
         raise ValueError("only completed or explicitly stopped campaigns can be published")
-    workspace = root / "research-workspace/cases/ar-03"
     with tempfile.TemporaryDirectory(dir=root / "private") as temporary:
         staged = Path(temporary) / "publication"
         staged.mkdir()
@@ -159,18 +244,7 @@ def export_campaign(args):
                 raise ValueError("invalid canonical solution ID")
             if not candidate.get("snapshot_error"):
                 journal.restore(candidate["candidate_id"], staged / "ways" / identifier)
-        drafts = workspace / "ways"
-        if drafts.exists():
-            copy_sources(drafts, staged / "drafts")
-        for board in sorted((workspace / "campaigns").glob("*/board")):
-            copy_sources(
-                board, staged / "research" / board.parent.name / "board", markdown_only=True
-            )
-        if args.skill is not None:
-            skill = args.skill.resolve()
-            if not skill.is_relative_to(workspace) or not (skill / "SKILL.md").is_file():
-                raise ValueError("Skill must already exist in the permitted researcher workspace")
-            copy_sources(skill, staged / "skill")
+        publish_workspace_sources(root, staged, args.skill)
         metrics = {}
         for row in history["measurements"]:
             identifier = row["measurement_id"]

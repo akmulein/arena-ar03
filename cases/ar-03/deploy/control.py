@@ -18,6 +18,7 @@ from evaluator.search import Journal, Resources, SearchError
 from evaluator.train import _digest
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, JSONResponse
+from warm_runner import evaluation_conditions
 
 
 def write(path, value):
@@ -145,7 +146,7 @@ def create_app(root):
         return JSONResponse({"detail": "operator operation failed"}, status_code=503)
 
     def armed():
-        security.require_permission()
+        security.require_permission(full=False)
 
     def reject_submission(path, binding, status_code):
         binding.update(status="rejected", submission_http_status=status_code)
@@ -223,13 +224,18 @@ def create_app(root):
         for measurement in journal.status()["running"]:
             path = root / "private/bindings" / f"{measurement}.json"
             binding = json.loads(path.read_text())
-            if binding["status"] == "retryable":
-                collect(measurement)  # GET only: a timed-out submit may have been accepted.
-                if json.loads(path.read_text())["status"] == "retryable":
-                    continue
             if binding["status"] == "rejected":
-                reject_submission(path, binding, binding["submission_http_status"])
-            if measurement in journal.status()["running"]:
+                continue
+            identifier = binding.get("evaluation_id") or binding.get("expected_evaluation_id")
+            if not identifier:
+                raise HTTPException(409, "submission needs operator recovery")
+            try:
+                result = backend(binding["split"], "GET", evaluation_id=identifier)
+            except HTTPException as error:
+                if error.status_code == 404 and binding["status"] == "retryable":
+                    continue
+                raise
+            if result["status"] not in ("FINISHED", "FAILED", "complete", "failed"):
                 raise HTTPException(409, "wait for accepted evaluations before verification")
         return security.verify()
 
@@ -271,7 +277,7 @@ def create_app(root):
             "split": split,
             "dataset_id": config["dataset_id"],
             "subset_id": _digest(identifiers) if split == "train" else "public-fixed",
-            "conditions_id": config["conditions_id"],
+            "conditions_id": evaluation_conditions(config, split),
         }
         with lock, restored(body["candidate_id"]) as candidate:
             measurements = journal.export()["measurements"]
@@ -376,6 +382,7 @@ def create_app(root):
         write(path, binding)
 
     def collect(measurement):
+        security.require_permission(full=False, allow_paused=True)
         if not re.fullmatch(r"check-[a-f0-9]{32}", measurement):
             raise HTTPException(404, "unknown measurement")
         path = root / "private/bindings" / f"{measurement}.json"
@@ -409,6 +416,8 @@ def create_app(root):
                 else backend(binding["split"], "GET", evaluation_id=binding["evaluation_id"])
             )
             terminal = result["status"] in ("FINISHED", "FAILED", "complete", "failed")
+            # A component change found while fetching a result must not publish it.
+            security.require_permission(full=False, allow_paused=True)
             if terminal and binding["status"] != "finished":
                 finish_measurement(path, saved, binding, result)
             publish_progress(binding["comparison"], result if binding["split"] == "train" else None)
@@ -417,14 +426,15 @@ def create_app(root):
     @app.get("/result/{measurement}")
     def result(measurement: str):
         if measurement == "private":
+            security.require_permission(full=False, allow_paused=True)
             return backend("private", "GET")
         return collect(measurement)
 
     @app.post("/finalize")
     def finalize(body: dict):
-        security.require_live()
-        if not (root / "private/human-stop.json").exists():
-            armed()
+        security.require_permission(
+            full=False, allow_paused=(root / "private/human-stop.json").exists(),
+        )
         identifiers = body.get("candidate_ids", [])
         expected = config["finalists"] if "private" in config["services"] else 1
         if len(identifiers) != expected or len(set(identifiers)) != len(identifiers):
@@ -441,12 +451,14 @@ def create_app(root):
 
     @app.get("/progress")
     def progress():
+        security.require_permission(full=False, allow_paused=True)
         publish_progress()
         path = root / "progress/summary.json"
         return json.loads(path.read_text()) if path.exists() else journal.status()
 
     @app.get("/progress/{name}")
     def progress_file(name: str):
+        security.require_permission(full=False, allow_paused=True)
         if name not in {"summary.json", "teds.svg", "auc.svg", "lineage.svg"}:
             raise HTTPException(404, "unknown progress artifact")
         publish_progress()
@@ -468,11 +480,7 @@ def create_app(root):
     def reconcile():
         def work():
             while not closing.wait(2):
-                if security.evidence.exists():
-                    try:
-                        security.require_live()
-                    except HTTPException:
-                        pass
+                security.refresh()
                 for path in (root / "private/bindings").glob("*.json"):
                     try:
                         if json.loads(path.read_text())["status"] in (

@@ -1,38 +1,27 @@
 import logging
-import os
+import time
 from functools import lru_cache
 from html.parser import HTMLParser
 from pathlib import Path
-import numpy as np
 
+import numpy as np
 
 logger = logging.getLogger(__name__)
 
 
+MODEL_DIR = Path("/assets/models/SLANet_plus")
+
+
 @lru_cache(maxsize=1)
 def structure_model():
-    default_dir = (
-        Path(__file__).resolve().parents[1]
-        / "models/SLANet_plus"
-    )
-
-    model_dir = Path(
-        os.environ.get(
-            "AR03_STRUCTURE_MODEL_DIR",
-            str(default_dir),
-        )
-    ).expanduser()
-
-    if not model_dir.is_dir():
-        raise FileNotFoundError(
-            f"SLANet_plus weights not found: {model_dir}"
-        )
+    if not MODEL_DIR.is_dir():
+        raise FileNotFoundError(f"SLANet_plus weights not found: {MODEL_DIR}")
 
     from paddlex import create_model
 
     return create_model(
         model_name="SLANet_plus",
-        model_dir=str(model_dir),
+        model_dir=str(MODEL_DIR),
         device="cpu",
     )
 
@@ -148,7 +137,7 @@ def normalize_bbox(points, box):
     ]
 
 
-def recover(box, image):
+def recover(box, image, *, timings=None):
     """Recover table structure using SLANet_plus."""
 
     x0, y0, x1, y1 = map(int, box)
@@ -162,8 +151,12 @@ def recover(box, image):
 
     crop = np.ascontiguousarray(crop)
 
+    started = time.perf_counter()
+    model = structure_model()
+    if timings is not None:
+        timings["slanet_load"] += time.perf_counter() - started
     result = next(
-        structure_model().predict(
+        model.predict(
             crop,
             batch_size=1,
         )
@@ -187,7 +180,7 @@ def recover(box, image):
         )
         return None
 
-    for cell, points in zip(cells, bboxes):
+    for cell, points in zip(cells, bboxes, strict=False):
         bbox = normalize_bbox(points, box)
 
         if bbox is None:

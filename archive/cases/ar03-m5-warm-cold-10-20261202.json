@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-02",
+  "host": "MacBook Air M5, 10 CPU, 16 GiB RAM",
+  "resource_profile": "m5-warm6x1-cold2x4-mem6g2g-v1",
+  "docker": {
+    "cpus": 10,
+    "configured_memory_gib": 10,
+    "available_memory_bytes": 10416644096
+  },
+  "dataset": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+  "split": "train",
+  "pages": 10,
+  "same_page_ids": true,
+  "example_ids": [
+    "PMC1781461_7",
+    "PMC4617955_5",
+    "PMC1769502_4",
+    "PMC4429023_5",
+    "PMC4384062_6",
+    "PMC2648995_5",
+    "PMC3614574_1",
+    "PMC2845590_5",
+    "PMC3438164_1",
+    "PMC3475669_6"
+  ],
+  "baseline": "DocLayout-YOLO -> SLANet_plus -> PP-OCRv6_tiny_rec",
+  "memory_sampling_interval_seconds": 0.25,
+  "memory_note": "Observed runner peaks sampled every 0.25 seconds; total usage includes file cache; no claim of exact kernel high-water mark.",
+  "runs": [
+    {
+      "mode": "warm",
+      "cpus": "6",
+      "memory_limit": "6g",
+      "execution_slots": 1,
+      "teds": 0.7343277165607166,
+      "elapsed_seconds": 41.03395520802587,
+      "final_invocation_seconds": 41.03395520802587,
+      "cached_pages_in_final_invocation": 0,
+      "max_concurrent_containers": 1,
+      "peak_total_usage_bytes": 2166595584,
+      "peak_total_working_set_bytes": 1944260608,
+      "peak_container_usage_bytes": 2166595584,
+      "metrics": {
+        "solver_tokens": 0,
+        "solver_seconds": 35.49640695704147,
+        "solver_unreported_attempts": 0,
+        "solver_resources_complete": true,
+        "judge_tokens": 0,
+        "judge_seconds": 4.870386,
+        "judge_unreported_attempts": 0,
+        "judge_resources_complete": true,
+        "wall_seconds": 40.548738708002375,
+        "score": 0.7343277165607166
+      },
+      "failures": []
+    },
+    {
+      "mode": "cold",
+      "cpus": "2",
+      "memory_limit": "2g",
+      "execution_slots": 4,
+      "teds": 0.7343277165607166,
+      "elapsed_seconds": 45.453443123959005,
+      "final_invocation_seconds": 26.833601499907672,
+      "cached_pages_in_final_invocation": 2,
+      "max_concurrent_containers": 4,
+      "peak_total_usage_bytes": 3676577792,
+      "peak_total_working_set_bytes": 3623104512,
+      "peak_container_usage_bytes": 996450304,
+      "metrics": {
+        "solver_tokens": 0,
+        "solver_seconds": 113.11377303907648,
+        "solver_unreported_attempts": 0,
+        "solver_resources_complete": true,
+        "judge_tokens": 0,
+        "judge_seconds": 5.921709,
+        "judge_unreported_attempts": 0,
+        "judge_resources_complete": true,
+        "wall_seconds": 26.304985,
+        "score": 0.7343277165607166
+      },
+      "failures": []
+    }
+  ],
+  "technical_attempts": [
+    {
+      "error": "FileNotFoundError: slot-1.lock",
+      "elapsed_seconds": 10.531213666079566,
+      "valid_pages_preserved": 1
+    },
+    {
+      "error": "ValueError: checkpoint calls must preserve saved history",
+      "elapsed_seconds": 8.088627957971767,
+      "valid_pages_preserved": 2
+    }
+  ],
+  "campaign": {
+    "proposed": 0,
+    "remaining_proposals": 15,
+    "max_solutions": 15,
+    "running": [],
+    "finalization": null
+  },
+  "inferences": {
+    "warm": 10,
+    "cold": 10,
+    "evolution_started": false
+  },
+  "operator_evidence_directory": "/Users/akmulein/AR-3-operator/runs/main-01/private/performance/m5-6x1-2x4-10"
+}

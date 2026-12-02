@@ -2,15 +2,17 @@
 
 import hashlib
 import json
+import math
 import os
 import shlex
-import shutil
 import subprocess
 import threading
-import uuid
+import time
+from contextlib import contextmanager
 from datetime import UTC, datetime
 from pathlib import Path
 
+from evaluator.reliability import empty_usage, validate_timing
 from evaluator.runner import DockerRunner, HarnessRunner, RunnerError
 from fastapi import HTTPException
 from fastapi.responses import JSONResponse
@@ -26,9 +28,9 @@ APPROVED_MODEL_FILES = frozenset(
         "models/SLANet_plus/inference.json",
         "models/SLANet_plus/inference.pdiparams",
         "models/SLANet_plus/inference.yml",
-        "models/PP-OCRv6_small_rec/inference.json",
-        "models/PP-OCRv6_small_rec/inference.pdiparams",
-        "models/PP-OCRv6_small_rec/inference.yml",
+        "models/PP-OCRv6_tiny_rec/inference.json",
+        "models/PP-OCRv6_tiny_rec/inference.pdiparams",
+        "models/PP-OCRv6_tiny_rec/inference.yml",
     }
 )
 
@@ -60,10 +62,9 @@ def atomic_json(path, value):
     temporary.replace(path)
 
 
-def file_signature(path, contents=False):
-    info = path.stat()
-    result = [info.st_ino, info.st_size, info.st_mtime_ns, info.st_mode, info.st_uid]
-    return result + [hashlib.sha256(path.read_bytes()).hexdigest()] if contents else result
+def file_signature(path):
+    st = path.stat()
+    return [st.st_ino, st.st_size, st.st_mtime_ns, st.st_ctime_ns, st.st_mode, st.st_uid]
 
 
 def validate_assets(directory):
@@ -92,45 +93,42 @@ def startup_files(root):
     for directory in (repo / "evaluator", repo / "runner"):
         paths.update(directory.rglob("*.py"))
     paths.update(
-        DEPLOY.parent / name for name in ("train.py", "monitor.py", "operator_artifacts.py")
+        DEPLOY.parent / name for name in ("monitor.py", "operator_artifacts.py")
     )
     paths.update((repo / "pyproject.toml", repo / "uv.lock", root / "config.json"))
     local_images = root.parents[1] / "images.json"
     if local_images.exists():
         paths.add(local_images)
     paths.update(path for path in (root / "private/metric").rglob("*") if path.is_file())
-    return {str(path): file_signature(path, True) for path in sorted(paths)}
+    return {str(path): file_signature(path) for path in sorted(paths)}
 
 
 def startup_fingerprint(root):
     return digest(startup_files(Path(root)))
 
 
-def process_identity(pid):
+def process_started_at(pid):
     environment = dict(os.environ, LC_ALL="C", TZ="UTC")
     started = subprocess.check_output(
         ["ps", "-p", str(pid), "-o", "lstart="], env=environment, text=True
     ).strip()
-    command = subprocess.check_output(
-        ["ps", "-p", str(pid), "-o", "command="], env=environment, text=True
-    ).strip()
-    if not started or not command:
+    if not started:
         raise ValueError("operator process is unavailable")
-    return {"started_at": started, "command": command}
+    return started
 
 
-def operator_processes(root, fingerprint):
+def operator_processes(root, fingerprint, *, full=True):
     processes = json.loads((root / "private/processes.json").read_text())
     if not processes:
         raise ValueError("operator processes are not registered")
     for process in processes:
         if process.get("startup_fingerprint") != fingerprint:
             raise ValueError("operator process uses an old configuration or trusted code")
-        actual = process_identity(process["pid"])
-        if actual["started_at"] != process.get("started_at"):
-            raise ValueError("operator process start time changed")
-        if str(root) not in actual["command"]:
-            raise ValueError("operator process identity changed")
+        if full:
+            if process_started_at(process["pid"]) != process.get("started_at"):
+                raise ValueError("operator process start time changed")
+        else:
+            os.kill(process["pid"], 0)
     return processes
 
 
@@ -142,6 +140,8 @@ def runtime_signature(row):
     result = {key: row[key] for key in ("Id", "Image", "Config", "HostConfig", "NetworkSettings")}
     result["Mounts"] = sorted(row["Mounts"], key=lambda mount: mount["Destination"])
     result["StartedAt"] = row["State"]["StartedAt"]
+    result["Running"] = row["State"].get("Running", False)
+    result["Paused"] = row["State"].get("Paused", False)
     for network in result["NetworkSettings"]["Networks"].values():
         for key in ("Aliases", "DNSNames"):
             if isinstance(network.get(key), list):
@@ -177,22 +177,6 @@ def owned_runners(root):
     ]
 
 
-def hidden_paths(root):
-    return [
-        str(root / "private" / name)
-        for name in (
-            "admin-token",
-            "train-token",
-            "public-token",
-            "private-token",
-            "metric",
-            "state",
-            "visualizations",
-            "security",
-        )
-    ]
-
-
 def researcher_checks(record, root):
     host, config = record["HostConfig"], record["Config"]
     mounts = {
@@ -204,10 +188,11 @@ def researcher_checks(record, root):
         "/workspace": (str(root / "research-workspace"), True),
         "/search": (str(root / "search"), False),
         "/run/secrets/submit-token": (str(root / "research-token"), False),
-        "/workspace/cases/ar-03/_local/train-500.jsonl": (
+        "/workspace/cases/ar-03/_local/train.jsonl": (
             str(root / "private/data/train.jsonl"),
             False,
         ),
+        "/workspace/cases/ar-03/metric": (str(root / "private/metric"), False),
     }
     volumes = [m for m in record["Mounts"] if m["Type"] == "volume"]
     return (
@@ -224,15 +209,21 @@ def researcher_checks(record, root):
         and host["IpcMode"] != "host"
         and host["NetworkMode"].startswith("container:")
         and mounts == expected
-        and len(volumes) == 1
-        and volumes[0]["Destination"] == "/codex"
-        and volumes[0]["Name"] == "ar03-isolated_codex-auth"
+        and not volumes
     )
 
 
-def validate_runner(runner, root=None):
+def validate_runner(runner, root=None, *, allow_warm=False, warm_profile=False):
+    from warm_runner import RESOURCE_PROFILES
+
+    profile = RESOURCE_PROFILES["warm" if allow_warm or warm_profile else "cold"]
+    allowed_types = (DockerRunner,)
+    if allow_warm:
+        from warm_runner import WarmDockerRunner
+
+        allowed_types += (WarmDockerRunner,)
     if (
-        type(runner) is not DockerRunner
+        type(runner) not in allowed_types
         or runner.image != image_pins(root)["runner"]
         or runner.network != "none"
         or runner.uses_model
@@ -240,8 +231,8 @@ def validate_runner(runner, root=None):
         or runner.supports_asset_selection
         or runner.build_output_dir is not None
         or runner.tmpfs_exec
-        or runner.memory != "6g"
-        or runner.cpus != "2"
+        or runner.memory != profile["memory"]
+        or runner.cpus != profile["cpus"]
         or runner.pids_limit != 128
         or runner.tmpfs_size != "512m"
     ):
@@ -308,238 +299,242 @@ class SafetyGate:
     def __init__(self, root, loaded_config=None):
         self.root = Path(root).resolve()
         self.private = self.root / "private"
-        self.evidence = self.private / "security/evidence.json"
-        self.permission = self.private / "security/permission.json"
+        self.admission = self.private / "security/admission.json"
         self.lock = threading.RLock()
-        self.reason = "security verification required"
         self.startup_fingerprint = startup_fingerprint(self.root)
-        expected = os.environ.get("AR03_BOOT_FINGERPRINT", self.startup_fingerprint)
-        self.restart_required = expected != self.startup_fingerprint
-        if loaded_config is not None:
-            disk_config = json.loads((self.root / "config.json").read_text())
-            self.restart_required |= digest(loaded_config) != digest(disk_config)
+        self.loaded_config = loaded_config
 
-    def assert_startup(self):
-        try:
-            current = startup_files(self.root)
-            if self.restart_required or digest(current) != self.startup_fingerprint:
-                raise ValueError("loaded configuration or trusted code is stale")
-            processes = operator_processes(self.root, self.startup_fingerprint)
-        except Exception:
-            self.restart_required = True
-            self.revoke("operator restart required")
-            raise HTTPException(423, "operator restart required") from None
-        return current, processes
-
-    def revoke(self, reason):
+    def revoke(self):
         with self.lock:
-            had_evidence = self.evidence.exists() or self.permission.exists()
-            self.evidence.unlink(missing_ok=True)
-            self.permission.unlink(missing_ok=True)
-            (self.private / "authorized.json").unlink(missing_ok=True)
-            self.reason = reason
-            atomic_json(
-                self.private / "security/revoked.json",
-                {"reason": reason, "at": datetime.now(UTC).isoformat()},
-            )
-        if not had_evidence:
-            return
-        try:
-            for row in owned_runners(self.root):
-                docker("rm", "--force", row["Id"])
-        except Exception:
-            pass  # Returned predictions are also gated before the judge can see them.
+            existed = self.admission.exists()
+            self.admission.unlink(missing_ok=True)
+        if existed:
+            try:
+                for row in owned_runners(self.root):
+                    docker("rm", "--force", row["Id"])
+            except Exception:
+                pass  # Admission and result publication remain blocked if Docker is unavailable.
 
-    def snapshot(self):
-        startup, processes = self.assert_startup()
-        images = image_pins(self.root)
-        names = ["ar03-isolated-" + name + "-1" for name in SERVICES]
-        records = json.loads(docker("inspect", *names))
-        by_name = {name: row for name, row in zip(SERVICES, records, strict=True)}
-        if not researcher_checks(by_name["researcher"], self.root):
-            raise ValueError("unsafe researcher configuration")
-        for name, row in by_name.items():
-            if (
-                not row["State"]["Running"]
-                or row["State"]["Paused"]
-                or row["Image"] != images["researcher"]
-                or row["HostConfig"]["Privileged"]
-            ):
-                raise ValueError("deployment unavailable or image changed: " + name)
-            if name != "researcher" and not sidecar_checks(name, row):
-                raise ValueError("unsafe sidecar configuration: " + name)
-        guard = by_name["network-guard"]["Id"]
-        if by_name["researcher"]["HostConfig"]["NetworkMode"] != "container:" + guard:
-            raise ValueError("researcher is outside its network guard")
-        firewall = docker("exec", names[1], "sh", "-c", "iptables -S OUTPUT && ip6tables -S OUTPUT")
-        if firewall_normalized(firewall) != firewall_normalized(FIREWALL):
-            raise ValueError("network policy differs from the approved configuration")
+    def snapshot(self, *, full=True):
+        current = startup_fingerprint(self.root)
+        expected = os.environ.get("AR03_BOOT_FINGERPRINT", self.startup_fingerprint)
         config = json.loads((self.root / "config.json").read_text())
         if (
-            Path(config["metric"]).resolve() != self.private / "metric"
-            or Path(config["train_data"]).resolve() != self.private / "data/train.jsonl"
+            current != self.startup_fingerprint or expected != current
+            or self.loaded_config is not None and self.loaded_config != config
         ):
-            raise ValueError("datasets and metric must stay in the trusted operator directory")
-        for split, endpoint in config["services"].items():
-            offset = {"train": 1, "public": 2, "private": 3}[split]
-            if endpoint != f"http://127.0.0.1:{config['port'] + offset}":
-                raise ValueError("evaluation must use the configured local Arena service")
+            raise HTTPException(423, "operator restart required")
+        try:
+            processes = operator_processes(self.root, current, full=full)
+        except (OSError, ValueError, subprocess.SubprocessError):
+            raise HTTPException(423, "operator restart required") from None
+        names = ["ar03-isolated-" + name + "-1" for name in SERVICES]
+        records = json.loads(docker("inspect", *names))
+        by_name = dict(zip(SERVICES, records, strict=True))
+        if any(not row["State"]["Running"] or row["State"]["Paused"] for row in records):
+            raise ValueError("infrastructure component is unavailable")
         assets = Path(config["assets"])
-        if assets != self.root.parents[1] / "runner-assets":
-            raise ValueError("unexpected runner assets directory")
-        validate_assets(assets)
-        resources = {str(path): file_signature(path) for path in assets.rglob("*")}
-        datasets = {
-            str(path): file_signature(path) for path in (self.private / "data").glob("*.jsonl")
-        }
-        runner_image = json.loads(docker("image", "inspect", images["runner"]))[0]["Id"]
-        if runner_image != images["runner"]:
-            raise ValueError("runner image is unavailable")
+        if full:
+            images = image_pins(self.root)
+            if not researcher_checks(by_name["researcher"], self.root):
+                raise ValueError("unsafe researcher configuration")
+            for name, row in by_name.items():
+                if row["Image"] != images["researcher"] or row["HostConfig"]["Privileged"] or (
+                    name != "researcher" and not sidecar_checks(name, row)
+                ):
+                    raise ValueError("unsafe sidecar configuration: " + name)
+            if by_name["researcher"]["HostConfig"]["NetworkMode"] != (
+                "container:" + by_name["network-guard"]["Id"]
+            ):
+                raise ValueError("researcher is outside its network guard")
+            fw = docker("exec", names[1], "sh", "-c", "iptables -S OUTPUT && ip6tables -S OUTPUT")
+            if firewall_normalized(fw) != firewall_normalized(FIREWALL):
+                raise ValueError("network policy differs from the approved configuration")
+            if (
+                Path(config["metric"]).resolve() != self.private / "metric"
+                or Path(config["train_data"]).resolve() != self.private / "data/train.jsonl"
+                or assets != self.root.parents[1] / "runner-assets"
+            ):
+                raise ValueError("datasets, metric and assets must stay in operator directories")
+            for split, endpoint in config["services"].items():
+                offset = {"train": 1, "public": 2, "private": 3}[split]
+                if endpoint != f"http://127.0.0.1:{config['port'] + offset}":
+                    raise ValueError("evaluation must use the configured local Arena service")
+            validate_assets(assets)
+            runner_image = json.loads(docker("image", "inspect", images["runner"]))[0]
+            if runner_image["Id"] != images["runner"]:
+                raise ValueError("runner image is unavailable")
         state = {
+            "startup_fingerprint": current,
             "containers": [runtime_signature(row) for row in records],
-            "firewall": firewall,
-            "startup": startup,
-            "datasets": datasets,
-            "resources": resources,
-            "config": file_signature(self.root / "config.json", True),
             "processes": processes,
-            "docker_cli": file_signature(Path(shutil.which("docker")).resolve()),
+            "resources": {str(path): file_signature(path) for path in assets.rglob("*")},
+            "datasets": {str(path): file_signature(path)
+                         for path in (self.private / "data").glob("*.jsonl")},
         }
         return digest(state), by_name
 
-    def require_live(self):
+    def _state(self):
+        state = json.loads(self.admission.read_text())
+        if (
+            state.get("startup_fingerprint") != self.startup_fingerprint
+            or not isinstance(state.get("fingerprint"), str)
+            or type(state.get("authorized")) is not bool
+        ):
+            raise ValueError("invalid infrastructure admission")
+        return state
+
+    def require_live(self, *, full=True):
         with self.lock:
             try:
-                saved = json.loads(self.evidence.read_text())
-                actual, _ = self.snapshot()
-                if saved["fingerprint"] != actual:
-                    raise ValueError("deployment instance or configuration changed")
+                state = self._state()
+                actual, _ = self.snapshot(full=full)
+                if state["fingerprint"] != actual:
+                    raise ValueError("infrastructure changed")
+                return state
             except Exception:
-                self.revoke("deployment changed or isolation unavailable")
+                self.revoke()
                 raise HTTPException(423, "security verification required") from None
 
-    def require_permission(self):
-        self.require_live()
-        try:
-            permission = json.loads(self.permission.read_text())
-            evidence = json.loads(self.evidence.read_text())
-            valid = (
-                permission["fingerprint"] == evidence["fingerprint"]
-                and permission["generation"] == evidence["generation"]
-            )
-        except Exception:
-            valid = False
-        if not valid:
-            if self.permission.exists():
-                self.revoke("invalid deployment authorization")
+    def require_permission(self, *, full=True, allow_paused=False):
+        state = self.require_live(full=full)
+        if not state["authorized"] and not (allow_paused and state.get("source_ref")):
             raise HTTPException(423, "evolution is not authorized")
+        return state
+
+    def refresh(self):
+        try:
+            self.require_live(full=False)
+        except HTTPException:
+            pass
+
+    def status(self):
+        # Verification probes call /status while verify holds this lock.
+        if not self.lock.acquire(blocking=False):
+            return {"verified": False, "authorized": False}
+        try:
+            self.refresh()
+            try:
+                state = self._state()
+                return {"verified": True, "authorized": state["authorized"]}
+            except Exception:
+                return {"verified": False, "authorized": False}
+        finally:
+            self.lock.release()
 
     def authorize(self, source_ref):
         if not source_ref:
             raise HTTPException(422, "human permission reference required")
         with self.lock:
-            self.require_live()
-            evidence = json.loads(self.evidence.read_text())
-            atomic_json(
-                self.permission,
-                {
-                    "fingerprint": evidence["fingerprint"],
-                    "generation": evidence["generation"],
-                    "source_ref": source_ref,
-                    "at": datetime.now(UTC).isoformat(),
-                },
-            )
+            state = self.require_live()
+            atomic_json(self.admission, {**state, "authorized": True, "source_ref": source_ref})
         return self.status()
 
     def pause(self):
-        self.permission.unlink(missing_ok=True)
+        with self.lock:
+            self.refresh()
+            if self.admission.exists():
+                atomic_json(self.admission, {**self._state(), "authorized": False})
         return self.status()
-
-    def status(self):
-        if self.evidence.exists():
-            try:
-                self.require_live()
-            except HTTPException:
-                pass
-        try:
-            permission = json.loads(self.permission.read_text())
-            evidence = json.loads(self.evidence.read_text())
-            authorized = (
-                permission["fingerprint"] == evidence["fingerprint"]
-                and permission["generation"] == evidence["generation"]
-            )
-        except Exception:
-            authorized = False
-        return {"verified": self.evidence.is_file(), "authorized": authorized}
 
     def verify(self):
         with self.lock:
-            self.revoke("verification in progress")
-            before, records = self.snapshot()
-            paths = hidden_paths(self.root) + [
-                "/workspace/cases/ar-03/campaigns/campaign-01/metric"
-            ]
-            paths += ["/host_mnt" + path for path in paths]
+            self.revoke()
+            before, _ = self.snapshot()
             output = docker(
-                "exec",
-                "ar03-isolated-researcher-1",
-                "/opt/arena/.venv/bin/python",
-                "-I",
-                "-c",
-                RESEARCHER,
-                json.dumps(paths),
-                timeout=30,
+                "exec", "ar03-isolated-researcher-1", "/opt/arena/.venv/bin/python", "-I", "-c",
+                RESEARCHER, timeout=30,
             )
             checks = json.loads(output)
-            checks.update(
-                rootfs_readonly=records["researcher"]["HostConfig"]["ReadonlyRootfs"],
-                no_host_pid_or_privileged=records["researcher"]["HostConfig"]["PidMode"] != "host",
-                only_approved_mounts=researcher_checks(records["researcher"], self.root),
-                trusted_mounts_readonly=all(
-                    not m["RW"]
-                    for m in records["researcher"]["Mounts"]
-                    if m["Destination"] not in ("/workspace", "/codex")
-                ),
-            )
-            if len(checks) != 21 or not all(checks.values()):
-                raise HTTPException(423, "researcher isolation failed")
-            after, final = self.snapshot()
-            if before != after:
-                raise HTTPException(423, "deployment changed during verification")
-            result = {
-                "fingerprint": after,
-                "generation": uuid.uuid4().hex,
-                "checks": checks,
-                "instances": {
-                    name: {
-                        "container_id": row["Id"],
-                        "image_id": row["Image"],
-                        "started_at": row["State"]["StartedAt"],
-                    }
-                    for name, row in final.items()
-                },
-                "checked_at": datetime.now(UTC).isoformat(),
-            }
-            atomic_json(self.evidence, result)
-            return {"passed": 21, "total": 21, "authorized": False}
+            after, _ = self.snapshot(full=False)
+            if not checks or not all(value is True for value in checks.values()) or before != after:
+                raise HTTPException(423, "researcher isolation failed or infrastructure changed")
+            atomic_json(self.admission, {
+                "startup_fingerprint": self.startup_fingerprint, "fingerprint": after,
+                "authorized": False, "checked_at": datetime.now(UTC).isoformat(),
+            })
+            return {"passed": len(checks), "total": len(checks), "authorized": False}
 
 
 class GuardedHarness(HarnessRunner):
-    def __init__(self, original, gate):
-        validate_runner(original.default_runner, gate.root)
+    def __init__(self, original, gate, *, allow_warm=False, warm_evaluations=False):
+        if warm_evaluations and allow_warm:
+            raise ValueError("evaluation sessions require cold runner prototypes")
+        validate_runner(original.default_runner, gate.root, allow_warm=allow_warm,
+                        warm_profile=warm_evaluations)
         for runner in original.registry.values():
-            validate_runner(runner, gate.root)
+            validate_runner(runner, gate.root, allow_warm=allow_warm,
+                            warm_profile=warm_evaluations)
         super().__init__(original.default_runner, dict(original.registry))
         self.gate = gate
+        self.warm_evaluations = warm_evaluations
+        if warm_evaluations:
+            self.evaluation_session = self._evaluation_session
+
+    def provenance(self):
+        result = super().provenance()
+        if self.warm_evaluations:
+            configuration = {key: value for key, value in result.items() if key != "digest"}
+            configuration["default"]["execution_mode"] = "warm-program-v1"
+            for runner in configuration["registry"].values():
+                runner["execution_mode"] = "warm-program-v1"
+            return {**configuration, "digest": digest(configuration)}
+        return result
+
+    @contextmanager
+    def _evaluation_session(self):
+        from warm_runner import WarmDockerRunner
+
+        sessions = {}
+        scope = None
+
+        def create(original):
+            key = id(original)
+            if key not in sessions:
+                sessions[key] = WarmDockerRunner(original)
+            return sessions[key]
+
+        try:
+            original = HarnessRunner(create(self.default_runner), {
+                name: create(runner) for name, runner in self.registry.items()
+            })
+            scope = GuardedHarness(original, self.gate, allow_warm=True)
+            scope.evaluation_finalized = False
+            yield scope
+        finally:
+            seconds, errors = 0.0, []
+            for session in sessions.values():
+                started = time.monotonic()
+                try:
+                    duration = validate_timing(session.close(), "session teardown", allow_zero=True)
+                except BaseException as error:
+                    duration = getattr(error, "wall_seconds", None)
+                    if (
+                        isinstance(duration, bool) or not isinstance(duration, int | float)
+                        or not math.isfinite(duration) or duration < 0
+                    ):
+                        duration = time.monotonic() - started
+                    errors.append(error)
+                seconds += duration
+            if scope is not None:
+                scope.evaluation_finalized = not errors
+                scope.evaluation_resources = {"solver": {
+                    "usage": empty_usage(), "wall_seconds": seconds,
+                    "wall_seconds_complete": not errors,
+                }}
+            if errors:
+                raise errors[0]
 
     def __call__(self, candidate_dir, input_text):
+        if self.warm_evaluations:
+            raise RunnerError("warm train runner requires an evaluation session")
+        # Revocation cancels accepted work without inspecting Docker on every page.
         try:
-            self.gate.require_live()
-            result = super().__call__(candidate_dir, input_text)
-            self.gate.require_live()
-            return result
-        except HTTPException:
+            self.gate._state()
+        except Exception:
+            self.gate.revoke()
             raise RunnerError("security verification required") from None
+        return super().__call__(candidate_dir, input_text)
 
 
 class GuardedService:

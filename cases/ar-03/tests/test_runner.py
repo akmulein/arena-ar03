@@ -1,6 +1,8 @@
 import base64
 import importlib.util
+import io
 import json
+import os
 from pathlib import Path
 
 import cv2
@@ -16,26 +18,31 @@ SPEC.loader.exec_module(runner)
 
 def task():
     image = np.full((32, 40, 3), 255, dtype=np.uint8)
-    ok, jpeg = cv2.imencode(".jpg", image)
+    ok, encoded = cv2.imencode(".webp", image, [cv2.IMWRITE_WEBP_QUALITY, 101])
     assert ok
     return {"input": json.dumps({
-        "version": "ar03-page-v1", "image_base64": base64.b64encode(jpeg).decode(),
+        "version": "ar03-page-v1", "image_base64": base64.b64encode(encoded).decode(),
     })}
 
 
 def test_image_and_raw_detections_survive_transport():
-    def solve(image, *, detections):
+    def solve(image, *, detections, timings):
         assert image.shape == (32, 40, 3)
         detections.append({"bbox": [1, 2, 30, 31]})
         return {"tables": []}
 
-    result = json.loads(runner.solve_request(task(), solver=solve)["answer"])
+    response = runner.solve_request(task(), solver=solve)
+    result = json.loads(response["answer"])
     assert result == {"prediction": {"tables": []},
                       "detections": [{"bbox": [1, 2, 30, 31]}], "error": None}
+    assert all(value >= 0 for value in response["timings"].values())
+    assert response["timings"]["total"] >= sum(
+        value for name, value in response["timings"].items() if name != "total"
+    )
 
 
 def test_original_recognition_error_policy():
-    def recognition_failure(image, *, detections):
+    def recognition_failure(image, *, detections, timings):
         detections.append({"bbox": [1, 2, 30, 31]})
         raise RuntimeError("synthetic recognition failure")
 
@@ -44,7 +51,7 @@ def test_original_recognition_error_policy():
     assert result["detections"]
     assert result["error"] == "synthetic recognition failure"
 
-    def infrastructure_failure(image, *, detections):
+    def infrastructure_failure(image, *, detections, timings):
         raise FileNotFoundError("synthetic missing weights")
 
     with pytest.raises(FileNotFoundError):
@@ -63,3 +70,41 @@ def test_common_namespace_is_private_to_solver():
         text = path.read_text()
         assert "from common." not in text
         assert "from baseline." not in text
+
+
+def test_decode_stays_in_memory(monkeypatch):
+    def unexpected_file_read(*args):
+        pytest.fail("encoded page must be decoded without a temporary image file")
+
+    monkeypatch.setattr(cv2, "imread", unexpected_file_read)
+    runner.solve_request(task(), solver=lambda image, **kwargs: {"tables": []})
+
+
+def test_cpu_math_threads_match_container_quota():
+    for name in ("PADDLE_PDX_CPU_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS",
+                 "OPENBLAS_NUM_THREADS"):
+        assert os.environ[name] == "2"
+
+
+def test_stream_worker_serves_multiple_pages_without_resetting_process_state():
+    requests = b"\n".join(json.dumps(task()).encode() for _ in range(2)) + b"\n"
+    output = io.BytesIO()
+    calls = []
+
+    def solve(image, *, detections, timings):
+        calls.append(image.shape)
+        detections.append({"bbox": [0, 0, len(calls), 1]})
+        return {"tables": []}
+
+    runner.serve(io.BytesIO(requests), output, solver=solve)
+    responses = [json.loads(line) for line in output.getvalue().splitlines()]
+    assert len(calls) == len(responses) == 2
+    assert [json.loads(item["answer"])["detections"][0]["bbox"][2]
+            for item in responses] == [1, 2]
+
+
+def test_stream_worker_stops_on_invalid_request():
+    output = io.BytesIO()
+    with pytest.raises(ValueError):
+        runner.serve(io.BytesIO(b'not-json\n' + json.dumps(task()).encode() + b'\n'), output)
+    assert output.getvalue() == b""

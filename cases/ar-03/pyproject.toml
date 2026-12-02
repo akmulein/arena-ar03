@@ -1,6 +1,6 @@
 [tool.ruff]
 line-length = 100
-extend-exclude = ["ways/baseline/runtime", "metric/runtime", "campaigns/*/metric"]
+extend-exclude = ["ways/baseline/runtime", "metric/runtime"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]

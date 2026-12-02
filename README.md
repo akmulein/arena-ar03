@@ -1,93 +1,87 @@
-# AR-03: воспроизведение и сдача проекта
+# AR-03: воспроизводимый запуск эволюции
 
-ДЗ по курсу Agentic LLM Sys. Код арены взят здесь: https://gitlab.deeppavlov.ai/deeppavlov/arena/-/commits/main
+AR-03 восстанавливает структуру и текст таблиц на сканах. Baseline: DocLayout-YOLO → SLANet_plus → PP-OCRv6_tiny_rec. Решатель работает на локальном CPU, основная метрика — программный TEDS. Исследовательские агенты Arena/Hermes используют внешнюю модель `deepseek-ai/DeepSeek-V4.1-Flash-1017` через DeepPavlov LiteLLM; Codex CLI и ChatGPT OAuth не нужны.
 
-Мое решение в cases/ar-03
-
-Задача: взять скан таблицы и получить ее структуру в JSON/HTML. Запрещено использовать тяжелые ГПУ модели, инференс на ЦПУ.
-
-Baseline:
-1. Детекция таблицы с DocLayout-YOLO
-2. Определение структуры с SLANet_plus 
-3. Выделение текста с PP-OCRv6_small_rec 
-
-Метрики:
-1. TEDS (Tree-Edit-Distance-based Similarity) - основная
-2. TEDS struct (учитывает только структуру, без текста)
-3. Detection precision, recall, f1 (детекция целой таблицы)
-4. Numeric accuracy (точность распознавания числовых значений в таблице)
-5. Cell F1 (насколько хорошо алгоритм восстанавливает ячейки таблицы)
-
-Реализация: на основе бейзлайна запускается эволюция решения на арене. Дообучать модели запрещено. 
-
-**Структура репозитория**
-
-| Каталог | Содержимое |
+| Условие | Значение |
 |---|---|
-| `common/`, `prompts/` | Протоколы Arena и инструкции оркестратора и исследователей |
-| `evaluator/`, `runner/` | Штатное оценивание, журнал решений и исполнение кандидатов |
-| `cases/ar-03/ways/` | Baseline и варианты решения |
-| `cases/ar-03/metric/` | Программные метрики и агрегация |
-| `cases/ar-03/dataset/` | Загрузка данных, имитация сканов и восстановление выборок |
-| `cases/ar-03/harness/` | Dockerfile и зависимости CPU-решателя |
-| `cases/ar-03/deploy/` | Compose, операторский API, проверки безопасности и `operatorctl.py` |
-| `cases/ar-03/campaigns/` | Условия кампаний, свидетельства подготовки, референс baseline и экспортированные результаты |
-| `cases/ar-03/tests/` | Тесты интеграции и компонентов |
+| Лимит решений | 15, включая неудачные версии |
+| Train | 100 страниц, Warm: один контейнер на оценивание кандидата |
+| Public | 100 страниц, Cold: контейнер на страницу, агенту только общий score |
+| Test/private | 200 страниц, Cold: закрытая финальная проверка |
+| Финальный отбор | K=5 финалистов, N=1 итоговое решение |
 
-`client.py` отправляет кандидатов через API, `monitor.py` строит графики прогресса, `operator_artifacts.py` сохраняет визуализации из готовых предсказаний.
+В Git находятся код, инструкции, зафиксированные рецепты и разрешённые aggregate metadata. Данные скачиваются отдельным архивом **≈143 МБ**, веса моделей — отдельно при bootstrap. Полные архивы PubTables-1M на десятки гигабайт не нужны. Данные, веса, ключи, журналы и полные транскрипты хранятся во внешнем операторском каталоге.
 
-**Датасет**
+## Что установить
 
-Используется PubTables-1M. Подготовка преобразует разметку и имитирует сканирование: поворот, масштабирование, размытие, шум и JPEG-сжатие.
+Нужны Git, [uv](https://docs.astral.sh/uv/) и запущенный Docker Desktop. Команды рассчитаны на Bash/Zsh: macOS ARM64/Intel, Linux с Docker Desktop, Windows через WSL2 с интеграцией Docker Desktop. Отдельный профиль обычного Docker Engine на Linux не проверен. Выделите Docker минимум 8 CPU и 10 ГиБ RAM; требуется 10–15 ГБ свободного места под образы, окружения и веса.
 
-Зафиксированы выборки: train — 500, public — 200, private — 200 страниц. 
+YOLO, SLANet, OCR и TEDS нагружают ваш компьютер. Train Warm использует один контейнер: 6 CPU, 6 потоков моделей и лимит памяти 6 ГиБ. Public/test Cold используют штатные 4 параллельных слота Arena: по 2 CPU, 2 потока и 2 ГиБ на контейнер; суммарный лимит runner — 8 ГиБ. Профиль рассчитан на MacBook Air M5 с 10 CPU и 16 ГБ RAM. DeepSeek выполняется удалённо. Оставьте питание подключённым и отключите автоматический сон на время кампании. Полная AMD64-сборка с реальным ML-инференсом пока не проверена; результаты разных архитектур не следует считать побитово одинаковыми.
 
-Train открыт исследователям. Public возвращает только общий TEDS, private предназначен для финального оценивания и не раскрывает результаты агентам. 
+## Клонирование и ключ
 
-**Docker-изоляция**
-
-- **Оператор на хосте:** доверенные оценщики, замороженная метрика, данные, журнал и результаты.
-- **Researcher:** Codex, оркестратор и исследователи. Доступны разрешённый код, train и API Arena. Закрытые данные, реализация метрики и Docker daemon недоступны.
-- **DockerRunner:** отдельный временный контейнер для исполнения кандидата на CPU. Получает текущую страницу, код и разрешённые веса. 
-
-Сеть researcher ограничена API Arena и OpenAI для Codex. Перед запуском автоматически проверяется изоляция. Нарушение условий отзывает разрешение на оценивание — **fail-closed**.
-
-Соседний каталог `AR-3-operator/` создаётся автоматически и хранит данные, веса, токены, рабочее состояние и закрытые артефакты. 
-
-**Запуск**
+Замените `OWNER/REPO` на адрес GitHub-репозитория проекта. Приведённые команды предназначены для новой установки:
 
 ```sh
-export AR03_RESOURCES="$(pwd)-operator"
+git clone https://github.com/OWNER/REPO.git arena-ar03
+cd arena-ar03
+export AR03_RESOURCES="$(dirname "$PWD")/arena-ar03-operator"
 
 uv sync --frozen --python 3.13
 uv pip install --python .venv/bin/python -r cases/ar-03/dataset/requirements.txt -r cases/ar-03/metric/requirements.txt
 
+cp -n .env.example .env
+chmod 600 .env
+nano .env
+```
+
+В `.env` должна быть одна строка с полным ключом LiteLLM, выданным вам, без слова `Bearer`:
+
+```dotenv
+AR03_LLM_API_KEY="ВСТАВЬТЕ_ПОЛНЫЙ_КЛЮЧ"
+```
+
+Файл читается автоматически: `source` и `export` ключа не нужны. `.env` исключён из Git, Docker context и исследовательского workspace. Ключ получает только доверенный процесс LLM-запросов; shell исследователей и runner его не получают.
+
+## Данные и подготовка
+
+Для автоматического скачивания автор проекта должен заранее прикрепить `ar03-data-100-100-200-v2.tar.gz` к GitHub Release с тегом **`ar03-dataset-v2`**. `bootstrap` строит URL по `remote.origin.url`. Без опубликованного asset скачивание вернёт 404; альтернативы — `--dataset-url` или `--dataset-archive`. [Инструкция автору по выпуску набора](cases/ar-03/deploy/OPERATIONS.md#публикация-компактного-набора-автором-проекта).
+
+```sh
 .venv/bin/python -B cases/ar-03/deploy/operatorctl.py bootstrap --resources "$AR03_RESOURCES"
-.venv/bin/python -B cases/ar-03/deploy/operatorctl.py prepare --resources "$AR03_RESOURCES" --mode pilot
+.venv/bin/python -B cases/ar-03/deploy/operatorctl.py prepare --resources "$AR03_RESOURCES" --mode main --max-solutions 15 --finalists 5 --output-count 1 --closed-source "$AR03_RESOURCES/data"
 ```
 
-Запуск сервисов и первая авторизация Codex через подписку ChatGPT:
+`bootstrap` устанавливает зафиксированные 400 страниц, веса, локальные Docker-образы и закреплённый runtime Hermes. `prepare` создаёт новую кампанию `main-01` и пустой журнал. Эти команды не запускают эволюцию, не вызывают исследовательскую LLM и не оценивают модели. Готовые данные не заменяются; `prepare` нельзя повторять поверх уже подготовленной кампании.
+
+## Проверка и запуск
+
+Необязательная проверка подключения делает **два коротких платных LLM-запроса** с синтетическим tool calling, без изображений и кандидатов:
 
 ```sh
-.venv/bin/python -B cases/ar-03/deploy/operatorctl.py start --resources "$AR03_RESOURCES"
-.venv/bin/python -B cases/ar-03/deploy/operatorctl.py containers-up --resources "$AR03_RESOURCES"
-.venv/bin/python -B cases/ar-03/deploy/operatorctl.py verify --resources "$AR03_RESOURCES"
-.venv/bin/python -B cases/ar-03/deploy/operatorctl.py login --resources "$AR03_RESOURCES"
+.venv/bin/python -B cases/ar-03/deploy/operatorctl.py llm-check --resources "$AR03_RESOURCES"
 ```
 
-Единственная команда запуска или продолжения подготовленного пилота:
+Когда готовы начать расходовать бюджет кампании и LLM, запустите самостоятельно:
 
 ```sh
-.venv/bin/python -B cases/ar-03/deploy/operatorctl.py run --resources "$AR03_RESOURCES" --source-ref 'Запуск или продолжение пилота владельцем проекта'
+.venv/bin/python -B cases/ar-03/deploy/operatorctl.py run --resources "$AR03_RESOURCES" --source-ref 'Запуск основной кампании AR-03 владельцем проекта'
 ```
 
-Повторная подготовка при продолжении не нужна: журнал, результаты и оставшийся бюджет сохраняются.
+`run` включает инфраструктуру, выполняет проверку изоляции и допуска, затем запускает штатный эволюционный цикл Arena. Прогресс по решениям и страницам показывается автоматически каждые пять секунд. Повторная команда `run` продолжает прежний журнал и сохранённую историю Hermes; заново выполнять `prepare` не нужно.
 
-Прогресс и экспорт завершённой кампании:
+## Результаты
+
+В отдельном терминале можно смотреть `progress --watch` или получить снимок `progress --json`. Графики и CSV автоматически сохраняются в `$AR03_RESOURCES/runs/main-01/private/progress/{train,public}`. Там есть реальные score, регрессии, родословная и штатная public AUC по порядку всех зарегистрированных решений, без baseline.
+
+После финализации или явной остановки кампании и завершения принятых оцениваний:
 
 ```sh
-.venv/bin/python -B cases/ar-03/deploy/operatorctl.py progress --resources "$AR03_RESOURCES"
-.venv/bin/python -B cases/ar-03/deploy/operatorctl.py export --resources "$AR03_RESOURCES"
+.venv/bin/python -B cases/ar-03/deploy/operatorctl.py export --resources "$AR03_RESOURCES" --output cases/ar-03/campaigns/main-01/publication
 ```
 
-Экспорт сохраняет разрешённую историю и снимки решений в `cases/ar-03/campaigns/pilot-01/publication/`, закрытые визуализации остаются у оператора.
+Этот экспорт содержит разрешённую историю, версии решений и графики train/public. Закрытые test-результаты, ключи и полные LLM-транскрипты остаются у оператора. Они не публикуются в GitHub вместе с результатами.
+
+Подробности установки, альтернативной загрузки, прогресса, транскриптов, финальных результатов и возобновления — в [OPERATIONS](cases/ar-03/deploy/OPERATIONS.md). Постановка и параметры — в [описании кейса](cases/ar-03/README.md) и [условиях кампании](cases/ar-03/campaigns/main-01/campaign.md). Воспроизводятся данные, версии и процедура; стохастический поиск LLM может предложить другие идеи и получить другие результаты.
+
+Исходное ядро — [Arena DeepPavlov](https://gitlab.deeppavlov.ai/deeppavlov/arena/-/commits/main); происхождение импорта и baseline записано в [provenance.json](cases/ar-03/provenance.json). Источник данных — PubTables-1M; условия распространения включены в [CDLA-Permissive-2.0](cases/ar-03/dataset/LICENSE-PubTables-1M.txt).

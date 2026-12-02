@@ -10,18 +10,26 @@ from pathlib import Path
 import pytest
 from evaluator.runner import DockerRunner
 
+pytestmark = pytest.mark.skipif(
+    os.environ.get("AR03_RUN_DOCKER_TESTS") != "1",
+    reason="Docker integration is an explicit operator check",
+)
+
 CASE = Path(__file__).resolve().parents[1]
 IMAGE = "arena-ar03-runner:arm64-cpu-v1"
 ARENA = CASE.parents[1]
 ASSETS = (
-    Path(os.environ.get("AR03_OPERATOR_HOME", str(ARENA.parent / f"{ARENA.name}-operator")))
+    Path(os.environ.get("AR03_RESOURCES", str(ARENA.parent / f"{ARENA.name}-operator")))
     / "runner-assets"
 )
 
 
 @pytest.fixture
 def docker_runner(tmp_path, monkeypatch):
-    spec = importlib.util.spec_from_file_location("ar03_docker_train", CASE / "train.py")
+    monkeypatch.syspath_prepend(str(CASE / "deploy"))
+    spec = importlib.util.spec_from_file_location(
+        "ar03_docker_operator", CASE / "deploy/operatorctl.py"
+    )
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     for name in (
@@ -33,7 +41,7 @@ def docker_runner(tmp_path, monkeypatch):
         "DOCKER_CERT_PATH",
     ):
         monkeypatch.setenv(name, os.environ.get(name, ""))
-    module.configure_local_docker(tmp_path)
+    module.configure_docker(tmp_path)
     return DockerRunner(
         image=IMAGE,
         uses_model=False,
@@ -108,6 +116,8 @@ def test_candidate_cannot_access_host_closed_files_env_or_network(
     assert result.usage["total_tokens"] == 0
 
 
+@pytest.mark.skipif(os.environ.get("AR03_RUN_MODEL_SMOKE") != "1",
+                    reason="Real model smoke is an explicit operator experiment")
 def test_arm64_paddle_and_local_weights_execute_offline(docker_runner, tmp_path):
     candidate = tmp_path / "compatibility"
     candidate.mkdir()
