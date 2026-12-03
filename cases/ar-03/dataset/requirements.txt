@@ -1,3 +1,0 @@
-# Dependencies for deterministic local page preparation.
-numpy==2.3.5
-opencv-python==5.1.0.95

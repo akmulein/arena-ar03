@@ -1,8 +1,0 @@
-**
-!runner/
-!runner/main.py
-!cases/
-!cases/ar-03/
-!cases/ar-03/harness/
-!cases/ar-03/harness/requirements-linux-cpu.txt
-!cases/ar-03/harness/constraints-linux-cpu.txt

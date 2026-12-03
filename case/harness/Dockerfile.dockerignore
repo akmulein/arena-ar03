@@ -1,0 +1,12 @@
+**
+!arena/
+arena/*
+!arena/runner/
+arena/runner/*
+!arena/runner/main.py
+!case/
+case/*
+!case/harness/
+case/harness/*
+!case/harness/requirements-linux-cpu.txt
+!case/harness/constraints-linux-cpu.txt
