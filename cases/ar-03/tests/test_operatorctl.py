@@ -45,7 +45,11 @@ def source_tree(tmp_path, operatorctl, monkeypatch, args):
         "RESEARCH.md",
         ".gitignore",
         "ways/baseline/solve.py",
+        "campaigns/main-01/campaign.md",
         "campaigns/main-01/start.md",
+        "campaigns/main-01/preparation.md",
+        "campaigns/main-01/metric-description.json",
+        "campaigns/main-01/preparations/README.md",
         "metric/score.py",
     ):
         path = case / name
@@ -82,6 +86,35 @@ def args(tmp_path):
         port=8799,
         resources=resources,
     )
+
+
+def test_private_reference_dispatches_without_using_train(operatorctl, tmp_path, monkeypatch):
+    calls = []
+    monkeypatch.setattr(
+        operatorctl, "_reference_private_baseline", lambda *args: calls.append(args), raising=False,
+    )
+    monkeypatch.setattr(operatorctl, "_reference_baseline",
+                        lambda *args: pytest.fail("private reference must not use train"))
+    args = argparse.Namespace(reference_split="private", reference_mode="cold")
+    config = {"synthetic": True}
+    operatorctl.reference_baseline(args, tmp_path, config)
+    assert calls == [(args, tmp_path, config)]
+
+
+@pytest.mark.parametrize("arguments", [
+    ["test-check"], ["test-prepare"], ["test-resume"], ["progress", "--execute"],
+])
+def test_removed_recovery_cli_is_rejected_before_lifecycle(
+    operatorctl, monkeypatch, capsys, arguments,
+):
+    monkeypatch.setattr(sys, "argv", ["operatorctl.py", *arguments])
+    monkeypatch.setattr(operatorctl, "lifecycle", lambda *args: pytest.fail(
+        "obsolete recovery arguments must not reach operator state",
+    ))
+    with pytest.raises(SystemExit) as failure:
+        operatorctl.main()
+    assert failure.value.code == 2
+    assert "error:" in capsys.readouterr().err
 
 
 def test_main_uses_full_train_and_keeps_closed_data_outside_workspace(
@@ -133,6 +166,55 @@ def test_main_uses_full_train_and_keeps_closed_data_outside_workspace(
     )
 
 
+def test_prepare_workspace_excludes_finished_campaign_and_grading_readmes(
+    operatorctl, source_tree, args,
+):
+    canary = "SECRET_FINAL_PRIVATE_RESULT"
+    arena = source_tree.parents[1]
+    (arena / "README.md").write_text(canary)
+    (source_tree / "README.md").write_text(canary)
+    for name in (
+        "campaigns/main-01/RESULTS.json", "campaigns/main-01/board/findings/final.md",
+        "campaigns/main-01/traces/final.json", "campaigns/main-01/results/test.json",
+        "campaigns/main-01/figures/private.svg", "campaigns/main-01/ways/S08/solve.py",
+        "ways/S08/solve.py",
+    ):
+        path = source_tree / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(canary)
+    operatorctl.prepare(args)
+    workspace = args.root / "research-workspace"
+    campaign = workspace / "cases/ar-03/campaigns/main-01"
+    assert {str(path.relative_to(campaign)) for path in campaign.rglob("*") if path.is_file()} == {
+        "campaign.md", "start.md", "preparation.md", "metric-description.json",
+        "preparations/README.md",
+    }
+    assert not (workspace / "cases/ar-03/ways/S08").exists()
+    safe_readme = (source_tree / "RESEARCH.md").read_text()
+    assert (workspace / "README.md").read_text() == safe_readme
+    assert (workspace / "cases/ar-03/README.md").read_text() == safe_readme
+    assert all(canary.encode() not in path.read_bytes()
+               for path in workspace.rglob("*") if path.is_file())
+    assert (arena / "README.md").read_text() == canary
+
+
+def test_sync_workspace_replaces_both_readmes_with_active_public_instructions(
+    operatorctl, source_tree, args, monkeypatch,
+):
+    (source_tree.parents[1] / "README.md").write_text("SECRET_FINAL_PRIVATE_RESULT")
+    (source_tree / "README.md").write_text("SECRET_FINAL_PRIVATE_RESULT")
+    operatorctl.prepare(args)
+    config = json.loads((args.root / "config.json").read_text())
+    calls = []
+    monkeypatch.setattr(operatorctl.subprocess, "run", lambda *args, **kwargs: calls.append(
+        json.loads(kwargs["input"]),
+    ))
+    operatorctl.sync_workspace([], {}, config)
+    assert calls[-1]["/workspace/README.md"] == operatorctl.active_instructions(config)
+    assert calls[-1]["/workspace/cases/ar-03/README.md"] == operatorctl.active_instructions(config)
+    assert "SECRET_FINAL_PRIVATE_RESULT" not in json.dumps(calls[-1])
+
+
 def test_train_bind_remains_readable_with_private_operator_umask(operatorctl, source_tree, args):
     previous = os.umask(0o077)
     try:
@@ -141,6 +223,85 @@ def test_train_bind_remains_readable_with_private_operator_umask(operatorctl, so
         os.umask(previous)
     assert (args.root / "private/data/train.jsonl").stat().st_mode & 0o777 == 0o644
     assert (args.root / "private").stat().st_mode & 0o777 == 0o700
+
+
+@pytest.mark.parametrize("mode", [0o444, 0o400, 0o555, 0o644])
+def test_macos_workspace_chown_restores_file_modes_on_error(
+    operatorctl, tmp_path, monkeypatch, mode
+):
+    monkeypatch.setattr(operatorctl.platform, "system", lambda: "Darwin")
+    workspace = tmp_path / "workspace"
+    workspace.mkdir()
+    path = workspace / "object"
+    path.write_text("unchanged object")
+    path.chmod(mode)
+    with pytest.raises(RuntimeError, match="chown failed"):
+        with operatorctl.writable_workspace_files(workspace):
+            assert path.stat().st_mode & 0o777 == mode | 0o200
+            raise RuntimeError("chown failed")
+    assert path.stat().st_mode & 0o777 == mode
+    assert path.read_text() == "unchanged object"
+
+
+def test_workspace_permissions_do_not_follow_symlinks_or_restore_replacements(
+    operatorctl, tmp_path, monkeypatch
+):
+    monkeypatch.setattr(operatorctl.platform, "system", lambda: "Darwin")
+    workspace = tmp_path / "workspace"
+    workspace.mkdir()
+    outside = tmp_path / "operator-private"
+    outside.mkdir()
+    secret = outside / "secret"
+    secret.write_text("closed")
+    secret.chmod(0o400)
+    (workspace / "directory-link").symlink_to(outside, target_is_directory=True)
+    (workspace / "file-link").symlink_to(secret)
+    original = workspace / "object"
+    original.write_text("original")
+    original.chmod(0o444)
+    with operatorctl.writable_workspace_files(workspace):
+        assert secret.stat().st_mode & 0o777 == 0o400
+        original.rename(workspace / "renamed-object")
+        original.write_text("replacement")
+        original.chmod(0o640)
+    assert secret.stat().st_mode & 0o777 == 0o400
+    assert (workspace / "renamed-object").stat().st_mode & 0o777 == 0o444
+    assert original.stat().st_mode & 0o777 == 0o640
+    with pytest.raises(OSError):
+        with operatorctl.writable_workspace_files(workspace / "directory-link"):
+            pytest.fail("symlink workspace must be rejected")
+
+
+def test_containers_up_stops_before_research_when_chown_fails(
+    operatorctl, tmp_path, monkeypatch
+):
+    monkeypatch.setattr(operatorctl.platform, "system", lambda: "Darwin")
+    workspace = tmp_path / "research-workspace"
+    workspace.mkdir()
+    path = workspace / "readonly-object"
+    path.write_text("object")
+    path.chmod(0o444)
+    monkeypatch.setitem(sys.modules, "security", SimpleNamespace(
+        image_pins=lambda root: {"researcher": "synthetic-image"},
+        SafetyGate=lambda root: SimpleNamespace(revoke=lambda: None),
+    ))
+    monkeypatch.setattr(operatorctl, "configure_docker", lambda private: None)
+    monkeypatch.setattr(operatorctl, "service_environment", lambda: {})
+    monkeypatch.setattr(operatorctl, "sync_workspace", lambda *a: pytest.fail("not initialized"))
+
+    def run(argv, **kwargs):
+        if argv[:2] == ["docker", "run"]:
+            assert path.stat().st_mode & 0o777 == 0o644
+            assert argv[argv.index("--network") + 1] == "none"
+            assert argv[argv.index("--cap-add") + 1] == "CHOWN"
+            raise operatorctl.subprocess.CalledProcessError(1, argv)
+
+    monkeypatch.setattr(operatorctl.subprocess, "run", run)
+    with pytest.raises(operatorctl.subprocess.CalledProcessError):
+        operatorctl.containers(
+            argparse.Namespace(command="containers-up"), tmp_path, {"port": 8799}
+        )
+    assert path.stat().st_mode & 0o777 == 0o444
 
 
 @pytest.mark.parametrize(

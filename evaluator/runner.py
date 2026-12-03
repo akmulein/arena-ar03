@@ -53,11 +53,13 @@ class RunnerError(RuntimeError):
         usage: dict[str, int] | None = None,
         wall_seconds: float | None = None,
         run_id: str | None = None,
+        exit_code: int | None = None,
     ) -> None:
         super().__init__(message)
         self.usage = usage
         self.wall_seconds = wall_seconds
         self.run_id = run_id
+        self.exit_code = exit_code
 
 
 @dataclass(frozen=True)
@@ -419,7 +421,7 @@ class DockerRunner:
         except subprocess.TimeoutExpired:
             raise RunnerError("runner timed out") from None
         if status != 0:
-            raise RunnerError("runner failed")
+            raise RunnerError("runner failed", exit_code=status)
         return bytes(output)
 
     @staticmethod

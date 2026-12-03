@@ -16,7 +16,7 @@ import pytest
 from evaluator.client import pack_candidate
 from evaluator.reliability import empty_usage
 from evaluator.runner import SolveResult
-from evaluator.search import Journal
+from evaluator.search import Journal, Resources
 from evaluator.service import Settings
 from evaluator.service import create_app as closed_app
 from evaluator.train import TrainSettings
@@ -112,7 +112,7 @@ def datasets(private):
 
 
 @pytest.fixture
-def operator_root(tmp_path, private, datasets):
+def operator_root(tmp_path, private, datasets, request):
     (tmp_path / "research-token").write_text("research-token")
     for split in ("admin", "train", "public", "private"):
         (private / f"{split}-token").write_text(split + "-token")
@@ -125,6 +125,8 @@ def operator_root(tmp_path, private, datasets):
         "evaluation_ids": ["synthetic-train"],
         "services": {split: "http://" + split + ".test" for split in datasets},
     }
+    if getattr(request, "param", None) == "main":
+        config["mode"] = "main"
     (tmp_path / "config.json").write_text(json.dumps(config))
     return tmp_path
 
@@ -318,6 +320,71 @@ def test_train_public_results_and_progress_use_trusted_scores(registered):
     assert (api["root"] / "progress/lineage.svg").is_file()
 
 
+def test_obsolete_train_retry_approval_cannot_repeat_finished_failure(registered, control):
+    api = registered
+    candidate = api["journal"].registered_candidate(api["candidate_id"])
+    measurement = "check-" + "a" * 32
+    identifiers = ["synthetic-train"]
+    comparison = {
+        "split": "train", "dataset_id": "synthetic",
+        "subset_id": control._digest(identifiers), "conditions_id": "wire-v1-train-warm-v1",
+    }
+    api["journal"].begin(measurement, api["candidate_id"], **comparison)
+    api["journal"].finish(
+        measurement, solver=Resources(0, 1.0), judge=Resources(0, 0.0),
+        error="synthetic saved solver failure",
+    )
+    evaluation_id = control._digest([candidate["digest"], identifiers])
+    binding = api["private"] / "bindings" / f"{measurement}.json"
+    binding.parent.mkdir(exist_ok=True)
+    binding.write_text(json.dumps({
+        "measurement": measurement, "candidate_id": api["candidate_id"],
+        "comparison": comparison, "split": "train", "status": "finished",
+        "evaluation_id": evaluation_id,
+    }))
+    approval = api["private"] / "train-retries" / measurement / "authorization.json"
+    approval.parent.mkdir(parents=True)
+    approval.write_text(json.dumps({
+        "measurement": measurement, "candidate_id": api["candidate_id"],
+        "digest": candidate["digest"], "evaluation_id": evaluation_id,
+    }))
+    before = api["journal"].export()
+    response = api["broker"].post("/evaluate", headers=api["headers"], json={
+        "candidate_id": api["candidate_id"], "split": "train",
+    })
+    assert response.status_code == 200, response.text
+    assert response.json() == {
+        "measurement": measurement, "evaluation_id": evaluation_id, "status": "FAILED",
+    }
+    assert api["journal"].export() == before
+
+
+def test_unconfirmed_submission_still_retries_the_same_measurement(
+    registered, control, monkeypatch,
+):
+    api = registered
+    connect = control.httpx.Client
+
+    def unavailable(**kwargs):
+        raise httpx.ConnectError("synthetic unavailable backend")
+
+    monkeypatch.setattr(control.httpx, "Client", unavailable)
+    rejected = api["broker"].post("/evaluate", headers=api["headers"], json={
+        "candidate_id": api["candidate_id"], "split": "train",
+    })
+    assert rejected.status_code == 503
+    measurement, = api["journal"].status()["running"]
+    binding = api["private"] / "bindings" / f"{measurement}.json"
+    assert json.loads(binding.read_text())["status"] == "retryable"
+    monkeypatch.setattr(control.httpx, "Client", connect)
+    result = evaluate(api, "train")
+    assert result.json()["metrics"]["score"] == 0.625
+    measurements = api["journal"].export()["measurements"]
+    assert len(measurements) == 1 and measurements[0]["measurement_id"] == measurement
+    assert measurements[0]["state"] == "succeeded"
+    assert json.loads(binding.read_text())["status"] == "finished"
+
+
 @pytest.fixture
 def finalized(registered):
     evaluate(registered, "public")
@@ -450,3 +517,27 @@ def test_revoke_during_result_fetch_requires_fresh_verification_and_admission(
     ).status_code == 200
     assert api["broker"].get(result_path, headers=api["headers"]).status_code == 200
     assert api["journal"].status()["running"] == []
+
+
+@pytest.mark.parametrize("operator_root", ["main"], indirect=True)
+def test_main_requires_full_feedback_before_next_proposal(registered):
+    api = registered
+    broker, headers = api["broker"], api["headers"]
+    candidate = api["candidate_id"]
+    def status():
+        return broker.get("/status", headers=headers).json()["candidate_feedback"][0]
+    def propose():
+        return broker.post("/propose", headers=headers, json=api["proposal"])
+    assert status()["missing"] == ["train", "public"]
+    assert propose().status_code == 409
+    assert broker.post("/evaluate", headers=headers, json={
+        "candidate_id": candidate, "split": "public",
+    }).status_code == 409
+    evaluate(api, "train")
+    assert status()["missing"] == ["public"]
+    assert propose().status_code == 409
+    assert api["journal"].status()["proposed"] == 1
+    evaluate(api, "public")
+    item = status()
+    assert item["missing"] == []
+    assert item["train"]["score"] == item["public"]["score"] == 0.625

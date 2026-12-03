@@ -7,7 +7,6 @@
 !common/*.md
 !prompts/
 !prompts/*.md
-!README.md
 !AGENTS.md
 !cases/
 !cases/ar-03/

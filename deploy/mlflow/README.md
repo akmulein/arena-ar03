@@ -4,7 +4,7 @@
 
 Тела запросов и ответов передаются потоком: `proxy_request_buffering off`, `proxy_buffering off`, `proxy_http_version 1.1`. Явный HTTP/1.1 нужен для потоковой передачи chunked-запросов в nginx 1.28. Proxy не накапливает тела артефактов в `/tmp` на tmpfs; предел HTTP-тела остаётся 256 MiB. Лимиты памяти, сети и тома задаёт Compose установки.
 
-При подготовке release сохраняйте путь `deploy/mlflow/operator-nginx.conf` относительно корня исходников. Все три существующих Compose подключают его через относительный путь к корню release. Проверка `tests/test_mlflow_deploy.py` разбирает Compose и проверяет readonly mount общего файла; новый потребитель должен быть включён в этот тест.
+При подготовке release сохраняйте путь `deploy/mlflow/operator-nginx.conf` относительно корня исходников. Подключайте его в Compose через readonly mount общего файла и проверяйте разрешённую операторскую сеть в конфигурации потребителя. Исторические Compose кейсов SC35/SC71 в текущий пакет проекта не входят.
 
 ## Экспорт крупных записей
 
@@ -21,7 +21,6 @@
 Перед передачей изменений этого конфига или развёртывания выполните из корня репозитория:
 
 ```bash
-uv run pytest tests/test_mlflow_deploy.py
 uv run python tests/mlflow_proxy_smoke.py
 ```
 

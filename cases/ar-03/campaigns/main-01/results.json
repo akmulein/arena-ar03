@@ -1,0 +1,613 @@
+{
+  "schema_version": 1,
+  "campaign": {
+    "id": "main-01",
+    "status": "complete",
+    "date": "2026-12-03",
+    "registered_solutions": 15,
+    "finalists": [
+      "S08",
+      "S09",
+      "S13",
+      "S07",
+      "S02"
+    ],
+    "winner": "S08",
+    "sizes": {
+      "train": 100,
+      "public": 100,
+      "private": 200
+    },
+    "execution_modes": {
+      "train": "warm",
+      "public": "cold",
+      "private": "cold"
+    },
+    "metric": "ar03-baseline-teds-v1"
+  },
+  "baseline": {
+    "code": "../../ways/baseline",
+    "train_public_source": "S01 (identical source files)",
+    "private": {
+      "candidate_id": "baseline-reference",
+      "digest": "6533507f64ad5ffa9c49ff9fddb9628dc1bcc7bacb53de91c839007ed93a865b",
+      "score": 0.7616582520725019,
+      "solver_tokens": 0,
+      "solver_unreported_attempts": 0,
+      "judge_tokens": 0,
+      "judge_unreported_attempts": 0,
+      "solver_seconds": 6221.4297629152425,
+      "judge_seconds": 259.34941779403016
+    }
+  },
+  "solutions": [
+    {
+      "solution_id": "S01",
+      "parents": [],
+      "hypothesis": "Baseline reference: DocLayout-YOLO + SLANet_plus + PP-OCRv6_tiny_rec as shipped.",
+      "change": "Exact copy of cases/ar-03/ways/baseline; no algorithm changes.",
+      "train": {
+        "score": 0.8042616545396504,
+        "elapsed_seconds": 385.222847,
+        "measurement_id": "check-e4f5ae123fd04c3f8e75d3cd0aa665bd"
+      },
+      "public": {
+        "score": 0.779643651741265,
+        "elapsed_seconds": 585.90682,
+        "measurement_id": "check-c7853101eb7f446abf4ae1c3d3b35904"
+      },
+      "private": null
+    },
+    {
+      "solution_id": "S02",
+      "parents": [
+        "S01"
+      ],
+      "hypothesis": "Pages zeroed by all-or-nothing grid validation and tables dropped on HTML/bbox count mismatch can be recovered without changing models.",
+      "change": "Sanitize SLANet grid (fill holes, resolve spans), synthesize cell boxes from grid when bbox count mismatches, isolate per-table recover/OCR failures instead of emptying the page.",
+      "train": {
+        "score": 0.8113667140634598,
+        "elapsed_seconds": 398.737404,
+        "measurement_id": "check-dd1983630cc64794ac165b9c3512bf7d"
+      },
+      "public": {
+        "score": 0.8085757471401682,
+        "elapsed_seconds": 730.060117,
+        "measurement_id": "check-b3f39665e5c84ee7bb5afb8bc908d483"
+      },
+      "private": {
+        "candidate_id": "S02",
+        "digest": "a53eb29df47539b4a20461a904e20de93ba4049ac2644ed46df54a8b59d3810c",
+        "score": 0.7895836865225252,
+        "solver_tokens": 0,
+        "solver_unreported_attempts": 0,
+        "judge_tokens": 0,
+        "judge_unreported_attempts": 0,
+        "solver_seconds": 4788.983010413824,
+        "judge_seconds": 211.33375530247577
+      }
+    },
+    {
+      "solution_id": "S03",
+      "parents": [
+        "S02"
+      ],
+      "hypothesis": "Low cell_f1 on multi-line and long cells is caused by feeding whole (multi-line or over-wide) cell crops to a single-line recognizer; line-band segmentation and whitespace chunking should recover text.",
+      "change": "Replace whole-cell OCR with rule-masked projection line segmentation, per-band upscaling, whitespace-based splitting of wide lines, and space-joined reassembly; keep S02 structural sanitization.",
+      "train": {
+        "score": 0.677489063496659,
+        "elapsed_seconds": 774.189497,
+        "measurement_id": "check-7c1a4bf450fd490f8584aebf221ad57f"
+      },
+      "public": {
+        "score": 0.7066091510295999,
+        "elapsed_seconds": 678.424882,
+        "measurement_id": "check-993cef9bbe5d47d59483cec2774d5c97"
+      },
+      "private": null
+    },
+    {
+      "solution_id": "S04",
+      "parents": [
+        "S02"
+      ],
+      "hypothesis": "S03 showed line-band OCR helps multi-line cells but morphological rule removal destroyed glyph strokes; removing only the stroke-erasing step should keep the multi-line gain and restore normal-cell accuracy.",
+      "change": "S03 line-band segmentation, per-band upscaling and whitespace wide-split, but with rule removal disabled (ink mask unchanged); structural sanitization from S02 retained.",
+      "train": {
+        "score": 0.7988164739198848,
+        "elapsed_seconds": 591.032602,
+        "measurement_id": "check-6a65e6fce6a645f088bbd0d3d34f17bc"
+      },
+      "public": {
+        "score": 0.8064798887414577,
+        "elapsed_seconds": 460.617314,
+        "measurement_id": "check-308864ec1c6743e8a3cfa82444b834df"
+      },
+      "private": null
+    },
+    {
+      "solution_id": "S05",
+      "parents": [
+        "S02"
+      ],
+      "hypothesis": "SLANet cell boxes are text-tight and cut glyphs at the crop edge; widening each crop to the midpoint between adjacent column/row text edges recovers cut characters without reading into the neighbour cell body",
+      "change": "OCR crop box rebuilt from median per-column/row boundaries of single-span cells (midline tiling, table-clamped), line-band splitting retained only for the widened crop",
+      "train": {
+        "score": 0.8078335949019356,
+        "elapsed_seconds": 911.194491,
+        "measurement_id": "check-56231936e93d45c281cdaaadf52a92db"
+      },
+      "public": {
+        "score": 0.7990100821096948,
+        "elapsed_seconds": 747.057164,
+        "measurement_id": "check-eb545e161f04499a83a0b459e9d17766"
+      },
+      "private": null
+    },
+    {
+      "solution_id": "S06",
+      "parents": [
+        "S02"
+      ],
+      "hypothesis": "Each cell has two failure modes (tight crop truncates glyphs, wide crop pulls neighbour ink); recognizing both and keeping the reading with higher recognizer confidence removes truncation without accepting contamination, and needs no page-specific rule",
+      "change": "per-cell dual crop (tight SLANet box + midpoint-tiled box), batch recognition of both, select by rec_score with 0.02 margin and longer-text tie-break; no band splitting",
+      "train": {
+        "score": 0.8296864088140972,
+        "elapsed_seconds": 1098.949664,
+        "measurement_id": "check-fd1185368f5d4d5db230fd6ddfc1ec56"
+      },
+      "public": {
+        "score": 0.8184791166312562,
+        "elapsed_seconds": 904.348273,
+        "measurement_id": "check-e88ef3e2920145e68ed81c24e15e0db8"
+      },
+      "private": null
+    },
+    {
+      "solution_id": "S07",
+      "parents": [
+        "S06"
+      ],
+      "hypothesis": "Multi-line cells are the residual text loss: a per-line reading (ink bands joined with spaces) is correct when each band is clean, and its minimum band confidence is high; adding it as a third candidate behind a stricter confidence gate captures S04's multi-line gains without its fragmenting losses",
+      "change": "third per-cell reading = tight crop split into >=2 ink bands, recognized per band, joined with spaces; accepted only if min(band rec_score) > best(tight,wide) + 0.06",
+      "train": {
+        "score": 0.8375382412078879,
+        "elapsed_seconds": 1179.496443,
+        "measurement_id": "check-97a4a3b7c7e9429480153aef7db6ac80"
+      },
+      "public": {
+        "score": 0.834612857214685,
+        "elapsed_seconds": 824.711908,
+        "measurement_id": "check-d0922ce7989843debb23a6413b0d720c"
+      },
+      "private": {
+        "candidate_id": "S07",
+        "digest": "b5cb2da0f735e97d3afc100872d856b611f7a920cab844005cbc063966f21953",
+        "score": 0.8172118804235119,
+        "solver_tokens": 0,
+        "solver_unreported_attempts": 0,
+        "judge_tokens": 0,
+        "judge_unreported_attempts": 0,
+        "solver_seconds": 6575.308118167566,
+        "judge_seconds": 226.1724474541843
+      }
+    },
+    {
+      "solution_id": "S08",
+      "parents": [
+        "S07"
+      ],
+      "hypothesis": "Multi-line cells that are also horizontally truncated are covered by no current view: tight bands cut the right edge, wide whole-crop mashes lines. Bands taken on the widened crop should read both correctly and pass the same confidence gate",
+      "change": "adds a fourth per-cell reading: ink bands of the midpoint-tiled crop, joined with spaces, accepted only if min(band rec_score) > current best + 0.06",
+      "train": {
+        "score": 0.8383074940222122,
+        "elapsed_seconds": 817.147023,
+        "measurement_id": "check-b3073437e16646809e14da6947e970a4"
+      },
+      "public": {
+        "score": 0.8353105971860996,
+        "elapsed_seconds": 686.473438,
+        "measurement_id": "check-0d6b8ce774c344949946a4d60d9e6c76"
+      },
+      "private": {
+        "candidate_id": "S08",
+        "digest": "273ed8ed3328f44298e1becf57434fe4c5b0fad14c73d0a4cd1f302b5c21bfeb",
+        "score": 0.8190859585536796,
+        "solver_tokens": 0,
+        "solver_unreported_attempts": 0,
+        "judge_tokens": 0,
+        "judge_unreported_attempts": 0,
+        "solver_seconds": 6392.146721661324,
+        "judge_seconds": 204.60328229214065
+      }
+    },
+    {
+      "solution_id": "S09",
+      "parents": [
+        "S07"
+      ],
+      "hypothesis": "Midpoint tiling guesses the cell boundary in the blank gap; when the table is ruled, the true boundary is inked. Snapping each estimated boundary to a nearby detected ruling line makes the widened crop exactly cell-shaped, cutting both glyph truncation and neighbour bleed",
+      "change": "detect vertical/horizontal ruled lines inside the table bbox by morphology; snap the median-tiling boundary to the nearest line within 2% of table extent, keep estimate otherwise; also reject band readings that contain an empty band (review fix)",
+      "train": {
+        "score": 0.8368322915758805,
+        "elapsed_seconds": 769.807876,
+        "measurement_id": "check-ce6eb6e0179b45398c197519ff1ccfd8"
+      },
+      "public": {
+        "score": 0.8346965925819628,
+        "elapsed_seconds": 500.910195,
+        "measurement_id": "check-bdfe87c5cbaf4b4eafbaf88b6b85c515"
+      },
+      "private": {
+        "candidate_id": "S09",
+        "digest": "735cb03db6c6ba8745f51c1ef7e077f227ccbd313c9bece6ebee7ace4f11065d",
+        "score": 0.8166876836772221,
+        "solver_tokens": 0,
+        "solver_unreported_attempts": 0,
+        "judge_tokens": 0,
+        "judge_unreported_attempts": 0,
+        "solver_seconds": 5388.741309213219,
+        "judge_seconds": 186.4838923299685
+      }
+    },
+    {
+      "solution_id": "S10",
+      "parents": [
+        "S08"
+      ],
+      "hypothesis": "Short cells (height < 40 px) lose accuracy when the recognizer resizes them down/up from a tiny crop; a 2x cubic-scaled tight crop gives the resizer a cleaner source, and the confidence gate keeps the original reading when scaling does not help",
+      "change": "adds a fifth per-cell reading: 2x INTER_CUBIC upscale of the tight crop when crop height < 40, accepted only if rec_score > current best + 0.03",
+      "train": {
+        "score": 0.8376005369903397,
+        "elapsed_seconds": 949.383003,
+        "measurement_id": "check-2fe4eaedd14d4eb6904cac516d104502"
+      },
+      "public": {
+        "score": 0.8337080098690342,
+        "elapsed_seconds": 590.049297,
+        "measurement_id": "check-ad8a9b9fb1124dd4bc0bbd68ac2c2fee"
+      },
+      "private": null
+    },
+    {
+      "solution_id": "S11",
+      "parents": [
+        "S07"
+      ],
+      "hypothesis": "A cell is usually cut on one side only; widening both sides at once risks pulling a full neighbour word. Two one-sided crops (to the left boundary, to the right boundary) add the missing ink while keeping the opposite edge tight, and the confidence gate chooses among them",
+      "change": "replaces the single both-side wide view with two one-sided horizontal expansions of the tight crop (vertical extent unchanged), each gated at +0.02 rec_score over the current best",
+      "train": {
+        "score": 0.8261788735198783,
+        "elapsed_seconds": 907.034433,
+        "measurement_id": "check-f9155ff9611e46c5ad7f06830fc96407"
+      },
+      "public": {
+        "score": 0.8266970485015915,
+        "elapsed_seconds": 538.806281,
+        "measurement_id": "check-7ddc763b6ba04392adf7103f6a839f6f"
+      },
+      "private": null
+    },
+    {
+      "solution_id": "S12",
+      "parents": [
+        "S07"
+      ],
+      "hypothesis": "Per-cell the three crops are independent-ish reads of the same pixels; when two of them produce exactly the same string and the confidence winner differs, the agreeing pair is the safer reading, and exact agreement avoids the correlated-error risk of character-level voting",
+      "change": "keeps tight/wide/band texts as votes; adds a 2x upscale view for short single-line cells so a third vote exists; switches to an exact two-of-three consensus when it differs from the confidence winner",
+      "train": {
+        "score": 0.8361820920408917,
+        "elapsed_seconds": 921.78271,
+        "measurement_id": "check-a22db7fe2c8b44a38bf1ac5643a02a57"
+      },
+      "public": {
+        "score": 0.8327363875531906,
+        "elapsed_seconds": 621.635591,
+        "measurement_id": "check-f8a319c40aa24b07bf578b086804a324"
+      },
+      "private": null
+    },
+    {
+      "solution_id": "S13",
+      "parents": [
+        "S07"
+      ],
+      "hypothesis": "About 12% of predicted cells come back empty, and ~300 reference text cells have no predicted text at all; an empty reading usually means the crop was too tight or too small, so a second pass on the 2x-scaled widened crop should recover text that the first pass missed",
+      "change": "after the usual tight/wide/band selection, cells still reading empty are re-recognized once from the 2x upscaled wide crop; any non-empty retry replaces the empty string",
+      "train": {
+        "score": 0.8371388017219376,
+        "elapsed_seconds": 758.626501,
+        "measurement_id": "check-79fd35861db14fa989eb383877566a50"
+      },
+      "public": {
+        "score": 0.8346306955450555,
+        "elapsed_seconds": 518.091494,
+        "measurement_id": "check-26a482a37fdc40358e8c3c8fc057c727"
+      },
+      "private": {
+        "candidate_id": "S13",
+        "digest": "78f6e54c9703a86ca869a05d9e65811f274c503b0c82b78c018b4bc05cb40359",
+        "score": 0.8171880299633023,
+        "solver_tokens": 0,
+        "solver_unreported_attempts": 0,
+        "judge_tokens": 0,
+        "judge_unreported_attempts": 0,
+        "solver_seconds": 5579.016368541401,
+        "judge_seconds": 198.23905179626308
+      }
+    },
+    {
+      "solution_id": "S14",
+      "parents": [
+        "S07"
+      ],
+      "hypothesis": "The largest untapped bucket is span splitting: when SLANet cuts one cell into two adjacent boxes, the gap between them contains ink down the whole row band, while a true column boundary shows a tall white valley. Deciding merges from pixels (not bboxes, which carry no signal) can recover those colspan cells",
+      "change": "after OCR, for each row merge horizontally adjacent single cells whose gap (a) is narrow relative to cell width and (b) has no white valley >= 0.8 of the row band; merged text is joined and the grid is renumbered",
+      "train": {
+        "score": 0.7752061507981332,
+        "elapsed_seconds": 695.802238,
+        "measurement_id": "check-59e6addfdb234b018fc369723998f5cb"
+      },
+      "public": {
+        "score": 0.7739050035417708,
+        "elapsed_seconds": 712.785975,
+        "measurement_id": "check-bde44d9cdb684bbf88a7ca653bf60b9a"
+      },
+      "private": null
+    },
+    {
+      "solution_id": "S15",
+      "parents": [
+        "S07"
+      ],
+      "hypothesis": "S14 showed the ink-valley test fires far too broadly when the gap allowance is loose; the true split-cell case is boxes that touch or overlap by a few pixels. Restricting merges to gaps of at most 3 px (and <10% of cell width), requiring a flat valley, and capping two merges per table should keep the signal and drop the collateral damage",
+      "change": "valley merge restricted to gap in (0,3]px and <=10% cell width, valley threshold 0.9, max 2 merges per table",
+      "train": {
+        "score": 0.8263362635163872,
+        "elapsed_seconds": 812.728865,
+        "measurement_id": "check-0a67dde0d37c4c59adf15ba78e32be3b"
+      },
+      "public": {
+        "score": 0.8152706089717832,
+        "elapsed_seconds": 1004.80496,
+        "measurement_id": "check-664e57c530024ceaa7379431ae26309e"
+      },
+      "private": null
+    }
+  ],
+  "private_comparison": [
+    {
+      "candidate": "Baseline",
+      "metrics": {
+        "candidate_id": "baseline-reference",
+        "digest": "6533507f64ad5ffa9c49ff9fddb9628dc1bcc7bacb53de91c839007ed93a865b",
+        "score": 0.7616582520725019,
+        "solver_tokens": 0,
+        "solver_unreported_attempts": 0,
+        "judge_tokens": 0,
+        "judge_unreported_attempts": 0,
+        "solver_seconds": 6221.4297629152425,
+        "judge_seconds": 259.34941779403016
+      },
+      "quality": {
+        "pages": 200,
+        "teds": 0.7616582520725019,
+        "teds_struct": 0.8802440338086467,
+        "cell_f1": 0.4935440076258702,
+        "numeric_accuracy": 0.6739440639269406,
+        "errors": 7,
+        "detection_precision": 0.9755102040816327,
+        "detection_recall": 1.0,
+        "detection_f1": 0.987603305785124,
+        "detection_tp": 239,
+        "detection_fp": 6,
+        "detection_fn": 0
+      },
+      "gain_pp": 0.0,
+      "gain_relative_percent": 0.0,
+      "runner_seconds_per_page": 31.107148814576213,
+      "zero_scores": 9,
+      "zero_reasons": {
+        "metric_zero": 2,
+        "recognition_error": 7
+      }
+    },
+    {
+      "candidate": "S08",
+      "metrics": {
+        "candidate_id": "S08",
+        "digest": "273ed8ed3328f44298e1becf57434fe4c5b0fad14c73d0a4cd1f302b5c21bfeb",
+        "score": 0.8190859585536796,
+        "solver_tokens": 0,
+        "solver_unreported_attempts": 0,
+        "judge_tokens": 0,
+        "judge_unreported_attempts": 0,
+        "solver_seconds": 6392.146721661324,
+        "judge_seconds": 204.60328229214065
+      },
+      "quality": {
+        "pages": 200,
+        "teds": 0.8190859585536796,
+        "teds_struct": 0.91002445459335,
+        "cell_f1": 0.5415124272871497,
+        "numeric_accuracy": 0.766837899543379,
+        "errors": 1,
+        "detection_precision": 0.9753086419753086,
+        "detection_recall": 0.9916317991631799,
+        "detection_f1": 0.983402489626556,
+        "detection_tp": 237,
+        "detection_fp": 6,
+        "detection_fn": 2
+      },
+      "gain_pp": 5.742770648117768,
+      "gain_relative_percent": 7.53982594226672,
+      "runner_seconds_per_page": 31.96073360830662,
+      "zero_scores": 1,
+      "zero_reasons": {
+        "process_exit_1": 1
+      }
+    },
+    {
+      "candidate": "S07",
+      "metrics": {
+        "candidate_id": "S07",
+        "digest": "b5cb2da0f735e97d3afc100872d856b611f7a920cab844005cbc063966f21953",
+        "score": 0.8172118804235119,
+        "solver_tokens": 0,
+        "solver_unreported_attempts": 0,
+        "judge_tokens": 0,
+        "judge_unreported_attempts": 0,
+        "solver_seconds": 6575.308118167566,
+        "judge_seconds": 226.1724474541843
+      },
+      "quality": {
+        "pages": 200,
+        "teds": 0.8172118804235119,
+        "teds_struct": 0.91002445459335,
+        "cell_f1": 0.5424587380667427,
+        "numeric_accuracy": 0.769406392694064,
+        "errors": 1,
+        "detection_precision": 0.9753086419753086,
+        "detection_recall": 0.9916317991631799,
+        "detection_f1": 0.983402489626556,
+        "detection_tp": 237,
+        "detection_fp": 6,
+        "detection_fn": 2
+      },
+      "gain_pp": 5.555362835100997,
+      "gain_relative_percent": 7.293773578878238,
+      "runner_seconds_per_page": 32.876540590837834,
+      "zero_scores": 1,
+      "zero_reasons": {
+        "process_exit_1": 1
+      }
+    },
+    {
+      "candidate": "S13",
+      "metrics": {
+        "candidate_id": "S13",
+        "digest": "78f6e54c9703a86ca869a05d9e65811f274c503b0c82b78c018b4bc05cb40359",
+        "score": 0.8171880299633023,
+        "solver_tokens": 0,
+        "solver_unreported_attempts": 0,
+        "judge_tokens": 0,
+        "judge_unreported_attempts": 0,
+        "solver_seconds": 5579.016368541401,
+        "judge_seconds": 198.23905179626308
+      },
+      "quality": {
+        "pages": 200,
+        "teds": 0.8171880299633023,
+        "teds_struct": 0.91002445459335,
+        "cell_f1": 0.5421804113668625,
+        "numeric_accuracy": 0.7695490867579908,
+        "errors": 1,
+        "detection_precision": 0.9753086419753086,
+        "detection_recall": 0.9916317991631799,
+        "detection_f1": 0.983402489626556,
+        "detection_tp": 237,
+        "detection_fp": 6,
+        "detection_fn": 2
+      },
+      "gain_pp": 5.552977789080038,
+      "gain_relative_percent": 7.290642192834085,
+      "runner_seconds_per_page": 27.895081842707004,
+      "zero_scores": 1,
+      "zero_reasons": {
+        "process_exit_1": 1
+      }
+    },
+    {
+      "candidate": "S09",
+      "metrics": {
+        "candidate_id": "S09",
+        "digest": "735cb03db6c6ba8745f51c1ef7e077f227ccbd313c9bece6ebee7ace4f11065d",
+        "score": 0.8166876836772221,
+        "solver_tokens": 0,
+        "solver_unreported_attempts": 0,
+        "judge_tokens": 0,
+        "judge_unreported_attempts": 0,
+        "solver_seconds": 5388.741309213219,
+        "judge_seconds": 186.4838923299685
+      },
+      "quality": {
+        "pages": 200,
+        "teds": 0.8166876836772221,
+        "teds_struct": 0.91002445459335,
+        "cell_f1": 0.5407887778674608,
+        "numeric_accuracy": 0.7664098173515982,
+        "errors": 1,
+        "detection_precision": 0.9753086419753086,
+        "detection_recall": 0.9916317991631799,
+        "detection_f1": 0.983402489626556,
+        "detection_tp": 237,
+        "detection_fp": 6,
+        "detection_fn": 2
+      },
+      "gain_pp": 5.502943160472018,
+      "gain_relative_percent": 7.224950488619131,
+      "runner_seconds_per_page": 26.943706546066096,
+      "zero_scores": 1,
+      "zero_reasons": {
+        "process_exit_1": 1
+      }
+    },
+    {
+      "candidate": "S02",
+      "metrics": {
+        "candidate_id": "S02",
+        "digest": "a53eb29df47539b4a20461a904e20de93ba4049ac2644ed46df54a8b59d3810c",
+        "score": 0.7895836865225252,
+        "solver_tokens": 0,
+        "solver_unreported_attempts": 0,
+        "judge_tokens": 0,
+        "judge_unreported_attempts": 0,
+        "solver_seconds": 4788.983010413824,
+        "judge_seconds": 211.33375530247577
+      },
+      "quality": {
+        "pages": 200,
+        "teds": 0.7895836865225252,
+        "teds_struct": 0.9146779199398849,
+        "cell_f1": 0.4995285896511563,
+        "numeric_accuracy": 0.713755707762557,
+        "errors": 0,
+        "detection_precision": 0.9755102040816327,
+        "detection_recall": 1.0,
+        "detection_f1": 0.987603305785124,
+        "detection_tp": 239,
+        "detection_fp": 6,
+        "detection_fn": 0
+      },
+      "gain_pp": 2.7925434450023268,
+      "gain_relative_percent": 3.666399513697516,
+      "runner_seconds_per_page": 23.944915052069117,
+      "zero_scores": 0,
+      "zero_reasons": {}
+    }
+  ],
+  "public_auc": {
+    "integration": "right_step",
+    "recorded": 12.349523391636675,
+    "recorded_horizon": 15,
+    "includes_registered_baseline_copy_S01": true,
+    "excluding_baseline_S01": 11.56987973989541,
+    "excluding_baseline_horizon": 14
+  },
+  "provenance": {
+    "sources": "Native completed evaluator records and immutable search journal, exported after finalization.",
+    "history": "history.json",
+    "evaluated_sources": "../../ways/README.md",
+    "research_traces": "traces/README.md",
+    "page_answers_released": false,
+    "ground_truth_released": false
+  },
+  "notes": [
+    "All private scores include all 200 pages, including measured zeros.",
+    "Only the five selected finalists and the separate original baseline were evaluated on private.",
+    "Recorded runner time includes measured technical attempts and is not batch wall-clock duration.",
+    "Private aggregate results were released by the project owner only after the campaign ended.",
+    "Private per-page examples, references, answers, raw operator logs and credentials are not part of this package.",
+    "Research-agent LLM usage is separate; solver and deterministic metric token counts are zero."
+  ]
+}

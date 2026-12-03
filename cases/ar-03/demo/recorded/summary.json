@@ -1,0 +1,34 @@
+{
+  "status": "complete",
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "harness": "Hermes",
+  "hermes_revision": "86fa9e6ca1de7ee71132d2be0103f3e37d1fa872",
+  "solver": "S08",
+  "tasks": [
+    {
+      "image_id": "PMC4967509_3",
+      "response": "Готово.\n\n- **Результат:** `answers/PMC4967509_3.json`\n- **Таблиц:** 2\n- **Ячеек:** 92 (из них 84 непустых)\n- **Программная проверка:** пройдена (`valid: true`) — сетка покрыта ровно один раз, границы `r0/r1/c0/c1` и текстовые поля корректны; размер изображения 753×1000\n- **TEDS:** инструмент проверки его не вернул, поэтому измеренного значения нет\n\nПроверка подтверждает корректность структуры JSON, а не безошибочность OCR.",
+      "recognition": {
+        "valid": true,
+        "tables": 2,
+        "cells": 92,
+        "nonempty_cells": 84,
+        "runner_seconds": 11.388193000108004,
+        "output": "answers/PMC4967509_3.json"
+      }
+    },
+    {
+      "image_id": "PMC4608101_2",
+      "response": "Готово по странице `PMC4608101_2`.\n\n- Файл: [answers/PMC4608101_2.json](answers/PMC4608101_2.json) (`[HOST]/arena-ar03/answers/PMC4608101_2.json`)\n- Таблиц: 1\n- Ячеек: 112, все с текстом (112 непустых)\n- Размер изображения: 750×1000\n\nПроверка `ar03_verify`: `valid: true` — сетка целостна, все позиции покрыты, объединённые ячейки укладываются в свои диапазоны `r0/r1/c0/c1`, границы таблиц в порядке.\n\nTEDS не измерен: для этой страницы в прогоне не было доступной разметки, поэтому балл не приводится. Проверка подтверждает корректность структуры и формата, а не безошибочность OCR.",
+      "recognition": {
+        "valid": true,
+        "tables": 1,
+        "cells": 112,
+        "nonempty_cells": 112,
+        "runner_seconds": 11.271179917035624,
+        "output": "answers/PMC4608101_2.json"
+      }
+    }
+  ],
+  "note": "Independent skill demo; not a campaign evaluation or a new solution."
+}

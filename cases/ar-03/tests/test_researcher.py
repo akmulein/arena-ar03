@@ -71,6 +71,8 @@ def test_connection_check_preserves_tool_history_and_never_reports_key(
     assert researcher.API_KEY_ENV not in os.environ
     assert clients[0]["api_key"] == secret
     assert clients[0]["base_url"] == "https://litellm-backend.deeppavlov.ai/v1"
+    assert clients[0]["http_client"].trust_env is False
+    assert clients[0]["http_client"].is_closed
     assert all(request["model"] == researcher.MODEL for request in requests)
     assert requests[1]["messages"][-2]["reasoning_content"] == "tool required"
     assert requests[1]["messages"][-1] == {
@@ -133,6 +135,9 @@ def test_tools_factory_blocks_host_fallback_and_keeps_native_file_tools(research
 
     terminal = SimpleNamespace(_active_environments={}, get_session_cwd=lambda task: "/workspace")
     lifecycle = SimpleNamespace()
+    backends = SimpleNamespace(
+        _create_environment=lambda **kwargs: pytest.fail("must not create a second sandbox")
+    )
     child_run = SimpleNamespace()
     worktree = SimpleNamespace()
     entries = {name: SimpleNamespace(handler=None, check_fn=None, requires_env=["secret"])
@@ -141,6 +146,7 @@ def test_tools_factory_blocks_host_fallback_and_keeps_native_file_tools(research
     modules = {
         "tools.terminal_tool": terminal,
         "tools.terminal_tool_lifecycle": lifecycle,
+        "tools.terminal_tool_backends": backends,
         "tools.environments.base": SimpleNamespace(BaseEnvironment=BaseEnvironment),
         "tools.environments.base_output": SimpleNamespace(_popen_bash=lambda *a, **kw: (a, kw)),
         "tools.delegate_tool_child_run": child_run,
@@ -162,6 +168,14 @@ def test_tools_factory_blocks_host_fallback_and_keeps_native_file_tools(research
     assert argv[0][-2:] == ["-c", "printf example"]
     assert "local" not in repr(argv)
     assert lifecycle._create_configured_env is factory
+    # Native prompt-time probes call this lower factory directly, before the first LLM turn.
+    probe = backends._create_environment(
+        env_type="docker", image="must-not-pull", cwd="/workspace", timeout=4,
+        task_id="prompt-backend-probe", probe_only=True,
+    )
+    argv, _ = probe._run_bash("uname -s")
+    assert argv[0][:4] == ["docker", "exec", "--user", "10001:10001"]
+    assert "must-not-pull" not in repr(argv)
     assert entries["web_search"].check_fn()
     assert "egress" in entries["web_search"].handler({})
     child_run._create_isolated_worktree(SimpleNamespace(cwd="/workspace"), "parent", "child")
@@ -184,7 +198,9 @@ def test_usage_counts_sync_async_and_missing_reports_without_recording_payloads(
 
     class AsyncCompletions:
         async def create(self, **kwargs):
-            raise RuntimeError(secret)
+            error = RuntimeError(secret)
+            error.status_code = 503
+            raise error from ConnectionError(secret)
 
     api = SimpleNamespace(Completions=Completions, AsyncCompletions=AsyncCompletions)
     monkeypatch.setitem(sys.modules, "openai.resources.chat.completions", api)
@@ -198,6 +214,9 @@ def test_usage_counts_sync_async_and_missing_reports_without_recording_payloads(
     assert saved["usage"] == {"prompt_tokens": 3, "completion_tokens": 2, "total_tokens": 5,
                                "attempts": 2, "unreported_attempts": 1}
     assert not saved["usage_complete"] and saved["active_requests"] == 0
+    assert saved["last_error"] == {
+        "type": "RuntimeError", "http_status": 503, "cause_type": "ConnectionError",
+    }
     assert saved["model_seconds"] >= 0 and saved["wall_seconds"] >= saved["model_seconds"]
     assert secret not in output.read_text()
     assert output.stat().st_mode & 0o777 == 0o600
@@ -238,3 +257,16 @@ def test_run_uses_native_launcher_with_ephemeral_credentials(researcher, monkeyp
     assert usage_paths[0] != usage_paths[1]
     assert secret not in "".join(p.read_text() for p in tmp_path.rglob("*") if p.is_file())
     assert "backend: docker" in researcher.PROFILE.read_text()
+
+
+def test_check_cli_reports_sanitized_failure(researcher, monkeypatch, capsys):
+    def fail():
+        raise researcher.LLMCheckError("DeepSeek connection check failed (APIConnectionError)")
+
+    monkeypatch.delenv(researcher.INTERFACE_ENV, raising=False)
+    monkeypatch.setattr(sys, "argv", ["researcher.py", "check"])
+    monkeypatch.setattr(researcher, "check_connection", fail)
+    assert researcher.main() == 1
+    assert json.loads(capsys.readouterr().out)["reason"] == (
+        "DeepSeek connection check failed (APIConnectionError)"
+    )

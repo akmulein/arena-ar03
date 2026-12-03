@@ -128,3 +128,18 @@ def test_wait_saves_full_result_and_prints_json_summary(
         "saved": str(output),
         "score": 0.625,
     }
+
+
+def test_evaluate_retries_known_relay_busy_without_header(client, monkeypatch):
+    monkeypatch.setenv("AR03_API", "http://operator.test")
+    monkeypatch.setattr(client.time, "sleep", lambda seconds: None)
+    monkeypatch.setattr(sys, "argv", ["client.py", "evaluate", "--candidate", "S01"])
+    requests = []
+    def respond(request):
+        requests.append(request)
+        if len(requests) == 1:
+            return httpx.Response(503, json={"detail": "evaluation capacity is busy"})
+        return httpx.Response(200, json={"status": "RUNNING", "measurement": "check-id"})
+    with httpx.Client(transport=httpx.MockTransport(respond)) as conn:
+        assert client.fetch_result(conn, client.parse_args(), "token")["measurement"] == "check-id"
+    assert len(requests) == 2 and requests[0].content == requests[1].content

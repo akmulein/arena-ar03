@@ -2,7 +2,6 @@
 !Dockerfile
 !pyproject.toml
 !uv.lock
-!README.md
 !AGENTS.md
 !evaluator/
 !evaluator/**

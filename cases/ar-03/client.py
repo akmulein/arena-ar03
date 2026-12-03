@@ -57,6 +57,7 @@ def build_request(args):
 
 def fetch_result(client, args, token):
     method, route, body = build_request(args)
+    retries = 0
     while True:
         response = client.request(
             method,
@@ -66,11 +67,26 @@ def fetch_result(client, args, token):
         )
         if args.command == "evaluate" and response.status_code == 503:
             retry_after = response.headers.get("Retry-After")
-            if retry_after and retry_after.isdigit():
+            # The fixed relay may strip Retry-After; only retry known operator responses.
+            if not retry_after:
+                try:
+                    detail = response.json().get("detail")
+                except (ValueError, AttributeError):
+                    detail = None
+                if detail in (
+                    "evaluation capacity is busy",
+                    "evaluation service is busy or unavailable",
+                    "submission unconfirmed; retry the same candidate",
+                ):
+                    retry_after = "60"
+            if retry_after and retry_after.isdigit() and retries < 15:
+                retries += 1
                 delay = max(1, min(int(retry_after), 60))
                 print(f"Evaluator busy; retrying the same candidate in {delay}s", file=sys.stderr)
                 time.sleep(delay)
                 continue
+        if response.status_code == 409 and args.command in ("propose", "evaluate"):
+            print(response.text, file=sys.stderr)
         response.raise_for_status()
         result = response.json()
         if not args.wait or result.get("status") not in ("RUNNING", "running"):

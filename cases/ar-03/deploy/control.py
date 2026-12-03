@@ -63,6 +63,40 @@ def evaluation_ids(config, body):
     return [key for key in identifiers if key in selected]
 
 
+def full_feedback(config, exported):
+    """Only trusted, successful measurements for this exact full-split snapshot count."""
+    comparisons = {
+        split: {
+            "split": split,
+            "dataset_id": config["dataset_id"],
+            "subset_id": _digest(config["train_ids"]) if split == "train" else "public-fixed",
+            "conditions_id": evaluation_conditions(config, split),
+        }
+        for split in ("train", "public")
+    }
+    feedback = []
+    for candidate in exported["candidates"]:
+        item = {"candidate_id": candidate["candidate_id"], "missing": []}
+        for split, comparison in comparisons.items():
+            result = next(
+                (
+                    row for row in reversed(exported["measurements"])
+                    if row["candidate_id"] == candidate["candidate_id"]
+                    and row["digest"] == candidate["digest"]
+                    and row["comparison"] == comparison
+                    and row["state"] == "succeeded"
+                    and row.get("score") is not None
+                ),
+                None,
+            )
+            if result is None:
+                item["missing"].append(split)
+            else:
+                item[split] = {"measurement": result["measurement_id"], "score": result["score"]}
+        feedback.append(item)
+    return feedback
+
+
 def measurement_outcome(binding, result):
     if binding["split"] == "train":
         if result["params"]["candidate_id"] != binding["candidate_id"]:
@@ -217,7 +251,10 @@ def create_app(root):
             path = root / "private/bindings" / f"{measurement}.json"
             if path.is_file() and json.loads(path.read_text())["status"] == "retryable":
                 retryable.append(measurement)
-        return {**state, **security.status(), "retryable_measurements": retryable}
+        result = {**state, **security.status(), "retryable_measurements": retryable}
+        if config.get("mode") == "main":
+            result["candidate_feedback"] = full_feedback(config, journal.export())
+        return result
 
     @app.post("/admin/verify")
     def verify():
@@ -256,6 +293,15 @@ def create_app(root):
             raise HTTPException(422, "unknown pipeline stage")
         candidate = Candidate.model_validate(body["candidate"])
         with lock, tempfile.TemporaryDirectory(dir=root / "private") as temporary:
+            if config.get("mode") == "main":
+                pending = [
+                    item for item in full_feedback(config, journal.export()) if item["missing"]
+                ]
+                if pending:
+                    raise HTTPException(
+                        409, {"message": "Complete full train and public before proposing",
+                              "pending": pending},
+                    )
             directory = Path(temporary) / "candidate"
             materialize_candidate(candidate, directory)
             result = journal.propose(
@@ -280,7 +326,18 @@ def create_app(root):
             "conditions_id": evaluation_conditions(config, split),
         }
         with lock, restored(body["candidate_id"]) as candidate:
-            measurements = journal.export()["measurements"]
+            exported = journal.export()
+            if config.get("mode") == "main":
+                if split == "train" and identifiers != config["train_ids"]:
+                    raise HTTPException(422, "main campaign requires full train")
+                if split == "public":
+                    item = next(
+                        row for row in full_feedback(config, exported)
+                        if row["candidate_id"] == candidate.id
+                    )
+                    if "train" in item["missing"]:
+                        raise HTTPException(409, "Complete full train before public")
+            measurements = exported["measurements"]
             previous = next(
                 (
                     row
@@ -440,6 +497,15 @@ def create_app(root):
         if len(identifiers) != expected or len(set(identifiers)) != len(identifiers):
             raise HTTPException(422, "wrong finalist count")
         with lock, ExitStack() as stack:
+            if config.get("mode") == "main" and not journal.status()["stopped"]:
+                pending = [
+                    item for item in full_feedback(config, journal.export()) if item["missing"]
+                ]
+                if pending:
+                    raise HTTPException(
+                        409, {"message": "Complete full train and public before finalizing",
+                              "pending": pending},
+                    )
             candidates = [stack.enter_context(restored(identifier)) for identifier in identifiers]
             submission = Submission(candidates=candidates)
             finalization = journal.finalize(submission)

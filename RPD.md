@@ -56,13 +56,9 @@ Build и выбор опубликованных материалов — отд
 | --- | --- |
 | [cases/template/](cases/template/README.md) | Основа нового кейса: задача, данные, метрика, примеры решений и модельных метрик |
 | [preparations/](preparations/README.md) | Правила общего каталога подготовки и шаблон рабочего реестра публикаций, квитанций и проверок чтения |
-| [cases/sc35/](cases/sc35/README.md), [кампания sc35-first-20261028](cases/sc35/campaigns/sc35-first-20261028/README.md) | Проверка ПМИ по ЕСПД и типографике, детерминированная span-метрика и отдельная подготовка GPU6/Hermes; готовность фиксирует отчёт кампании |
-| [cases/sc71/](cases/sc71/README.md) | Пакет SC-71; его доменные правила и настройки не переносятся в общее ядро |
-| [cases/sc71/campaigns/sc71-second-20261024/](cases/sc71/campaigns/sc71-second-20261024/README.md) | Подготовленный второй запуск SC-71, отдельное развёртывание и свидетельства готовности; выбор кампании задаёт пользователь |
-| [cases/sc71/harness/hermes/](cases/sc71/harness/hermes/README.md) | Адаптер входа SC71, профиль зафиксированной модели и подключение общей интеграции Hermes |
-| [cases/sc71/metric/](cases/sc71/metric/README.md), [tools/assets.md](cases/sc71/tools/assets.md) | Метрика SC-71 и инструменты подготовки материалов |
-| [cases/sc71/acceptance/](cases/sc71/acceptance/README.md), [deploy/gpu6/](cases/sc71/deploy/gpu6/README.md) | Приёмка кейса и операторская инфраструктура целевого узла |
-| [cases/sc71/proposals/](cases/sc71/proposals/README.md) | Исходные идеи; `original/` — архив, не журнал зарегистрированных решений |
+| [cases/ar-03/](cases/ar-03/README.md) | Распознавание структуры и текста таблиц на CPU, исходный baseline и зарегистрированные решения |
+| [кампания main-01](cases/ar-03/campaigns/main-01/campaign.md) | Условия завершённой эволюции AR-03, история исследований, измерения и ревью |
+| [инструкции AR-03](cases/ar-03/deploy/OPERATIONS.md) | Подготовка данных и моделей, операторская инфраструктура и воспроизведение кампании |
 | `<campaign_dir>/` | Явно выбранная рабочая память кампании; расположение каталога само по себе не задаёт условия и не открывает новую private-серию |
 | `cases/<case>/ways/`, `cases/<case>/results/` | Решения и результаты проверок; состав конкретного пакета уточняет README кейса |
 | [archive/](archive/README.md) | Исторические отчёты разработки, свидетельства кейсов и локальные материалы; не входят в стартовый контекст |
@@ -103,7 +99,7 @@ uv run python -m evaluator.smoke
 
 Основные модульные проверки лежат в [tests/](tests/); обычно `evaluator/<module>.py` соответствует `tests/test_<module>.py`. Контейнер и адаптер дополнительно покрыты `test_runner_main.py`, `test_runner_assets.py`, `test_runner_builds.py`, `test_runner_build_entrypoint.py`; совместная работа оценки — `test_integration.py`, командные модельные метрики — `test_metric_model.py`.
 
-Корневой pytest собирает только `tests/`, pyright проверяет `evaluator`, `runner`, `integrations`, `tests`. Для кейса запускай его проверки отдельно по README. Для SC-71: `uv run pytest cases/sc71/tests` и `uv run pyright -p cases/sc71/pyrightconfig.json`.
+Корневой pytest собирает только `tests/`, pyright проверяет `evaluator`, `runner`, `integrations`, `tests`. Для AR-03 отдельно выполняйте `uv run pytest cases/ar-03/tests`. Кейсовые проверки используют синтетические данные; настоящие модели запускаются только отдельной явно заданной проверкой.
 
 Общие проверки Hermes находятся в `tests/test_hermes_*.py`, а контроль поиска — в `tests/test_research.py`. При изменении интеграции дополнительно проверь её общий образ без `cases/` и `python -m integrations.hermes.mock_check --model alternate-synthetic-model` в окружении закреплённого Hermes: это подставной локальный gateway, без реальных моделей. Кейсовые проверки отвечают за подключение профиля и формат входа.
 
@@ -111,6 +107,6 @@ uv run python -m evaluator.smoke
 
 При изменении параллельного private, паузы или продолжения дополнительно выполняйте [tests/docker_private_parallel_smoke.py](tests/docker_private_parallel_smoke.py): настоящие HTTP-сервисы и DockerRunner, общий пул слотов, сохранение готовых ответов и того же пакета. Требования к образу и общему рабочему каталогу — в [инструкции приёмки](deploy/README.md#контейнерная-приёмка-параллельного-private). Реальные модели и кампании эта проверка не использует.
 
-При изменении MLflow proxy дополнительно выполняйте `uv run python tests/mlflow_proxy_smoke.py`: настоящий nginx с ограниченной памятью и синтетические потоки, без MLflow и модельных вызовов. Подключение общего конфига всеми Compose проверяет `tests/test_mlflow_deploy.py` в обычном pytest.
+При изменении MLflow proxy дополнительно выполняйте `uv run python tests/mlflow_proxy_smoke.py`: настоящий nginx с ограниченной памятью и синтетические потоки, без MLflow и модельных вызовов.
 
 При изменении экспортёра или сервера MLflow дополнительно выполняйте `uv run python tests/mlflow_export_smoke.py`: настоящий MLflow и nginx с ограниченной памятью, синтетические совокупная запись и отдельный вызов больше 256 MiB, полное восстановление артефактов и повтор доставки. Требования к Docker, образам и дисковому TMPDIR — в [deploy/mlflow/README.md](deploy/mlflow/README.md). Реальные модели, датасеты и кампании эта проверка не использует.

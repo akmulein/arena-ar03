@@ -1,0 +1,30 @@
+{
+  "source": "https://huggingface.co/datasets/bsmock/pubtables-1m/resolve/35b1c097807e0b07ec5313879b85956b7b3890db/PubTables-1M-Detection_Images_Test.tar.gz",
+  "compressed_prefix_bytes": 307200,
+  "images": [
+    {
+      "name": "PMC4967509_3.jpg",
+      "member": "PMC4967509_3.jpg",
+      "bytes": 172673,
+      "page_id": "PMC4967509_3",
+      "document": "PMC4967509",
+      "official_split": "test",
+      "outside_campaign": true,
+      "outside_campaign_documents": true
+    },
+    {
+      "name": "PMC4608101_2.jpg",
+      "member": "PMC4608101_2.jpg",
+      "bytes": 144667,
+      "page_id": "PMC4608101_2",
+      "document": "PMC4608101",
+      "official_split": "test",
+      "outside_campaign": true,
+      "outside_campaign_documents": true
+    }
+  ],
+  "source_revision": "35b1c097807e0b07ec5313879b85956b7b3890db",
+  "selection": "first two JPEG members in the official test image archive; checked disjoint page and document IDs from frozen 100/100/200",
+  "license": "CDLA-Permissive-2.0",
+  "official_source_reference": "https://github.com/microsoft/table-transformer#training-and-evaluation-data"
+}

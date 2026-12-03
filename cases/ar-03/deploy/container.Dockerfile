@@ -9,7 +9,8 @@ RUN pip install --no-cache-dir uv==0.8.13 && uv sync --frozen --no-dev --no-inst
 COPY evaluator ./evaluator
 COPY common ./common
 COPY prompts ./prompts
-COPY README.md AGENTS.md ./
+COPY AGENTS.md ./
+COPY prompts/start.md ./README.md
 COPY cases/ar-03/deploy/network-guard.sh cases/ar-03/deploy/squid.conf /opt/network/
 COPY cases/ar-03/deploy/relay.py /opt/network/relay.py
 USER 10001:10001

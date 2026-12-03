@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "stage": "provider connection",
+  "solver_invocations": 0,
+  "llm_usage_known": false,
+  "native_transcript_available": false,
+  "reason": "Initial prototype used the system VPN route and failed before receiving the first model response. Its temporary session was removed on error; later prototype saves partial sessions on failure.",
+  "console": "Hermes task: PMC4967509_3\n⚠️  Attempt 1/1 failed: model gateway request failed\n❌ API failed after 1 retries — model gateway request failed\n   💀 Final error: model gateway request failed\n{\"status\": \"failed\", \"error_type\": \"RuntimeError\"}\n"
+}

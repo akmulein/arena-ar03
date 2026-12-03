@@ -5,21 +5,78 @@ import contextlib
 import json
 import logging
 import os
+import platform
 import shlex
 import signal
+import socket
 import subprocess
+import sys
 import threading
 import time
 import uuid
 from functools import wraps
 from importlib import import_module
 from pathlib import Path
+from urllib.parse import urlsplit
 
 MODEL = "deepseek-ai/DeepSeek-V4.1-Flash-1017"
 BASE_URL = "https://litellm-backend.deeppavlov.ai/v1"
 API_KEY_ENV = "AR03_LLM_API_KEY"
+INTERFACE_ENV = "AR03_LLM_INTERFACE"
 CONTAINER = "ar03-isolated-researcher-1"
 PROFILE = Path(__file__).with_name("researcher.yaml")
+
+
+@contextlib.contextmanager
+def llm_network(interface=None):
+    """Optionally bind only the fixed LiteLLM endpoint to a macOS interface."""
+    interface = (os.environ.pop(INTERFACE_ENV, "") if interface is None else interface).strip()
+    if not interface:
+        yield
+        return
+    if platform.system() != "Darwin":
+        raise ValueError("AR03_LLM_INTERFACE is supported only on macOS")
+    try:
+        index = socket.if_nametoindex(interface)
+    except OSError:
+        raise ValueError("Unknown LLM network interface") from None
+    if not index:
+        raise ValueError("Unknown LLM network interface")
+    # SSL must inherit the original socket class, also after this context is closed.
+    import_module("ssl")
+    original_socket, original_resolve = socket.socket, socket.getaddrinfo
+    host = urlsplit(BASE_URL).hostname
+    destinations = set()
+
+    def resolve(name, port, *args, **kwargs):
+        result = original_resolve(name, port, *args, **kwargs)
+        if name in (host, host.encode()) and port in (443, "443", "https"):
+            # Capture actual resolutions, including fresh answers and async DNS lookups.
+            destinations.update((row[0], row[4][0], row[4][1]) for row in result)
+        return result
+
+    class ProviderSocket(original_socket):
+        def bind_provider(self, address):
+            if isinstance(address, tuple) and len(address) >= 2 and (
+                self.family, address[0], address[1]
+            ) in destinations:
+                level, option = ((socket.IPPROTO_IP, 25) if self.family == socket.AF_INET
+                                 else (socket.IPPROTO_IPV6, 125))
+                self.setsockopt(level, option, index)
+
+        def connect(self, address):
+            self.bind_provider(address)
+            return super().connect(address)
+
+        def connect_ex(self, address):
+            self.bind_provider(address)
+            return super().connect_ex(address)
+
+    socket.socket, socket.getaddrinfo = ProviderSocket, resolve
+    try:
+        yield
+    finally:
+        socket.socket, socket.getaddrinfo = original_socket, original_resolve
 
 
 def take_key():
@@ -97,6 +154,7 @@ def install_tools():
     os.environ.update(TERMINAL_ENV="docker", TERMINAL_CWD="/workspace")
     terminal = import_module("tools.terminal_tool")
     lifecycle = import_module("tools.terminal_tool_lifecycle")
+    backends = import_module("tools.terminal_tool_backends")
     base = import_module("tools.environments.base").BaseEnvironment
     popen = import_module("tools.environments.base_output")._popen_bash
 
@@ -123,9 +181,14 @@ def install_tools():
         # Even a host-local internal request must never fall back to host execution.
         return ResearchEnvironment(cwd=cwd or "/workspace", timeout=timeout)
 
+    def backend_factory(env_type, image="", cwd="/workspace", timeout=600, **kwargs):
+        # Prompt-time OS probes bypass the configured factory in native Hermes.
+        return factory({}, env_type, cwd=cwd, timeout=timeout)
+
     if terminal._active_environments:
         raise RuntimeError("Research tools must be configured before creating environments")
     terminal._create_configured_env = lifecycle._create_configured_env = factory
+    backends._create_environment = backend_factory
     child = import_module("tools.delegate_tool_child_run")
     trees = import_module("tools.subagent_worktree")
 
@@ -159,15 +222,22 @@ def install_tools():
         entry.handler, entry.check_fn, entry.requires_env = handler, lambda: True, []
 
 
+class LLMCheckError(RuntimeError):
+    """Sanitized diagnostics safe for the operator CLI."""
+
+
 def check_connection(*, client_factory=None):
     """Two small synthetic completion turns; no data, candidates or evolution."""
     key = take_key()
-    started, client = time.monotonic(), None
+    started, client, transport = time.monotonic(), None, None
     previous_logging = logging.root.manager.disable
     logging.disable(logging.CRITICAL)
     try:
         factory = client_factory or import_module("openai").OpenAI
-        client = factory(api_key=key, base_url=BASE_URL, max_retries=0, timeout=600.0)
+        # Match the native Hermes transport; do not inherit proxy environment settings.
+        transport = import_module("httpx").Client(trust_env=False, timeout=600.0)
+        client = factory(api_key=key, base_url=BASE_URL, max_retries=0, timeout=600.0,
+                         http_client=transport)
         if MODEL not in {model.id for model in client.models.list().data}:
             raise ValueError("The fixed DeepSeek model is unavailable to this key")
         tools = [{"type": "function", "function": {"name": "arena_echo",
@@ -214,17 +284,21 @@ def check_connection(*, client_factory=None):
     except Exception as error:
         status = getattr(error, "status_code", None)
         suffix = f", HTTP {status}" if type(status) is int else ""
-        reason = f"DeepSeek connection check failed ({type(error).__name__}{suffix})"
-        raise RuntimeError(reason) from None
+        cause = f", cause={type(error.__cause__).__name__}" if error.__cause__ else ""
+        reason = f"DeepSeek connection check failed ({type(error).__name__}{suffix}{cause})"
+        raise LLMCheckError(reason) from None
     finally:
         if client is not None:
             with contextlib.suppress(Exception):
                 client.close()
+        if transport is not None:
+            with contextlib.suppress(Exception):
+                transport.close()
         logging.disable(previous_logging)
 
 
 @contextlib.contextmanager
-def research_sessions(home, path, *, api_key, usage_path):
+def research_sessions(home, path, *, api_key, usage_path, fresh_context=False):
     """Use Hermes' durable transcript store for root/delegated sessions and resume.
 
     Native Hermes flushes before model requests/tool side effects and at turn exits.
@@ -234,7 +308,7 @@ def research_sessions(home, path, *, api_key, usage_path):
     path.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
     previous = sorted(path.parent.glob("run-*.json"), key=lambda p: p.stat().st_mtime_ns)
     resume = None
-    for prior in reversed(previous):
+    for prior in (() if fresh_context else reversed(previous)):
         recorded = json.loads(prior.read_text())
         if recorded.get("root_session_id"):
             resume = recorded["root_session_id"]
@@ -432,12 +506,25 @@ def research_usage(path):
                     value["usage"][key] += count
             save()
 
+    def failed(error):
+        # Preserve useful transport diagnostics without logging SDK error text or payloads.
+        status = getattr(error, "status_code", None)
+        with lock:
+            value["last_error"] = {
+                "type": type(error).__name__,
+                "http_status": status if type(status) is int else None,
+                "cause_type": type(error.__cause__).__name__ if error.__cause__ else None,
+            }
+
     @wraps(sync)
     def create(*args, **kwargs):
         when, response = begin(), None
         try:
             response = sync(*args, **kwargs)
             return response
+        except Exception as error:
+            failed(error)
+            raise
         finally:
             finish(when, response)
 
@@ -447,6 +534,9 @@ def research_usage(path):
         try:
             response = await asynchronous(*args, **kwargs)
             return response
+        except Exception as error:
+            failed(error)
+            raise
         finally:
             finish(when, response)
 
@@ -464,6 +554,7 @@ def research_usage(path):
 def run(root):
     """Use the unchanged Arena Hermes launcher and evolutionary controller."""
     key = take_key()
+    fresh_context = os.environ.pop("AR03_FRESH_CONTEXT", "") == "1"
     root = Path(root).resolve()
     config = json.loads((root / "config.json").read_text())
     home = root / "private/researcher-home"
@@ -495,12 +586,15 @@ def run(root):
         invocation = uuid.uuid4().hex
         usage_path = root / "private/researcher" / f"usage-{invocation}.json"
         trace_path = usage_path.with_name(f"run-{invocation}.json")
-        with research_sessions(home, trace_path, api_key=key, usage_path=usage_path) as trace, \
+        with research_sessions(home, trace_path, api_key=key, usage_path=usage_path,
+                               fresh_context=fresh_context) as trace, \
                 research_usage(usage_path) as measured:
             status = shared.main([*arguments, "--credentials-file", f"/dev/fd/{read_fd}"],
                                  model=MODEL, parameters={}, config_path=PROFILE)
             measured["status"] = "finished" if status == 0 else "failed"
             trace["status"] = measured["status"]
+            if status and measured.get("last_error"):
+                print(json.dumps({"llm_error": measured["last_error"]}), file=sys.stderr)
             return status
     finally:
         os.close(read_fd)
@@ -536,15 +630,19 @@ def main():
     parser.add_argument("--root", type=Path)
     args = parser.parse_args()
     try:
-        if args.command == "check":
-            print(json.dumps(check_connection(), ensure_ascii=False))
-            return 0
-        if args.root is None:
+        if args.command != "check" and args.root is None:
             parser.error(f"{args.command} requires --root")
         if args.command == "traces":
             print(json.dumps(export_traces(args.root), ensure_ascii=False))
             return 0
-        return run(args.root)
+        with llm_network():
+            if args.command == "check":
+                print(json.dumps(check_connection(), ensure_ascii=False))
+                return 0
+            return run(args.root)
+    except LLMCheckError as error:
+        print(json.dumps({"status": "incomplete", "reason": str(error)}))
+        return 1
     except Exception as error:
         # Never print provider exception bodies, headers, request objects or credentials.
         print(json.dumps({"status": "incomplete", "reason": "Researcher command failed",

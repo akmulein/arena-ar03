@@ -13,7 +13,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from evaluator.reliability import empty_usage, validate_timing
-from evaluator.runner import DockerRunner, HarnessRunner, RunnerError
+from evaluator.runner import DockerRunner, HarnessRunner, RunnerError, SolveResult
 from fastapi import HTTPException
 from fastapi.responses import JSONResponse
 from probes import RESEARCHER
@@ -21,6 +21,9 @@ from probes import RESEARCHER
 DEPLOY = Path(__file__).resolve().parent
 PINS = json.loads((DEPLOY / "images.json").read_text())
 SERVICES = ("researcher", "network-guard", "api-relay", "egress-proxy")
+CANDIDATE_ERROR_ANSWER = json.dumps({
+    "prediction": {}, "detections": [], "error": "candidate_process_exit_1",
+}, separators=(",", ":"))
 APPROVED_MODEL_FILES = frozenset(
     {
         "models/DocLayout-YOLO/doclayout_yolo_docstructbench_imgsz1024.pt",
@@ -457,7 +460,8 @@ class SafetyGate:
 
 
 class GuardedHarness(HarnessRunner):
-    def __init__(self, original, gate, *, allow_warm=False, warm_evaluations=False):
+    def __init__(self, original, gate, *, allow_warm=False, warm_evaluations=False,
+                 zero_candidate_errors=False):
         if warm_evaluations and allow_warm:
             raise ValueError("evaluation sessions require cold runner prototypes")
         validate_runner(original.default_runner, gate.root, allow_warm=allow_warm,
@@ -468,6 +472,7 @@ class GuardedHarness(HarnessRunner):
         super().__init__(original.default_runner, dict(original.registry))
         self.gate = gate
         self.warm_evaluations = warm_evaluations
+        self.zero_candidate_errors = zero_candidate_errors
         if warm_evaluations:
             self.evaluation_session = self._evaluation_session
 
@@ -534,7 +539,21 @@ class GuardedHarness(HarnessRunner):
         except Exception:
             self.gate.revoke()
             raise RunnerError("security verification required") from None
-        return super().__call__(candidate_dir, input_text)
+        try:
+            return super().__call__(candidate_dir, input_text)
+        except RunnerError as error:
+            # A pinned model-free program exited unsuccessfully. Docker setup,
+            # transport, timeout, admission and unknown-accounting failures still abort.
+            if not self.zero_candidate_errors or error.exit_code != 1 or (
+                error.usage != empty_usage() or not isinstance(error.run_id, str)
+                or isinstance(error.wall_seconds, bool)
+                or not isinstance(error.wall_seconds, int | float)
+                or not math.isfinite(error.wall_seconds) or error.wall_seconds < 0
+            ):
+                raise
+            self.gate._state()
+            return SolveResult(CANDIDATE_ERROR_ANSWER, error.usage,
+                               error.wall_seconds, error.run_id)
 
 
 class GuardedService:

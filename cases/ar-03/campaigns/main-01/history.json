@@ -1,0 +1,1225 @@
+{
+  "schema_version": 2,
+  "campaign": {
+    "max_solutions": 15,
+    "stopped_at": null,
+    "stop_reason": null,
+    "finalization": {
+      "batch_digest": "8430c6367318db71e6ae1dba9aad7a54cd1ecf0e988efadc4350f2209090db44",
+      "finalized_at": "2026-12-02T18:57:31.945136+00:00"
+    },
+    "stopped": false,
+    "proposed": 15,
+    "remaining_proposals": 0,
+    "running": [],
+    "completed_measurements": 32
+  },
+  "candidates": [
+    {
+      "bundle_error": null,
+      "candidate_id": "S01",
+      "change": "Exact copy of cases/ar-03/ways/baseline; no algorithm changes.",
+      "created_at": "2026-12-02T10:18:23.160428+00:00",
+      "digest": "4d42bd4a836636f7308397f941582ba1f4974db27ded170a6481a9cbc958ea59",
+      "digest_version": 2,
+      "hypothesis": "Baseline reference: DocLayout-YOLO + SLANet_plus + PP-OCRv6_tiny_rec as shipped.",
+      "parents": [],
+      "proposal": 1,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S01"
+    },
+    {
+      "bundle_error": null,
+      "candidate_id": "S02",
+      "change": "Sanitize SLANet grid (fill holes, resolve spans), synthesize cell boxes from grid when bbox count mismatches, isolate per-table recover/OCR failures instead of emptying the page.",
+      "created_at": "2026-12-02T10:30:49.357315+00:00",
+      "digest": "a53eb29df47539b4a20461a904e20de93ba4049ac2644ed46df54a8b59d3810c",
+      "digest_version": 2,
+      "hypothesis": "Pages zeroed by all-or-nothing grid validation and tables dropped on HTML/bbox count mismatch can be recovered without changing models.",
+      "parents": [
+        "S01"
+      ],
+      "proposal": 2,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S02"
+    },
+    {
+      "bundle_error": null,
+      "candidate_id": "S03",
+      "change": "Replace whole-cell OCR with rule-masked projection line segmentation, per-band upscaling, whitespace-based splitting of wide lines, and space-joined reassembly; keep S02 structural sanitization.",
+      "created_at": "2026-12-02T10:54:31.879626+00:00",
+      "digest": "af9093a9de2e8dd4d3f77f7ad1ba910f25ec9582c1aeba15bdb001788e45fe4e",
+      "digest_version": 2,
+      "hypothesis": "Low cell_f1 on multi-line and long cells is caused by feeding whole (multi-line or over-wide) cell crops to a single-line recognizer; line-band segmentation and whitespace chunking should recover text.",
+      "parents": [
+        "S02"
+      ],
+      "proposal": 3,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S03"
+    },
+    {
+      "bundle_error": null,
+      "candidate_id": "S04",
+      "change": "S03 line-band segmentation, per-band upscaling and whitespace wide-split, but with rule removal disabled (ink mask unchanged); structural sanitization from S02 retained.",
+      "created_at": "2026-12-02T11:33:32.875338+00:00",
+      "digest": "7bfc55278c5a4c3dc14abb85be45ebb68bb3189858f5716ec7d09ecf004988c0",
+      "digest_version": 2,
+      "hypothesis": "S03 showed line-band OCR helps multi-line cells but morphological rule removal destroyed glyph strokes; removing only the stroke-erasing step should keep the multi-line gain and restore normal-cell accuracy.",
+      "parents": [
+        "S02"
+      ],
+      "proposal": 4,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S04"
+    },
+    {
+      "bundle_error": null,
+      "candidate_id": "S05",
+      "change": "OCR crop box rebuilt from median per-column/row boundaries of single-span cells (midline tiling, table-clamped), line-band splitting retained only for the widened crop",
+      "created_at": "2026-12-02T12:30:39.494759+00:00",
+      "digest": "1307fed2044b7e32260e9d66e5b9c6dc544daefe203e8321f8d69d9276b35b1f",
+      "digest_version": 2,
+      "hypothesis": "SLANet cell boxes are text-tight and cut glyphs at the crop edge; widening each crop to the midpoint between adjacent column/row text edges recovers cut characters without reading into the neighbour cell body",
+      "parents": [
+        "S02"
+      ],
+      "proposal": 5,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S05"
+    },
+    {
+      "bundle_error": null,
+      "candidate_id": "S06",
+      "change": "per-cell dual crop (tight SLANet box + midpoint-tiled box), batch recognition of both, select by rec_score with 0.02 margin and longer-text tie-break; no band splitting",
+      "created_at": "2026-12-02T13:02:06.203263+00:00",
+      "digest": "8f1ac5f288e7e58f6467ac2edbf0a50aa0fe25a627c7b352d0b5d9e16f9b770e",
+      "digest_version": 2,
+      "hypothesis": "Each cell has two failure modes (tight crop truncates glyphs, wide crop pulls neighbour ink); recognizing both and keeping the reading with higher recognizer confidence removes truncation without accepting contamination, and needs no page-specific rule",
+      "parents": [
+        "S02"
+      ],
+      "proposal": 6,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S06"
+    },
+    {
+      "bundle_error": null,
+      "candidate_id": "S07",
+      "change": "third per-cell reading = tight crop split into >=2 ink bands, recognized per band, joined with spaces; accepted only if min(band rec_score) > best(tight,wide) + 0.06",
+      "created_at": "2026-12-02T13:38:06.520799+00:00",
+      "digest": "b5cb2da0f735e97d3afc100872d856b611f7a920cab844005cbc063966f21953",
+      "digest_version": 2,
+      "hypothesis": "Multi-line cells are the residual text loss: a per-line reading (ink bands joined with spaces) is correct when each band is clean, and its minimum band confidence is high; adding it as a third candidate behind a stricter confidence gate captures S04's multi-line gains without its fragmenting losses",
+      "parents": [
+        "S06"
+      ],
+      "proposal": 7,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S07"
+    },
+    {
+      "bundle_error": null,
+      "candidate_id": "S08",
+      "change": "adds a fourth per-cell reading: ink bands of the midpoint-tiled crop, joined with spaces, accepted only if min(band rec_score) > current best + 0.06",
+      "created_at": "2026-12-02T14:13:50.195998+00:00",
+      "digest": "273ed8ed3328f44298e1becf57434fe4c5b0fad14c73d0a4cd1f302b5c21bfeb",
+      "digest_version": 2,
+      "hypothesis": "Multi-line cells that are also horizontally truncated are covered by no current view: tight bands cut the right edge, wide whole-crop mashes lines. Bands taken on the widened crop should read both correctly and pass the same confidence gate",
+      "parents": [
+        "S07"
+      ],
+      "proposal": 8,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S08"
+    },
+    {
+      "bundle_error": null,
+      "candidate_id": "S09",
+      "change": "detect vertical/horizontal ruled lines inside the table bbox by morphology; snap the median-tiling boundary to the nearest line within 2% of table extent, keep estimate otherwise; also reject band readings that contain an empty band (review fix)",
+      "created_at": "2026-12-02T14:40:32.276463+00:00",
+      "digest": "735cb03db6c6ba8745f51c1ef7e077f227ccbd313c9bece6ebee7ace4f11065d",
+      "digest_version": 2,
+      "hypothesis": "Midpoint tiling guesses the cell boundary in the blank gap; when the table is ruled, the true boundary is inked. Snapping each estimated boundary to a nearby detected ruling line makes the widened crop exactly cell-shaped, cutting both glyph truncation and neighbour bleed",
+      "parents": [
+        "S07"
+      ],
+      "proposal": 9,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S09"
+    },
+    {
+      "bundle_error": null,
+      "candidate_id": "S10",
+      "change": "adds a fifth per-cell reading: 2x INTER_CUBIC upscale of the tight crop when crop height < 40, accepted only if rec_score > current best + 0.03",
+      "created_at": "2026-12-02T15:05:05.792310+00:00",
+      "digest": "359ab79130e32360ca602f283fb8b975f6bae2da7c3ab473ffe2eefa392487af",
+      "digest_version": 2,
+      "hypothesis": "Short cells (height < 40 px) lose accuracy when the recognizer resizes them down/up from a tiny crop; a 2x cubic-scaled tight crop gives the resizer a cleaner source, and the confidence gate keeps the original reading when scaling does not help",
+      "parents": [
+        "S08"
+      ],
+      "proposal": 10,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S10"
+    },
+    {
+      "bundle_error": null,
+      "candidate_id": "S11",
+      "change": "replaces the single both-side wide view with two one-sided horizontal expansions of the tight crop (vertical extent unchanged), each gated at +0.02 rec_score over the current best",
+      "created_at": "2026-12-02T15:32:49.763483+00:00",
+      "digest": "58736d6b9d88518515d000f2fb19dd36d8ab8ea5f4bf0753215216fc11b2478f",
+      "digest_version": 2,
+      "hypothesis": "A cell is usually cut on one side only; widening both sides at once risks pulling a full neighbour word. Two one-sided crops (to the left boundary, to the right boundary) add the missing ink while keeping the opposite edge tight, and the confidence gate chooses among them",
+      "parents": [
+        "S07"
+      ],
+      "proposal": 11,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S11"
+    },
+    {
+      "bundle_error": null,
+      "candidate_id": "S12",
+      "change": "keeps tight/wide/band texts as votes; adds a 2x upscale view for short single-line cells so a third vote exists; switches to an exact two-of-three consensus when it differs from the confidence winner",
+      "created_at": "2026-12-02T16:33:35.455619+00:00",
+      "digest": "8d10b9cc34454f69f53de5a1d902d8481f023ae3a0a54c1d4c614ed0dcc56ace",
+      "digest_version": 2,
+      "hypothesis": "Per-cell the three crops are independent-ish reads of the same pixels; when two of them produce exactly the same string and the confidence winner differs, the agreeing pair is the safer reading, and exact agreement avoids the correlated-error risk of character-level voting",
+      "parents": [
+        "S07"
+      ],
+      "proposal": 12,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S12"
+    },
+    {
+      "bundle_error": null,
+      "candidate_id": "S13",
+      "change": "after the usual tight/wide/band selection, cells still reading empty are re-recognized once from the 2x upscaled wide crop; any non-empty retry replaces the empty string",
+      "created_at": "2026-12-02T16:59:47.875680+00:00",
+      "digest": "78f6e54c9703a86ca869a05d9e65811f274c503b0c82b78c018b4bc05cb40359",
+      "digest_version": 2,
+      "hypothesis": "About 12% of predicted cells come back empty, and ~300 reference text cells have no predicted text at all; an empty reading usually means the crop was too tight or too small, so a second pass on the 2x-scaled widened crop should recover text that the first pass missed",
+      "parents": [
+        "S07"
+      ],
+      "proposal": 13,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S13"
+    },
+    {
+      "bundle_error": null,
+      "candidate_id": "S14",
+      "change": "after OCR, for each row merge horizontally adjacent single cells whose gap (a) is narrow relative to cell width and (b) has no white valley >= 0.8 of the row band; merged text is joined and the grid is renumbered",
+      "created_at": "2026-12-02T17:22:03.800037+00:00",
+      "digest": "31d1518f48c5509fbc455241bb76df6756f116dcfed6b46584ed88bc67deeb29",
+      "digest_version": 2,
+      "hypothesis": "The largest untapped bucket is span splitting: when SLANet cuts one cell into two adjacent boxes, the gap between them contains ink down the whole row band, while a true column boundary shows a tall white valley. Deciding merges from pixels (not bboxes, which carry no signal) can recover those colspan cells",
+      "parents": [
+        "S07"
+      ],
+      "proposal": 14,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S14"
+    },
+    {
+      "bundle_error": null,
+      "candidate_id": "S15",
+      "change": "valley merge restricted to gap in (0,3]px and <=10% cell width, valley threshold 0.9, max 2 merges per table",
+      "created_at": "2026-12-02T17:47:51.508496+00:00",
+      "digest": "d0390e9ad745ca718182bcd7a3f82933da34e7f7544d9685f6070b3759821761",
+      "digest_version": 2,
+      "hypothesis": "S14 showed the ink-valley test fires far too broadly when the gap allowance is loose; the true split-cell case is boxes that touch or overlap by a few pixels. Restricting merges to gaps of at most 3 px (and <10% of cell width), requiring a flat valley, and capping two merges per table should keep the signal and drop the collateral damage",
+      "parents": [
+        "S07"
+      ],
+      "proposal": 15,
+      "research_resources": {
+        "attribution": "unknown",
+        "total_tokens": null,
+        "model_seconds": null
+      },
+      "resources": {
+        "seconds": 0,
+        "tokens_complete": false,
+        "total_tokens": 0
+      },
+      "resources_source": "unknown",
+      "snapshot_error": null,
+      "solution_id": "S15"
+    }
+  ],
+  "research_usage": null,
+  "measurements": [
+    {
+      "measurement_id": "check-e4f5ae123fd04c3f8e75d3cd0aa665bd",
+      "candidate_id": "S01",
+      "digest": "4d42bd4a836636f7308397f941582ba1f4974db27ded170a6481a9cbc958ea59",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.8042616545396504,
+      "started_at": "2026-12-02T10:18:30.062882+00:00",
+      "finished_at": "2026-12-02T10:24:55.285729+00:00",
+      "elapsed_seconds": 385.222847,
+      "completion_order": 1,
+      "proposal_count_at_finish": 1,
+      "solver": {
+        "seconds": 336.39341908390634,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 44.906833,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-dd1983630cc64794ac165b9c3512bf7d",
+      "candidate_id": "S02",
+      "digest": "a53eb29df47539b4a20461a904e20de93ba4049ac2644ed46df54a8b59d3810c",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.8113667140634598,
+      "started_at": "2026-12-02T10:30:58.452702+00:00",
+      "finished_at": "2026-12-02T10:37:37.190106+00:00",
+      "elapsed_seconds": 398.737404,
+      "completion_order": 2,
+      "proposal_count_at_finish": 2,
+      "solver": {
+        "seconds": 349.0337137149181,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 45.800454,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-c7853101eb7f446abf4ae1c3d3b35904",
+      "candidate_id": "S01",
+      "digest": "4d42bd4a836636f7308397f941582ba1f4974db27ded170a6481a9cbc958ea59",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.779643651741265,
+      "started_at": "2026-12-02T10:44:23.958204+00:00",
+      "finished_at": "2026-12-02T10:54:09.865024+00:00",
+      "elapsed_seconds": 585.90682,
+      "completion_order": 3,
+      "proposal_count_at_finish": 2,
+      "error": null
+    },
+    {
+      "measurement_id": "check-7c1a4bf450fd490f8584aebf221ad57f",
+      "candidate_id": "S03",
+      "digest": "af9093a9de2e8dd4d3f77f7ad1ba910f25ec9582c1aeba15bdb001788e45fe4e",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.677489063496659,
+      "started_at": "2026-12-02T10:54:38.146025+00:00",
+      "finished_at": "2026-12-02T11:07:32.335522+00:00",
+      "elapsed_seconds": 774.189497,
+      "completion_order": 4,
+      "proposal_count_at_finish": 3,
+      "solver": {
+        "seconds": 678.889751581708,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 89.407775,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-b3f39665e5c84ee7bb5afb8bc908d483",
+      "candidate_id": "S02",
+      "digest": "a53eb29df47539b4a20461a904e20de93ba4049ac2644ed46df54a8b59d3810c",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.8085757471401682,
+      "started_at": "2026-12-02T11:09:16.930999+00:00",
+      "finished_at": "2026-12-02T11:21:26.991116+00:00",
+      "elapsed_seconds": 730.060117,
+      "completion_order": 5,
+      "proposal_count_at_finish": 3,
+      "error": null
+    },
+    {
+      "measurement_id": "check-993cef9bbe5d47d59483cec2774d5c97",
+      "candidate_id": "S03",
+      "digest": "af9093a9de2e8dd4d3f77f7ad1ba910f25ec9582c1aeba15bdb001788e45fe4e",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.7066091510295999,
+      "started_at": "2026-12-02T11:21:45.317772+00:00",
+      "finished_at": "2026-12-02T11:33:03.742654+00:00",
+      "elapsed_seconds": 678.424882,
+      "completion_order": 6,
+      "proposal_count_at_finish": 3,
+      "error": null
+    },
+    {
+      "measurement_id": "check-f18ba22802b14ac98c5d042fcda78179",
+      "candidate_id": "S04",
+      "digest": "7bfc55278c5a4c3dc14abb85be45ebb68bb3189858f5716ec7d09ecf004988c0",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "failed",
+      "score": null,
+      "started_at": "2026-12-02T11:33:40.978547+00:00",
+      "finished_at": "2026-12-02T11:39:38.157907+00:00",
+      "elapsed_seconds": 357.17936,
+      "completion_order": 7,
+      "proposal_count_at_finish": 4,
+      "solver": {
+        "seconds": 307.21164783556014,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 43.152362,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": "evaluation_failed"
+    },
+    {
+      "measurement_id": "check-582a8b2b390641d884653a57f2440af6",
+      "candidate_id": "S04",
+      "digest": "7bfc55278c5a4c3dc14abb85be45ebb68bb3189858f5716ec7d09ecf004988c0",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "failed",
+      "score": null,
+      "started_at": "2026-12-02T11:51:25.900007+00:00",
+      "finished_at": "2026-12-02T11:51:27.351521+00:00",
+      "elapsed_seconds": 1.451514,
+      "completion_order": 8,
+      "proposal_count_at_finish": 4,
+      "solver": {
+        "seconds": 0.06408570799976587,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 0.0,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": "evaluation_failed"
+    },
+    {
+      "measurement_id": "check-6a65e6fce6a645f088bbd0d3d34f17bc",
+      "candidate_id": "S04",
+      "digest": "7bfc55278c5a4c3dc14abb85be45ebb68bb3189858f5716ec7d09ecf004988c0",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.7988164739198848,
+      "started_at": "2026-12-02T12:07:30.865593+00:00",
+      "finished_at": "2026-12-02T12:17:21.898195+00:00",
+      "elapsed_seconds": 591.032602,
+      "completion_order": 9,
+      "proposal_count_at_finish": 4,
+      "solver": {
+        "seconds": 519.544099744875,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 67.783627,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-308864ec1c6743e8a3cfa82444b834df",
+      "candidate_id": "S04",
+      "digest": "7bfc55278c5a4c3dc14abb85be45ebb68bb3189858f5716ec7d09ecf004988c0",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.8064798887414577,
+      "started_at": "2026-12-02T12:17:29.046390+00:00",
+      "finished_at": "2026-12-02T12:25:09.663704+00:00",
+      "elapsed_seconds": 460.617314,
+      "completion_order": 10,
+      "proposal_count_at_finish": 4,
+      "error": null
+    },
+    {
+      "measurement_id": "check-56231936e93d45c281cdaaadf52a92db",
+      "candidate_id": "S05",
+      "digest": "1307fed2044b7e32260e9d66e5b9c6dc544daefe203e8321f8d69d9276b35b1f",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.8078335949019356,
+      "started_at": "2026-12-02T12:30:41.908648+00:00",
+      "finished_at": "2026-12-02T12:45:53.103139+00:00",
+      "elapsed_seconds": 911.194491,
+      "completion_order": 11,
+      "proposal_count_at_finish": 5,
+      "solver": {
+        "seconds": 822.7964116733056,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 82.590654,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-eb545e161f04499a83a0b459e9d17766",
+      "candidate_id": "S05",
+      "digest": "1307fed2044b7e32260e9d66e5b9c6dc544daefe203e8321f8d69d9276b35b1f",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.7990100821096948,
+      "started_at": "2026-12-02T12:46:14.780330+00:00",
+      "finished_at": "2026-12-02T12:58:41.837494+00:00",
+      "elapsed_seconds": 747.057164,
+      "completion_order": 12,
+      "proposal_count_at_finish": 5,
+      "error": null
+    },
+    {
+      "measurement_id": "check-fd1185368f5d4d5db230fd6ddfc1ec56",
+      "candidate_id": "S06",
+      "digest": "8f1ac5f288e7e58f6467ac2edbf0a50aa0fe25a627c7b352d0b5d9e16f9b770e",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.8296864088140972,
+      "started_at": "2026-12-02T13:02:14.834002+00:00",
+      "finished_at": "2026-12-02T13:20:33.783666+00:00",
+      "elapsed_seconds": 1098.949664,
+      "completion_order": 13,
+      "proposal_count_at_finish": 6,
+      "solver": {
+        "seconds": 1004.0166146650445,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 88.802819,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-e88ef3e2920145e68ed81c24e15e0db8",
+      "candidate_id": "S06",
+      "digest": "8f1ac5f288e7e58f6467ac2edbf0a50aa0fe25a627c7b352d0b5d9e16f9b770e",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.8184791166312562,
+      "started_at": "2026-12-02T13:20:52.929321+00:00",
+      "finished_at": "2026-12-02T13:35:57.277594+00:00",
+      "elapsed_seconds": 904.348273,
+      "completion_order": 14,
+      "proposal_count_at_finish": 6,
+      "error": null
+    },
+    {
+      "measurement_id": "check-97a4a3b7c7e9429480153aef7db6ac80",
+      "candidate_id": "S07",
+      "digest": "b5cb2da0f735e97d3afc100872d856b611f7a920cab844005cbc063966f21953",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.8375382412078879,
+      "started_at": "2026-12-02T13:38:12.338377+00:00",
+      "finished_at": "2026-12-02T13:57:51.834820+00:00",
+      "elapsed_seconds": 1179.496443,
+      "completion_order": 15,
+      "proposal_count_at_finish": 7,
+      "solver": {
+        "seconds": 1083.7824546280317,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 90.284305,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-d0922ce7989843debb23a6413b0d720c",
+      "candidate_id": "S07",
+      "digest": "b5cb2da0f735e97d3afc100872d856b611f7a920cab844005cbc063966f21953",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.834612857214685,
+      "started_at": "2026-12-02T13:58:15.221666+00:00",
+      "finished_at": "2026-12-02T14:11:59.933574+00:00",
+      "elapsed_seconds": 824.711908,
+      "completion_order": 16,
+      "proposal_count_at_finish": 7,
+      "error": null
+    },
+    {
+      "measurement_id": "check-b3073437e16646809e14da6947e970a4",
+      "candidate_id": "S08",
+      "digest": "273ed8ed3328f44298e1becf57434fe4c5b0fad14c73d0a4cd1f302b5c21bfeb",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.8383074940222122,
+      "started_at": "2026-12-02T14:13:55.458276+00:00",
+      "finished_at": "2026-12-02T14:27:32.605299+00:00",
+      "elapsed_seconds": 817.147023,
+      "completion_order": 17,
+      "proposal_count_at_finish": 8,
+      "solver": {
+        "seconds": 761.5247183840256,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 52.527122,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-0d6b8ce774c344949946a4d60d9e6c76",
+      "candidate_id": "S08",
+      "digest": "273ed8ed3328f44298e1becf57434fe4c5b0fad14c73d0a4cd1f302b5c21bfeb",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.8353105971860996,
+      "started_at": "2026-12-02T14:27:55.145044+00:00",
+      "finished_at": "2026-12-02T14:39:21.618482+00:00",
+      "elapsed_seconds": 686.473438,
+      "completion_order": 18,
+      "proposal_count_at_finish": 8,
+      "error": null
+    },
+    {
+      "measurement_id": "check-ce6eb6e0179b45398c197519ff1ccfd8",
+      "candidate_id": "S09",
+      "digest": "735cb03db6c6ba8745f51c1ef7e077f227ccbd313c9bece6ebee7ace4f11065d",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.8368322915758805,
+      "started_at": "2026-12-02T14:40:36.714220+00:00",
+      "finished_at": "2026-12-02T14:53:26.522096+00:00",
+      "elapsed_seconds": 769.807876,
+      "completion_order": 19,
+      "proposal_count_at_finish": 9,
+      "solver": {
+        "seconds": 711.7270335883368,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 52.99583,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-bdfe87c5cbaf4b4eafbaf88b6b85c515",
+      "candidate_id": "S09",
+      "digest": "735cb03db6c6ba8745f51c1ef7e077f227ccbd313c9bece6ebee7ace4f11065d",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.8346965925819628,
+      "started_at": "2026-12-02T14:54:24.762261+00:00",
+      "finished_at": "2026-12-02T15:02:45.672456+00:00",
+      "elapsed_seconds": 500.910195,
+      "completion_order": 20,
+      "proposal_count_at_finish": 9,
+      "error": null
+    },
+    {
+      "measurement_id": "check-2fe4eaedd14d4eb6904cac516d104502",
+      "candidate_id": "S10",
+      "digest": "359ab79130e32360ca602f283fb8b975f6bae2da7c3ab473ffe2eefa392487af",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.8376005369903397,
+      "started_at": "2026-12-02T15:05:11.963960+00:00",
+      "finished_at": "2026-12-02T15:21:01.346963+00:00",
+      "elapsed_seconds": 949.383003,
+      "completion_order": 21,
+      "proposal_count_at_finish": 10,
+      "solver": {
+        "seconds": 891.472350082593,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 54.238336,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-ad8a9b9fb1124dd4bc0bbd68ac2c2fee",
+      "candidate_id": "S10",
+      "digest": "359ab79130e32360ca602f283fb8b975f6bae2da7c3ab473ffe2eefa392487af",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.8337080098690342,
+      "started_at": "2026-12-02T15:21:15.141301+00:00",
+      "finished_at": "2026-12-02T15:31:05.190598+00:00",
+      "elapsed_seconds": 590.049297,
+      "completion_order": 22,
+      "proposal_count_at_finish": 10,
+      "error": null
+    },
+    {
+      "measurement_id": "check-f9155ff9611e46c5ad7f06830fc96407",
+      "candidate_id": "S11",
+      "digest": "58736d6b9d88518515d000f2fb19dd36d8ab8ea5f4bf0753215216fc11b2478f",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.8261788735198783,
+      "started_at": "2026-12-02T15:32:54.731626+00:00",
+      "finished_at": "2026-12-02T15:48:01.766059+00:00",
+      "elapsed_seconds": 907.034433,
+      "completion_order": 23,
+      "proposal_count_at_finish": 11,
+      "solver": {
+        "seconds": 851.0939335811418,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 51.694628,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-7ddc763b6ba04392adf7103f6a839f6f",
+      "candidate_id": "S11",
+      "digest": "58736d6b9d88518515d000f2fb19dd36d8ab8ea5f4bf0753215216fc11b2478f",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.8266970485015915,
+      "started_at": "2026-12-02T16:24:18.504349+00:00",
+      "finished_at": "2026-12-02T16:33:17.310630+00:00",
+      "elapsed_seconds": 538.806281,
+      "completion_order": 24,
+      "proposal_count_at_finish": 11,
+      "error": null
+    },
+    {
+      "measurement_id": "check-a22db7fe2c8b44a38bf1ac5643a02a57",
+      "candidate_id": "S12",
+      "digest": "8d10b9cc34454f69f53de5a1d902d8481f023ae3a0a54c1d4c614ed0dcc56ace",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.8361820920408917,
+      "started_at": "2026-12-02T16:33:39.068165+00:00",
+      "finished_at": "2026-12-02T16:49:00.850875+00:00",
+      "elapsed_seconds": 921.78271,
+      "completion_order": 25,
+      "proposal_count_at_finish": 12,
+      "solver": {
+        "seconds": 865.8733732933179,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 51.908513,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-f8a319c40aa24b07bf578b086804a324",
+      "candidate_id": "S12",
+      "digest": "8d10b9cc34454f69f53de5a1d902d8481f023ae3a0a54c1d4c614ed0dcc56ace",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.8327363875531906,
+      "started_at": "2026-12-02T16:49:17.614478+00:00",
+      "finished_at": "2026-12-02T16:59:39.250069+00:00",
+      "elapsed_seconds": 621.635591,
+      "completion_order": 26,
+      "proposal_count_at_finish": 12,
+      "error": null
+    },
+    {
+      "measurement_id": "check-79fd35861db14fa989eb383877566a50",
+      "candidate_id": "S13",
+      "digest": "78f6e54c9703a86ca869a05d9e65811f274c503b0c82b78c018b4bc05cb40359",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.8371388017219376,
+      "started_at": "2026-12-02T16:59:51.123829+00:00",
+      "finished_at": "2026-12-02T17:12:29.750330+00:00",
+      "elapsed_seconds": 758.626501,
+      "completion_order": 27,
+      "proposal_count_at_finish": 13,
+      "solver": {
+        "seconds": 703.1099166641943,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 51.631524999999996,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-26a482a37fdc40358e8c3c8fc057c727",
+      "candidate_id": "S13",
+      "digest": "78f6e54c9703a86ca869a05d9e65811f274c503b0c82b78c018b4bc05cb40359",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.8346306955450555,
+      "started_at": "2026-12-02T17:13:12.394832+00:00",
+      "finished_at": "2026-12-02T17:21:50.486326+00:00",
+      "elapsed_seconds": 518.091494,
+      "completion_order": 28,
+      "proposal_count_at_finish": 13,
+      "error": null
+    },
+    {
+      "measurement_id": "check-59e6addfdb234b018fc369723998f5cb",
+      "candidate_id": "S14",
+      "digest": "31d1518f48c5509fbc455241bb76df6756f116dcfed6b46584ed88bc67deeb29",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.7752061507981332,
+      "started_at": "2026-12-02T17:22:07.637256+00:00",
+      "finished_at": "2026-12-02T17:33:43.439494+00:00",
+      "elapsed_seconds": 695.802238,
+      "completion_order": 29,
+      "proposal_count_at_finish": 14,
+      "solver": {
+        "seconds": 645.5124257840216,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 46.968754,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-bde44d9cdb684bbf88a7ca653bf60b9a",
+      "candidate_id": "S14",
+      "digest": "31d1518f48c5509fbc455241bb76df6756f116dcfed6b46584ed88bc67deeb29",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.7739050035417708,
+      "started_at": "2026-12-02T17:35:39.695795+00:00",
+      "finished_at": "2026-12-02T17:47:32.481770+00:00",
+      "elapsed_seconds": 712.785975,
+      "completion_order": 30,
+      "proposal_count_at_finish": 14,
+      "error": null
+    },
+    {
+      "measurement_id": "check-0a67dde0d37c4c59adf15ba78e32be3b",
+      "candidate_id": "S15",
+      "digest": "d0390e9ad745ca718182bcd7a3f82933da34e7f7544d9685f6070b3759821761",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-train-warm-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "train",
+        "subset_id": "f125ce460bf2b873f5392a0d9c2815070b5b2b30e1809f19f3de2d367e5c5941"
+      },
+      "state": "succeeded",
+      "score": 0.8263362635163872,
+      "started_at": "2026-12-02T17:47:56.980761+00:00",
+      "finished_at": "2026-12-02T18:01:29.709626+00:00",
+      "elapsed_seconds": 812.728865,
+      "completion_order": 31,
+      "proposal_count_at_finish": 15,
+      "solver": {
+        "seconds": 749.2833092107903,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "judge": {
+        "seconds": 59.672822,
+        "tokens_complete": true,
+        "total_tokens": 0
+      },
+      "error": null
+    },
+    {
+      "measurement_id": "check-664e57c530024ceaa7379431ae26309e",
+      "candidate_id": "S15",
+      "digest": "d0390e9ad745ca718182bcd7a3f82933da34e7f7544d9685f6070b3759821761",
+      "comparison": {
+        "conditions_id": "ar03-teds-v1-docker-arm64-cpu-main-100-100-200-ar03-geometry-lossless-v2-m5-warm6x1-cold2x4-mem6g2g-v1-public-cold-v1",
+        "dataset_id": "ar03-fixed-100-100-200-ar03-geometry-lossless-v2",
+        "split": "public",
+        "subset_id": "public-fixed"
+      },
+      "state": "succeeded",
+      "score": 0.8152706089717832,
+      "started_at": "2026-12-02T18:18:08.026037+00:00",
+      "finished_at": "2026-12-02T18:34:52.830997+00:00",
+      "elapsed_seconds": 1004.80496,
+      "completion_order": 32,
+      "proposal_count_at_finish": 15,
+      "error": null
+    }
+  ],
+  "export": {
+    "source": "completed AR-03 canonical journal",
+    "candidate_source": "registered source files; original native archives preserve bytecode-bearing snapshots",
+    "source_tree_exceptions": [
+      {
+        "solution_id": "S02",
+        "original_snapshot_archive": "snapshots/S02.zip",
+        "source_tree_omissions": [
+          "runtime/ar03_solver/baseline/__pycache__/pipeline.cpython-313.pyc",
+          "runtime/ar03_solver/baseline/__pycache__/structure.cpython-313.pyc"
+        ],
+        "reason": "Only generated Python bytecode is omitted from the readable source tree; the original evaluated ZIP blob is retained byte-for-byte."
+      },
+      {
+        "solution_id": "S03",
+        "original_snapshot_archive": "snapshots/S03.zip",
+        "source_tree_omissions": [
+          "runtime/ar03_solver/baseline/__pycache__/ocr.cpython-313.pyc",
+          "runtime/ar03_solver/baseline/__pycache__/pipeline.cpython-313.pyc",
+          "runtime/ar03_solver/baseline/__pycache__/structure.cpython-313.pyc"
+        ],
+        "reason": "Only generated Python bytecode is omitted from the readable source tree; the original evaluated ZIP blob is retained byte-for-byte."
+      },
+      {
+        "solution_id": "S04",
+        "original_snapshot_archive": "snapshots/S04.zip",
+        "source_tree_omissions": [
+          "runtime/ar03_solver/baseline/__pycache__/ocr.cpython-313.pyc",
+          "runtime/ar03_solver/baseline/__pycache__/pipeline.cpython-313.pyc",
+          "runtime/ar03_solver/baseline/__pycache__/structure.cpython-313.pyc"
+        ],
+        "reason": "Only generated Python bytecode is omitted from the readable source tree; the original evaluated ZIP blob is retained byte-for-byte."
+      }
+    ],
+    "redactions": {},
+    "closed_results": "not included; see separate operator-approved aggregate results"
+  }
+}

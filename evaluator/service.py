@@ -1275,7 +1275,7 @@ def create_app(
                 }
         return result
 
-    def validate_interrupted_attempt(attempt: dict[str, Any]) -> str:
+    def validate_interrupted_attempt(attempt: dict[str, Any], *, model_free: bool = False) -> str:
         if (
             attempt.get("failure") != "solver_failure" or "answer" in attempt
             or attempt.get("example_id") not in {example.id for example in examples}
@@ -1296,10 +1296,15 @@ def create_app(
         run_id = resources["solver"].get("run_id")
         if not isinstance(run_id, str) or run_id != attempt.get("run_id"):
             raise ValueError("interrupted solver attempt has no trusted usage ID")
-        measured = read_usage(usage_dir, run_id)
-        ledger = json.loads((usage_dir / f"{run_id}.json").read_text())
-        if measured != empty_usage() or not ledger["closed"] or ledger["active_requests"]:
-            raise ValueError("interrupted solver attempt usage is not closed and empty")
+        if model_free and not any((usage_dir / f"{run_id}{suffix}").exists()
+                                  for suffix in (".json", ".lock")):
+            if str(UUID(run_id)) != run_id:
+                raise ValueError("interrupted usage ID is not canonical")
+        else:
+            measured = read_usage(usage_dir, run_id)
+            ledger = json.loads((usage_dir / f"{run_id}.json").read_text())
+            if measured != empty_usage() or not ledger["closed"] or ledger["active_requests"]:
+                raise ValueError("interrupted solver attempt usage is not closed and empty")
         traces, errors = collect_model_calls(settings.trace_dir, [run_id])
         if traces or errors or any(
             call.get("span_type") == "LLM" for call in attempt.get("calls", [])
@@ -1366,7 +1371,7 @@ def create_app(
             if not isinstance(attempts, list):
                 raise ValueError("invalid interrupted attempt history")
             for attempt in attempts:
-                run_id = validate_interrupted_attempt(attempt)
+                run_id = validate_interrupted_attempt(attempt, model_free=not solver_uses_model)
                 if run_id in interrupted_ids:
                     raise ValueError("duplicate interrupted solver attempt")
                 interrupted_ids.add(run_id)

@@ -1,5 +1,7 @@
 # AR-03: распознавание таблиц на CPU
 
+Кампания main-01 завершена. [Итоговый отчёт](campaigns/main-01/RESULTS.md), [код победителя S08](ways/S08), [все зарегистрированные решения](ways/README.md) и [очищенные трейсы](campaigns/main-01/traces/README.md) уже доступны в репозитории. Для их просмотра ничего запускать не нужно. Новая самостоятельная кампания описана в [REPRODUCE.md](REPRODUCE.md).
+
 Задача — получить JSON/HTML таблиц со строками, столбцами, объединениями и текстом ячеек по изображению страницы. Текущий baseline: DocLayout-YOLO → SLANet_plus → PP-OCRv6_tiny_rec. Код находится в `ways/baseline`, веса доступны только runner через read-only `/assets/models`. Модели кэшируются в процессе, CPU использует 6 потоков в Warm и 2 в Cold согласно квоте контейнера, OCR обрабатывает до восьми ячеек за батч. Предобработка включает выравнивание и bilateral-фильтр перед OCR.
 
 Основная метрика — mean(page TEDS), maximize, [0,1], пакет `ar03-baseline-teds-v1`. TEDS-struct, detection precision/recall/F1, numeric accuracy и Cell F1 используются для диагностики. Решатель и метрика работают без LLM: `uses_model=False`.
@@ -22,6 +24,6 @@ Dataset ID — `ar03-fixed-100-100-200-ar03-geometry-lossless-v2`. Conditions ID
 
 Сеть runner выключена. Public/private входы, эталоны, журналы и артефакты, Docker socket и операторские ключи недоступны исследователям. Метрика читается, но оценщик использует защищённую неизменяемую копию. Полная проверка инфраструктуры выполняется перед оцениванием кандидата; между страницами проверяется отзыв допуска.
 
-Начните с [корневого README](../../README.md): clone → окружение → `.env` → bootstrap → prepare → run → export. Подробные команды, release-asset, прогресс, графики и транскрипты описаны в [OPERATIONS](deploy/OPERATIONS.md). Единственная кампания — [main-01](campaigns/main-01/campaign.md).
+Начните с [корневого README](../../README.md), где собраны результат и материалы проекта. Для нового запуска используйте [REPRODUCE.md](REPRODUCE.md); подробные операторские команды, release-asset, прогресс и транскрипты описаны в [OPERATIONS](deploy/OPERATIONS.md). Условия завершённой кампании — [main-01](campaigns/main-01/campaign.md).
 
 Автотесты используют синтетические данные и подмены моделей. Docker-проверки включаются явно через `AR03_RUN_DOCKER_TESTS=1`, модельный smoke — дополнительно через `AR03_RUN_MODEL_SMOKE=1`; обычный pytest реальных моделей не запускает.

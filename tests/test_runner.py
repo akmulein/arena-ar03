@@ -268,9 +268,10 @@ def test_failure_does_not_expose_task_or_stderr(tmp_path, monkeypatch):
         "import sys; print('private secret',file=sys.stderr); sys.exit(1)",
     )
 
-    with pytest.raises(RunnerError, match="^runner failed$"):
+    with pytest.raises(RunnerError, match="^runner failed$") as failure:
         DockerRunner(IMAGE, usage_dir=tmp_path / "usage")(tmp_path, "sensitive input")
 
+    assert failure.value.exit_code == 1
     assert cleanup[0][:3] == ["docker", "rm", "--force"]
 
 

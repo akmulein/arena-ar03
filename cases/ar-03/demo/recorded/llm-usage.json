@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "usage": {
+    "prompt_tokens": 35320,
+    "completion_tokens": 1111,
+    "total_tokens": 36431,
+    "attempts": 10,
+    "unreported_attempts": 1
+  },
+  "model_seconds": 37.54637195984833,
+  "active_requests": 1,
+  "status": "running"
+}

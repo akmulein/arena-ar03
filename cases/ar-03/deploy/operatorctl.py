@@ -2,6 +2,7 @@
 
 import argparse
 import asyncio
+import errno
 import fcntl
 import importlib.util
 import json
@@ -12,6 +13,7 @@ import re
 import secrets
 import shutil
 import signal
+import stat
 import subprocess
 import sys
 import threading
@@ -97,8 +99,9 @@ def prepare_workspace(root):
         shutil.copytree(
             ARENA / name, workspace / name, ignore=shutil.ignore_patterns("__pycache__", "*.pyc")
         )
-    for name in ("AGENTS.md", "README.md", "pyproject.toml", "uv.lock", ".gitignore"):
+    for name in ("AGENTS.md", "pyproject.toml", "uv.lock", ".gitignore"):
         shutil.copyfile(ARENA / name, workspace / name)
+    shutil.copyfile(CASE / "RESEARCH.md", workspace / "README.md")
     (workspace / "preparations").mkdir()
     shutil.copyfile(ARENA / "preparations/README.md", workspace / "preparations/README.md")
     research_case = workspace / "cases/ar-03"
@@ -110,12 +113,15 @@ def prepare_workspace(root):
         research_case / "ways/baseline",
         ignore=shutil.ignore_patterns("__pycache__", "*.pyc"),
     )
+    campaign = research_case / "campaigns/main-01"
+    campaign.mkdir(parents=True)
+    for name in ("campaign.md", "start.md", "preparation.md", "metric-description.json"):
+        shutil.copyfile(CASE / "campaigns/main-01" / name, campaign / name)
     shutil.copytree(
-        CASE / "campaigns/main-01",
-        research_case / "campaigns/main-01",
-        ignore=shutil.ignore_patterns("_local"),
+        CASE / "campaigns/main-01/preparations", campaign / "preparations",
+        ignore=shutil.ignore_patterns("__pycache__", "*.pyc", "_local"),
     )
-    shutil.copyfile(ARENA / "README.md", research_case / "README.md")
+    shutil.copyfile(CASE / "RESEARCH.md", research_case / "README.md")
     (research_case / "_local").mkdir()
     (research_case / "metric").mkdir()
     (research_case / "_local/train.jsonl").touch()
@@ -309,6 +315,7 @@ def serve(args):
             ),
             gate,
             warm_evaluations=args.role == "train",
+            zero_candidate_errors=args.role == "private",
         )
         app = (
             train_app(
@@ -351,12 +358,6 @@ def configure_docker(private):
 
 
 def active_instructions(config):
-    entry = (
-        "Рабочий campaign_dir: cases/ar-03/campaigns/main-01. "
-        "Каталог active содержит только текущие операторские условия. "
-        "Сначала прочитай cases/ar-03/campaigns/main-01/start.md, "
-        "затем prompts/start.md с уточнениями из кейсового start.md. "
-    )
     return (
         "# Условия активной кампании\n\n"
         f"Режим: {config['mode']}; лимит предложений: {config['max_solutions']}; "
@@ -377,26 +378,20 @@ def active_instructions(config):
         "Штатные агенты Arena/Hermes используют DeepSeek-V4.1-Flash-1017; "
         "их shell и файловые инструменты работают только внутри researcher. "
         "Train оценивается в Warm, public/private — в Cold. "
-        "Сначала прочитай cases/ar-03/RESEARCH.md. "
         "Публикация результатов public — только общий TEDS; private — только статус. "
         "Результаты и журнал изменяет только операторский API.\n\n"
-        f"{PAGE_INDEPENDENCE}.\n\n{entry}Для main применяй те же client.py "
-        "propose/evaluate/result/progress/finalize, но текущие M/K/N и активные split "
-        "из этого файла; после завершения подай ровно K финалистов. "
-        "Private не используется для обратной связи. "
-        "Journal /search/search.sqlite3 read-only. "
-        "Для client.py используй /opt/arena/.venv/bin/python: httpx уже установлен там; "
-        "login-shell может подменить PATH и выбрать системный Python без зависимостей. "
-        "Не вызывай evaluator.search для записи напрямую. "
-        "Не повторяй аудит/benchmark baseline/прежние тесты. Skill не создавай.\n"
+        f"{PAGE_INDEPENDENCE}.\n\n"
+        + (CASE / "campaigns/main-01/start.md").read_text()
     )
 
 
 def sync_workspace(compose, environment, config):
+    instructions = active_instructions(config)
     files = {
-        "/workspace/cases/ar-03/campaigns/active/campaign.md": active_instructions(config),
+        "/workspace/README.md": instructions,
+        "/workspace/cases/ar-03/campaigns/active/campaign.md": instructions,
         "/workspace/preparations/README.md": (ARENA / "preparations/README.md").read_text(),
-        "/workspace/cases/ar-03/README.md": active_instructions(config),
+        "/workspace/cases/ar-03/README.md": instructions,
         "/workspace/cases/ar-03/client.py": (CASE / "client.py").read_text(),
         "/workspace/cases/ar-03/provenance.json": (CASE / "provenance.json").read_text(),
         "/workspace/cases/ar-03/RESEARCH.md": (CASE / "RESEARCH.md").read_text(),
@@ -479,6 +474,54 @@ if changed:git('commit','-m','Prepare public research workspace')
     )
 
 
+@contextmanager
+def writable_workspace_files(workspace):
+    """Docker Desktop needs owner-write for chown of macOS read-only files."""
+    if platform.system() != "Darwin":
+        yield
+        return
+    root_fd = os.open(workspace, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
+    changed = set()
+
+    def owner_write(enabled):
+        # Reopen safely on restoration: Git may contain more objects than the fd limit.
+        for _, _, names, directory_fd in os.fwalk(".", dir_fd=root_fd, follow_symlinks=False):
+            for name in names:
+                try:
+                    if not stat.S_ISREG(os.stat(
+                        name, dir_fd=directory_fd, follow_symlinks=False,
+                    ).st_mode):
+                        continue
+                    fd = os.open(name, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK,
+                                 dir_fd=directory_fd)
+                except OSError as error:
+                    if error.errno in (errno.ENOENT, errno.ELOOP):
+                        continue
+                    raise
+                try:
+                    metadata = os.fstat(fd)
+                    if not stat.S_ISREG(metadata.st_mode):
+                        continue
+                    identity = (metadata.st_dev, metadata.st_ino)
+                    mode = stat.S_IMODE(metadata.st_mode)
+                    if enabled and not mode & stat.S_IWUSR:
+                        changed.add(identity)
+                        os.fchmod(fd, mode | stat.S_IWUSR)
+                    elif not enabled and identity in changed and mode & stat.S_IWUSR:
+                        os.fchmod(fd, mode & ~stat.S_IWUSR)
+                finally:
+                    os.close(fd)
+
+    try:
+        owner_write(True)
+        yield
+    finally:
+        try:
+            owner_write(False)
+        finally:
+            os.close(root_fd)
+
+
 def containers(args, root, config):
     from security import SafetyGate, image_pins
 
@@ -494,7 +537,7 @@ def containers(args, root, config):
     if args.command == "containers-up":
         SafetyGate(root).revoke()
         subprocess.run(compose + ["up", "-d"], env=environment, check=True)
-        for source, target, recursive in ((str(root / "research-workspace"), "/workspace", True),):
+        with writable_workspace_files(root / "research-workspace"):
             subprocess.run(
                 [
                     "docker",
@@ -511,11 +554,11 @@ def containers(args, root, config):
                     "--entrypoint",
                     "chown",
                     "--volume",
-                    source + ":" + target,
+                    str(root / "research-workspace") + ":/workspace",
                     images["researcher"],
-                    *(["-R"] if recursive else []),
+                    "-R",
                     "10001:10001",
-                    target,
+                    "/workspace",
                 ],
                 env=environment,
                 check=True,
@@ -691,7 +734,9 @@ def service_environment():
     return {
         key: value
         for key, value in os.environ.items()
-        if key not in {"AR03_LLM_API_KEY", "OPENAI_API_KEY"}
+        if key not in {
+            "AR03_LLM_API_KEY", "OPENAI_API_KEY", "AR03_LLM_INTERFACE", "AR03_FRESH_CONTEXT",
+        }
     }
 
 
@@ -707,6 +752,8 @@ def research_key():
 
 
 def launch_researcher(root, command):
+    from dotenv import dotenv_values
+
     key = research_key() if command != "traces" else None
     runtime = root.parents[1] / "researcher-runtime/hermes"
     python = runtime / ".venv/bin/python"
@@ -718,8 +765,16 @@ def launch_researcher(root, command):
         PYTHONDONTWRITEBYTECODE="1",
         HERMES_HOME=str(root / "private/researcher-home"),
     )
+    if command == "run" and os.environ.get("AR03_FRESH_CONTEXT") == "1":
+        environment["AR03_FRESH_CONTEXT"] = "1"
     if key is not None:
         environment["AR03_LLM_API_KEY"] = key
+        interface = os.environ.get(
+            "AR03_LLM_INTERFACE",
+            dotenv_values(ARENA / ".env", interpolate=False).get("AR03_LLM_INTERFACE") or "",
+        )
+        if interface:
+            environment["AR03_LLM_INTERFACE"] = interface
     subprocess.run(
         [str(python), "-B", str(CASE / "deploy/researcher.py"), command, "--root", str(root)],
         cwd=ARENA,
@@ -798,6 +853,8 @@ def reference_name(value):
 
 def reference_baseline(args, root, config):
     """Serialize named warm sessions, including their shared resource accounting."""
+    if getattr(args, "reference_split", "train") == "private":
+        return _reference_private_baseline(args, root, config)
     if getattr(args, "reference_mode", "cold") != "warm":
         return _reference_baseline(args, root, config)
     name = getattr(args, "reference_name", None)
@@ -811,6 +868,91 @@ def reference_baseline(args, root, config):
         except BlockingIOError:
             raise ValueError("this warm reference is already running") from None
         return _reference_baseline(args, root, config)
+
+
+def _reference_private_baseline(args, root, config):
+    """Compare the original baseline on the complete test outside the search journal."""
+    from evaluator.client import pack_candidate
+    from evaluator.contracts import Submission
+    from evaluator.service import _write_json
+    from fastapi import BackgroundTasks
+    from security import GuardedHarness, SafetyGate
+
+    if not args.source_ref:
+        raise ValueError("private reference requires the human instruction source")
+    if getattr(args, "reference_mode", "cold") != "cold":
+        raise ValueError("private reference requires cold mode")
+    if getattr(args, "reference_count", None) is not None:
+        raise ValueError("private reference uses the full private split; omit --reference-count")
+    state_id = reference_state_name(getattr(args, "reference_name", None), "cold", config)
+    state_id += "-private-cold-v1"
+    configured = replace(
+        settings(root, "private", config),
+        state_dir=state_root(root, config) / state_id,
+        release_id=evaluation_conditions(config, "private") + "-baseline-reference",
+        finalists=1, output_count=1,
+        search_mode="standalone", search_journal=None,
+        search_max_solutions=None, search_stop_path=None,
+    )
+    configure_docker(root / "private")
+    gate = SafetyGate(root, loaded_config=config)
+    gate.require_live()
+    runner = GuardedHarness(make_runner(configured, configured.state_dir / "usage"), gate,
+                            zero_candidate_errors=True)
+    app = create_app(configured, solve=runner)
+    candidate = pack_candidate("baseline-reference", CASE / "ways/baseline")
+    monitor = operator_monitor()
+    total = sum(bool(line.strip()) for line in configured.dataset_path.read_bytes().splitlines())
+    background = BackgroundTasks()
+    endpoint = next(route.endpoint for route in app.routes
+                    if route.path == "/v1/evaluations" and "POST" in route.methods)
+    endpoint(Submission(candidates=[candidate]), background)
+    record_path = next(configured.state_dir.glob("*/record.json"))
+    details = record_path.parent / "details/baseline-reference.json"
+    stopping = threading.Event()
+
+    def show():
+        record = json.loads(record_path.read_text())
+        completed, _, _, _ = monitor._closed_counters(details, total)
+        print(f"baseline test {monitor._bar(completed, total)} {completed}/{total} "
+              f"{record['status']}", file=sys.stderr, flush=True)
+
+    def watch():
+        while not stopping.is_set():
+            try:
+                show()
+            except (OSError, ValueError, KeyError):
+                print("Baseline progress temporarily unavailable", file=sys.stderr, flush=True)
+            if stopping.wait(5):
+                break
+
+    print(json.dumps({"private_baseline_record": str(record_path), "pages": total}), flush=True)
+    worker = threading.Thread(target=watch, daemon=True)
+    worker.start()
+    try:
+        asyncio.run(background())
+    finally:
+        stopping.set()
+        worker.join()
+    show()
+    record = json.loads(record_path.read_text())
+    if record["status"] != "complete":
+        raise RuntimeError("private baseline reference failed; retain its existing checkpoint")
+    result = {
+        "kind": "baseline_reference", "split": "private", "status": record["status"],
+        "counts_toward_proposal_budget": False,
+        "candidate_digest": candidate.digest(), "pages": total,
+        "dataset_id": config["dataset_id"],
+        "conditions_id": evaluation_conditions(config, "private"),
+        "metric_version": record["provenance"]["metric"]["version"],
+        "execution_slots": configured.execution_slots,
+        "runner_cpus": configured.runner_cpus, "runner_memory": configured.runner_memory,
+        "source_ref": args.source_ref, "record": str(record_path), "metrics": record["scores"][0],
+    }
+    destination = root / "private" / f"{state_id}.json"
+    _write_json(destination, result)
+    print(json.dumps({**result, "result": str(destination)}), flush=True)
+    return result
 
 
 def _close_reference_sessions(sessions):
@@ -1193,6 +1335,12 @@ def main():
         "--reference-count",
         type=int,
         help="Evaluate exactly this many first prepared train IDs; requires --reference-name",
+    )
+    parser.add_argument(
+        "--reference-split",
+        choices=("train", "private"),
+        default="train",
+        help="Private: original baseline on the full closed test, cold only",
     )
     parser.add_argument(
         "--reference-mode",

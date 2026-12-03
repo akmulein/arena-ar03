@@ -1,0 +1,7 @@
+{
+  "demonstration_status": "complete and independently verified",
+  "llm_usage_complete": false,
+  "reason": "The prototype saved its usage snapshot before the native background title-generation request finished. One request had unreported usage at process exit. This affects cost accounting, not the two verified S08 answers.",
+  "reported_tokens_are_lower_bound": true,
+  "future_runs": "The runner now waits for native title upgrades and saves the final accounting document after the usage context closes. The two images were not rerun for this bookkeeping fix."
+}

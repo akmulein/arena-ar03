@@ -22,7 +22,6 @@ dev = ["pytest>=8,<10", "pyright>=1.1.400", "ruff>=0.11"]
 
 [tool.ruff]
 line-length = 100
-extend-exclude = ["cases/sc71/proposals/original", "archive/cases/**/candidate"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]

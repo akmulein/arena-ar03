@@ -225,3 +225,31 @@ def test_operator_exports_native_history_without_a_model_key(runtime, tmp_path, 
     assert json.loads(export.read_text())["sessions"][0]["messages"][0]["content"] == (
         "a recorded hypothesis"
     )
+
+
+def test_fresh_context_keeps_old_transcripts_and_resumes_new_chain(runtime, tmp_path):
+    home, directory = tmp_path / "home", tmp_path / "private/researcher"
+    for name, fresh in (("old", False), ("clean", True), ("next", False)):
+        manifest = directory / f"run-{name}.json"
+        with runtime.researcher.research_sessions(
+            home, manifest, api_key="synthetic", usage_path=directory / f"usage-{name}.json",
+            fresh_context=fresh,
+        ) as run:
+            runtime.native.install()
+            root = runtime.Agent()
+            root.run_conversation(name)
+            if name == "clean":
+                assert root._parent_session_id is None
+                assert root.received_history is None
+                assert run["resume_from"] is None
+            elif name == "next":
+                assert root.received_history[0]["content"] == "clean"
+                assert all(row.get("content") != "old" for row in root.received_history)
+            run["status"] = "finished"
+    database = runtime.SessionDB(home / "state.db")
+    try:
+        sessions = database.export_all()
+        assert [item["messages"][0]["content"] for item in sessions] == ["old", "clean", "next"]
+    finally:
+        database.close()
+    assert (directory / "run-old.json").is_file()
