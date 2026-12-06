@@ -112,7 +112,7 @@ def prepare_workspace(root):
     shutil.copytree(
         CASE / "ways/baseline",
         research_case / "ways/baseline",
-        ignore=shutil.ignore_patterns("__pycache__", "*.pyc"),
+        ignore=shutil.ignore_patterns("__pycache__", "*.pyc", "README.md"),
     )
     campaign = research_case / "campaigns/main-01"
     campaign.mkdir(parents=True)
@@ -122,6 +122,7 @@ def prepare_workspace(root):
         CASE / "campaign/preparations", campaign / "preparations",
         ignore=shutil.ignore_patterns("__pycache__", "*.pyc", "_local"),
     )
+    (campaign / "preparations/catalog.md").rename(campaign / "preparations/README.md")
     shutil.copyfile(CASE / "RESEARCH.md", research_case / "README.md")
     (research_case / "_local").mkdir()
     (research_case / "metric").mkdir()
@@ -406,11 +407,13 @@ def sync_workspace(compose, environment, config):
     for name in (
         "preparation.md",
         "metric-description.json",
-        "preparations/README.md",
     ):
         files["/workspace/cases/ar-03/campaigns/main-01/" + name] = (
             CASE / "campaign" / name
         ).read_text()
+    files["/workspace/cases/ar-03/campaigns/main-01/preparations/README.md"] = (
+        CASE / "campaign/preparations/catalog.md"
+    ).read_text()
     reference_target = "/workspace/cases/ar-03/campaigns/main-01/baseline-reference.json"
     files[reference_target] = None
     if config.get("root"):
@@ -871,9 +874,20 @@ def reference_baseline(args, root, config):
         return _reference_baseline(args, root, config)
 
 
+def pack_baseline(identifier):
+    """Keep public documentation out of the frozen baseline candidate package."""
+    from evaluator.client import pack_candidate
+
+    candidate = pack_candidate(identifier, CASE / "ways/baseline")
+    return type(candidate)(
+        id=candidate.id,
+        files={name: value for name, value in candidate.files.items() if name != "README.md"},
+        executable_files=[name for name in candidate.executable_files if name != "README.md"],
+    )
+
+
 def _reference_private_baseline(args, root, config):
     """Compare the original baseline on the complete test outside the search journal."""
-    from evaluator.client import pack_candidate
     from evaluator.contracts import Submission
     from evaluator.service import _write_json
     from fastapi import BackgroundTasks
@@ -901,7 +915,7 @@ def _reference_private_baseline(args, root, config):
     runner = GuardedHarness(make_runner(configured, configured.state_dir / "usage"), gate,
                             zero_candidate_errors=True)
     app = create_app(configured, solve=runner)
-    candidate = pack_candidate("baseline-reference", CASE / "ways/baseline")
+    candidate = pack_baseline("baseline-reference")
     monitor = operator_monitor()
     total = sum(bool(line.strip()) for line in configured.dataset_path.read_bytes().splitlines())
     background = BackgroundTasks()
@@ -1067,7 +1081,6 @@ def _reference_baseline(args, root, config):
     """An operator-authorized reference run, outside the proposal journal."""
     invocation_started = time.monotonic()
     from evaluator.checkpoints import read_document
-    from evaluator.client import pack_candidate
     from evaluator.train import TrainSubmission, _digest, _save
     from fastapi import BackgroundTasks
     from security import GuardedHarness, SafetyGate
@@ -1144,7 +1157,7 @@ def _reference_baseline(args, root, config):
             ),
             solve=runner,
         )
-        candidate = pack_candidate(reference_id, CASE / "ways/baseline")
+        candidate = pack_baseline(reference_id)
         submission = TrainSubmission(candidate=candidate, example_ids=example_ids)
         evaluation_id = _digest([candidate.digest(), example_ids])
         record_path = configured.state_dir / "evaluations" / evaluation_id / "record.json"

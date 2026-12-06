@@ -56,7 +56,7 @@ def test_workspace_mountpoint_is_empty_and_cannot_select_evaluator_metric(
         "case/campaign/start.md",
         "case/campaign/preparation.md",
         "case/campaign/metric-description.json",
-        "case/campaign/preparations/README.md",
+        "case/campaign/preparations/catalog.md",
         "case/metric/should-not-copy.py",
     ):
         path = source / name

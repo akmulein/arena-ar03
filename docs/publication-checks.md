@@ -27,5 +27,5 @@ uv run --frozen ruff check .
 
 ## Материалы
 
-- [Итоговый отчёт](../results/main-01/RESULTS.md), [история](../results/main-01/history.json), [трейсы](../results/main-01/traces/README.md).
+- [Итоговый отчёт](../results/main-01/RESULTS.md), [история](../results/main-01/history.json), [трейсы](../results/main-01/traces/index.json).
 - [Методика повторного эксперимента](../case/REPRODUCE.md), [демо](../skill/tests/README.md).

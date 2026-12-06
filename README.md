@@ -1,99 +1,103 @@
-# AR-03 — распознавание таблиц на изображениях
+# AR-03: навык распознавания таблиц, выращенный на арене
 
-AR-03 восстанавливает структуру и текст таблиц по изображению страницы: границы таблиц, строки, столбцы, объединённые и пустые ячейки. Решатель S08 работает локально на CPU без LLM. Его алгоритм выбран в эволюционной кампании Arena и упакован в навык для Hermes Agent.
+Тема: AR-03 — распознавание таблиц на изображениях страниц.
 
-## Как устроено решение
+Решение S08 восстанавливает границы таблиц, строки, столбцы, объединённые ячейки и текст. DocLayout-YOLO → SLANet_plus → PP-OCRv6_tiny_rec; структура и OCR уточняются геометрическими эвристиками. Решатель работает локально на CPU без LLM. [Алгоритм](docs/solution.md) упакован в [навык Hermes](skill/SKILL.md).
 
-```mermaid
-flowchart LR
-    A[Изображение страницы] --> B[DocLayout-YOLO: области таблиц]
-    B --> C[SLANet_plus: структура и вырезки ячеек]
-    C --> D[Исходные и расширенные вырезки; текстовые строки]
-    D --> E[PP-OCRv6_tiny_rec: текст и уверенность]
-    E --> F[Выбор OCR, восстановление сетки и координат]
-    F --> G[JSON: таблицы и ячейки]
-```
+## Итог в одной таблице
 
-S08 восстанавливает корректную сетку и выбирает текст из четырёх вариантов OCR: исходная и расширенная вырезки ячейки, а для многострочного текста — чтение отдельных полос в каждой из них. Выбор учитывает уверенность OCR и длину текста. Веса трёх моделей фиксированы; эволюционируют геометрические эвристики и обработка структуры. [Алгоритм, параметры и ограничения](docs/solution.md).
-
-## Результаты кампании main-01
-
-| Решение | Train (100) | Public (100) | Private (200) |
+| | Train | Public | Private |
 |---|---:|---:|---:|
 | Baseline | 0,804262 | 0,779644 | 0,761658 |
-| **S08** | **0,838307** | **0,835311** | **0,819086** |
-| Прирост, п.п. | +3,40 | +5,57 | **+5,74** |
+| Выращенное решение (S08) | **0,838307** | **0,835311** | **0,819086** |
 
-Метрика — средний TEDS (Tree Edit Distance-based Similarity) по страницам (0–1, больше — лучше): учитывает сходство структуры и текста таблиц с эталоном. Train/public baseline соответствуют S01; private baseline измерен отдельно на тех же 200 страницах, что и финалисты. Прирост private — 7,54% относительно baseline; нулевые оценки включены.
+Метрика — средний TEDS по страницам (0–1, больше — лучше), учитывающий структуру и текст таблиц. Train/public/private: 100/100/200 страниц. Baseline на train/public соответствует S01; на private baseline и финалисты измерены на одинаковых 200 страницах. Прирост S08 на private — 5,74 п.п. (+7,54% относительно baseline).
+
+Лимит предложенных решений: 15. Кандидатов в журнале: 15 (включая S01 — копию baseline). AUC кривой public best-so-far: 12,349523 (15 регистраций); без S01 — 11,569880 (14 регистраций). Финалистов: 5; победитель: S08.
+
+[Отчёт](results/main-01/RESULTS.md) · [CSV](results/main-01/results.csv) · [JSON](results/main-01/results.json) · [Журнал](results/main-01/history.json) · [Кривая](results/main-01/figures/evolution.svg) · [AUC](results/main-01/figures/auc.svg) · [Родословная](results/main-01/figures/lineage.svg) · [Трейсы](results/main-01/traces/index.json)
+
+Трейсы: 24 сессии Hermes, 1668 сообщений в JSONL-shards; [индекс](results/main-01/traces/index.json) связывает сессии, родительские ID и файлы. [Системные промпты](results/main-01/traces/system-prompts.json) и [учёт LLM](results/main-01/traces/model-usage.json) сохранены отдельно. [Исходные ZIP S02–S04](results/main-01/snapshots) не перепаковывались: восемь файлов `.pyc` исключены только из читаемых исходников (2/3/3 соответственно).
 
 ![Сравнение baseline и финалистов на private](results/main-01/figures/private-comparison.svg)
 
-Данные: PubTables-1M, официальное разделение по документам, seed 42. Поиск: 15 регистраций (включая S01), 5 финалистов, 1 победитель. Train — Warm (6 CPU, 6 ГиБ); public/private — Cold (2 CPU, 2 ГиБ на контейнер, 4 слота). Исследовательские агенты Hermes используют `deepseek-ai/DeepSeek-V4.1-Flash-1017`; распознавание и TEDS выполняются без LLM.
+## Структура
 
-Улучшение на train и public подтвердилось на private. Число нулевых оценок на private сократилось с 9 до 1; F1 детекции немного снизился (0,987603 → 0,983402). Различия между близкими финалистами не проверялись на статистическую значимость.
+- [docs/domain.md](docs/domain.md) — обзор домена и классических подходов.
+- [docs/arena.md](docs/arena.md) — устройство арены, протоколы и изоляция.
+- [docs/evolution.md](docs/evolution.md) — кривая, родословная, мутации, анализ обобщения.
+- [docs/solution.md](docs/solution.md) — итоговое решение S08, алгоритм и ограничения.
+- [docs/talk.md](docs/talk.md) — план рассказа.
+- [docs/adr/](docs/adr) — архитектурные решения и условия эксперимента.
+- [case/](case/README.md) — кейс арены: задача, данные, метрика, кампания, baseline и кандидаты.
+- [skill/](skill/SKILL.md) — итоговый навык, [CLI](skill/scripts/README.md) и [тесты](skill/tests/README.md).
+- [results/](results) — [отчёт кампании](results/main-01/RESULTS.md), журнал, замеры, графики, [демо Hermes](results/demo/summary.json) и [технические попытки демо](results/demo-attempts).
+- [arena/](arena) — движок Arena, включённый в репозиторий.
 
-[Данные](case/dataset/README.md) · [Условия кампании](case/campaign/campaign.md) · [Отчёт с диагностикой](results/main-01/RESULTS.md)
+## Как воспроизвести
 
-## Быстрый старт
-
-Python 3.13 и uv. Все команды ниже выполняются из корня репозитория.
+### Установка и проверки
 
 ```bash
+git clone https://github.com/akmulein/arena-ar03.git
+cd arena-ar03
 uv sync --frozen --python 3.13
 uv pip install --python .venv/bin/python -r case/dataset/requirements.txt -r case/metric/requirements.txt
+.venv/bin/python -B -m pytest case/tests skill/tests tests
+uv run --frozen ruff check .
+.venv/bin/python -B -m evaluator.smoke
 .venv/bin/python -B skill/scripts/demo.py --check-saved
 ```
 
-Проверка сохранённого демо не требует Docker, API-ключа или повторного OCR. Ожидаемый результат: `status: verified`, две задачи с 2 таблицами / 92 ячейками и 1 таблицей / 112 ячейками. Проверяются JSON, геометрия сетки и последовательность вызовов инструментов, но не точность текста по TEDS.
+Arena уже включена в репозиторий. Проверки метрики находятся в `case/tests/test_metric.py` и `case/tests/test_metric_visibility.py`. Проверка сохранённого демо не требует Docker, ключа или датасета. [Описание проверок](docs/publication-checks.md).
 
-Проверки кода и метрики:
+### Запуск решения и навыка
 
-```bash
-.venv/bin/python -B -m pytest case/tests skill/tests tests
-uv run python -m evaluator.smoke
-```
-
-Для живого распознавания необходимы Docker и закреплённые веса. Для запуска через Hermes дополнительно нужен ключ LiteLLM в локальном `.env`. При подготовленных ресурсах:
+Требуются Docker и веса моделей. Для прямого запуска S08 API-ключ и датасет кампании не нужны.
 
 ```bash
-export AR03_RESOURCES=/path/to/arena-ar03-operator
-.venv/bin/python -B skill/scripts/recognize.py --image page.webp --output answer.json --resources "$AR03_RESOURCES"
-.venv/bin/python -B skill/scripts/recognize.py --verify answer.json --source-image page.webp
+export AR03_RESOURCES="$(dirname "$PWD")/arena-ar03-operator"
+.venv/bin/python -B case/deploy/operatorctl.py bootstrap --resources "$AR03_RESOURCES" --step models
+.venv/bin/python -B case/deploy/operatorctl.py bootstrap --resources "$AR03_RESOURCES" --step images
+.venv/bin/python -B skill/scripts/recognize.py --image skill/tests/inputs/PMC4967509_3.jpg --output /tmp/ar03-answer.json --resources "$AR03_RESOURCES"
+.venv/bin/python -B skill/scripts/recognize.py --verify /tmp/ar03-answer.json --source-image skill/tests/inputs/PMC4967509_3.jpg
 ```
 
-[Установка и живое демо в Hermes](skill/tests/README.md) · [Инструкция навыка](skill/SKILL.md)
+[Живое демо в Hermes](skill/tests/README.md) — две задачи на естественном языке, вызов навыка и программная проверка. Для агента необходим собственный ключ DeepPavlov LiteLLM.
 
-## Воспроизведение замеров
+### Данные, кампания и замеры
 
-[REPRODUCE.md](case/REPRODUCE.md) описывает установку данных и моделей, подготовку и запуск независимой кампании. [Операторский справочник](case/deploy/OPERATIONS.md) содержит команды контрольного baseline, экспорта и остановки. Для повторного измерения нужен зафиксированный набор данных: оператор передаёт архив `ar03-operator-data-100-100-200-v2.tar.gz` закрытым способом. Он хранится вне Git, как и веса моделей. Установка производится локально через `bootstrap --dataset-archive`; если проверенные данные уже установлены, архив не нужен. Новая кампания может дать другие кандидаты из-за стохастического поиска. Полный повтор с чистой машины не подтверждён; общий набор тестов Arena имеет известные платформенные ограничения на macOS.
-
-Контрольный прогон baseline на всех 200 private-страницах (только в подготовленном операторском окружении с работающими сервисами):
+Точный состав замороженных выборок хранится у оператора. [Подготовка данных](case/dataset/README.md) описывает источник, seed, преобразования и контрольные суммы. Закрытый архив не публикуется; для повторной оценки оператор устанавливает его вне репозитория. Используйте отдельный каталог ресурсов для нового эксперимента.
 
 ```bash
-.venv/bin/python -B case/deploy/operatorctl.py reference --resources "$AR03_RESOURCES" --reference-split private --reference-mode cold --source-ref 'Контрольный замер baseline'
+export AR03_RESOURCES="$(dirname "$PWD")/arena-ar03-reproduction"
+.venv/bin/python -B case/deploy/operatorctl.py bootstrap --resources "$AR03_RESOURCES" --dataset-archive /private/path/ar03-operator-data-100-100-200-v2.tar.gz
+.venv/bin/python -B case/deploy/operatorctl.py prepare --resources "$AR03_RESOURCES" --mode main --max-solutions 15 --finalists 5 --output-count 1 --closed-source "$AR03_RESOURCES/data"
+.venv/bin/python -B case/deploy/operatorctl.py run --resources "$AR03_RESOURCES" --source-ref 'Независимая кампания AR-03'
 ```
 
-Новая эволюция и её финализация описаны в REPRODUCE; сохранённый отчёт при этом не заменяется. [Команды и статус проверок проекта](docs/publication-checks.md).
+Перед запуском настройте локальный `.env` согласно [REPRODUCE.md](case/REPRODUCE.md). Подготовка и поиск используют [prompts/prepare.md](arena/prompts/prepare.md), [prompts/start.md](arena/prompts/start.md) и [условия кейса](case/campaign/campaign.md). По завершении отдельной кампании экспорт журнала, кривой и родословной:
 
-## Материалы проекта
+```bash
+.venv/bin/python -B case/deploy/operatorctl.py export --resources "$AR03_RESOURCES" --output case/publications/reproduction
+```
 
-| Материал | Содержание |
+Контрольный замер baseline на private (после финализации, в подготовленном операторском окружении):
+
+```bash
+.venv/bin/python -B case/deploy/operatorctl.py reference --resources "$AR03_RESOURCES" --reference-split private --reference-mode cold --reference-name template-check --source-ref 'Контрольный замер baseline'
+```
+
+[Полная инструкция](case/REPRODUCE.md) · [Операторские команды](case/deploy/OPERATIONS.md). Train — Warm (6 CPU / 6 ГиБ); public/private — Cold (2 CPU / 2 ГиБ на контейнер, 4 слота). Повторная эволюция стохастична и не обязана дать S08. Сохранённые замеры не перезаписываются; полный повтор с чистой машины не подтверждён.
+
+## Модели
+
+| Роль | Модель / версия |
 |---|---|
-| [Отчёт](results/main-01/RESULTS.md), [CSV](results/main-01/results.csv), [JSON](results/main-01/results.json) | Все оценки, сравнение с baseline, ошибки и стоимость |
-| [Кривая](results/main-01/figures/evolution.svg), [AUC](results/main-01/figures/auc.svg), [родословная](results/main-01/figures/lineage.svg) | Динамика поиска и связи кандидатов |
-| [Журнал](results/main-01/history.json), [кандидаты](case/ways/README.md), [ревью и findings](results/main-01/board) | Гипотезы, мутации, оценки, исходники |
-| [Трейсы](results/main-01/traces/README.md) | 24 сессии Hermes, 1668 сообщений |
-| [Домен](docs/domain.md), [Arena](docs/arena.md), [эволюция](docs/evolution.md), [S08](docs/solution.md) | Методология и разбор алгоритма |
-| [Демо](skill/tests/README.md), [сессии](results/demo/sessions.json), [сводка](results/demo/summary.json) | Вызов навыка и программная проверка |
+| Исследователи, оркестратор | `deepseek-ai/DeepSeek-V4.1-Flash-1017`, DeepPavlov LiteLLM |
+| Детекция таблиц | `juliozhao/DocLayout-YOLO-DocStructBench`, `8c3299a30b8ff29a1503c4431b035b93220f7b11` |
+| Структура таблиц | `PaddlePaddle/SLANet_plus`, `bae6e5f8c3c4e7da0c0b7639fdf3228fe76184e2` |
+| OCR | `PaddlePaddle/PP-OCRv6_tiny_rec`, `0736086f72f666350ebcdc0c3a504eeac89cdfad` |
+| Оценщик | Программный TEDS, `ar03-baseline-teds-v1`, без LLM |
 
-## Структура репозитория
-
-```text
-arena/     движок Arena: оценщик, runner, протоколы, Hermes
-case/      задача, датасет, метрика, кампания, baseline и S01–S15
-skill/     SKILL.md, CLI решателя, демонстрация и тесты
-results/   отчёт, замеры, графики, журнал, снимки и трейсы
-docs/     домен, архитектура, эволюция, итоговое решение и ADR
-```
-
-В текущий пакет не входят закрытые входы, эталоны и постраничные public/private-результаты, секреты и локальные окружения. [Лицензия данных](case/dataset/LICENSE-PubTables-1M.txt) · [Лицензия TEDS](case/metric/LICENSE-TEDS.txt).
+Дата проверки исследовательской модели: 1 декабря 2026 года. AA Intelligence Index для точной версии модели не зафиксирован в материалах кампании. Веса решателя закреплены в [bootstrap.py](case/deploy/bootstrap.py), обучение и замена весов в поиске не выполнялись. [Версии и подготовка](case/campaign/preparation.md).

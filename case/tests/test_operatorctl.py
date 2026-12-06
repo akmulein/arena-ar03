@@ -52,7 +52,7 @@ def source_tree(tmp_path, operatorctl, monkeypatch, args):
         "campaign/start.md",
         "campaign/preparation.md",
         "campaign/metric-description.json",
-        "campaign/preparations/README.md",
+        "campaign/preparations/catalog.md",
         "metric/score.py",
     ):
         path = case / name
@@ -177,6 +177,7 @@ def test_prepare_workspace_excludes_finished_campaign_and_grading_readmes(
     project = source_tree.parent
     (project / "README.md").write_text(canary)
     (source_tree / "README.md").write_text(canary)
+    (source_tree / "ways/baseline/README.md").write_text(canary)
     for name in (
         "campaign/RESULTS.json", "campaign/board/findings/final.md",
         "campaign/traces/final.json", "campaign/results/test.json",
@@ -199,6 +200,10 @@ def test_prepare_workspace_excludes_finished_campaign_and_grading_readmes(
         "preparations/README.md",
     }
     assert not (workspace / "cases/ar-03/ways/S08").exists()
+    assert not (workspace / "cases/ar-03/ways/baseline/README.md").exists()
+    assert (campaign / "preparations/README.md").read_text() == (
+        source_tree / "campaign/preparations/catalog.md"
+    ).read_text()
     safe_readme = (source_tree / "RESEARCH.md").read_text()
     assert (workspace / "README.md").read_text() == safe_readme
     assert (workspace / "cases/ar-03/README.md").read_text() == safe_readme
@@ -222,6 +227,9 @@ def test_sync_workspace_replaces_both_readmes_with_active_public_instructions(
     assert calls[-1]["/workspace/README.md"] == operatorctl.active_instructions(config)
     assert calls[-1]["/workspace/cases/ar-03/README.md"] == operatorctl.active_instructions(config)
     assert "SECRET_FINAL_PRIVATE_RESULT" not in json.dumps(calls[-1])
+    assert calls[-1]["/workspace/cases/ar-03/campaigns/main-01/preparations/README.md"] == (
+        source_tree / "campaign/preparations/catalog.md"
+    ).read_text()
 
 
 def test_train_bind_remains_readable_with_private_operator_umask(operatorctl, source_tree, args):
@@ -862,3 +870,12 @@ def test_bootstrap_compact_bundle_uses_operator_source_recipe(prepared_v2_packag
     (package.root / "selection.json").write_text(json.dumps(operator_recipe))
     with pytest.raises(ValueError, match="repository frozen selection"):
         package.module.prepare_data(package.resources)
+
+
+def test_baseline_documentation_does_not_change_candidate_digest(operatorctl, source_tree):
+    baseline = source_tree / "ways/baseline"
+    original = operatorctl.pack_baseline("baseline-reference")
+    (baseline / "README.md").write_text("public documentation, not candidate code")
+    with_readme = operatorctl.pack_baseline("baseline-reference")
+    assert original.digest() == with_readme.digest()
+    assert "README.md" not in with_readme.files

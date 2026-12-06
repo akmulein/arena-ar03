@@ -55,7 +55,7 @@ def test_finished_campaign_has_code_reviews_traces_and_ready_figures():
         assert (CASE / "ways" / identifier / "solution.json").is_file()
     assert (CAMPAIGN / "RESULTS.md").is_file()
     assert (CAMPAIGN / "board/reviews/review-S08.md").is_file()
-    assert (CAMPAIGN / "traces/README.md").is_file()
+    assert (CAMPAIGN / "traces/index.json").is_file()
     for name in ("evolution", "auc", "private-comparison", "lineage", "quality"):
         path = CAMPAIGN / "figures" / f"{name}.svg"
         assert path.is_file() and "<svg" in path.read_text()
@@ -77,3 +77,18 @@ def test_released_results_contain_aggregates_not_private_examples():
 
     check(results)
     assert all(row["quality"]["pages"] == 200 for row in results["private_comparison"])
+
+
+def test_project_readmes_follow_track_b_template():
+    expected = {
+        "README.md", "case/README.md", "case/dataset/README.md",
+        "case/ways/baseline/README.md", "skill/scripts/README.md", "skill/tests/README.md",
+    }
+    actual = {"README.md"} if (ROOT / "README.md").is_file() else set()
+    for directory in ("case", "docs", "results", "skill", "tests"):
+        actual.update(
+            path.relative_to(ROOT).as_posix()
+            for path in (ROOT / directory).rglob("README.md")
+            if not any(part.startswith(".") for part in path.relative_to(ROOT).parts)
+        )
+    assert actual == expected

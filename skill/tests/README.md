@@ -1,40 +1,19 @@
-# Демонстрация навыка AR-03 в Hermes
+# Тесты навыка (минимум)
 
-[Hermes Agent](https://github.com/NousResearch/hermes-agent), ревизия `86fa9e6ca1de7ee71132d2be0103f3e37d1fa872`, запускает [навык ar03-tables](../SKILL.md). LLM управляет инструментами; неизменённый S08 выполняет распознавание локально в Cold DockerRunner.
+Две задачи для агента на естественном языке с программной проверкой результата:
 
-```mermaid
-sequenceDiagram
-    actor U as Пользователь
-    participant H as Hermes
-    participant S as Навык ar03-tables
-    participant R as S08 / DockerRunner
-    participant V as Валидатор
-    U->>H: Запрос на естественном языке
-    H->>S: skill_view
-    S-->>H: Инструкция SKILL.md
-    H->>R: ar03_recognize(image_id)
-    R-->>H: JSON и сводка
-    H->>V: ar03_verify(image_id)
-    V-->>H: Проверка сетки и границ
-    H-->>U: Путь к JSON и результат проверки
-```
+| Задача | Проверка |
+|---|---|
+| «Распознай таблицы на странице PMC4967509_3. Сохрани структуру и текст ячеек в JSON и программно проверь результат. Сообщи, сколько таблиц и ячеек получилось.» ([изображение](inputs/PMC4967509_3.jpg)) | 2 таблицы, 92 ячейки, 84 непустые; `valid: true`. [JSON](../../results/demo/answers/PMC4967509_3.json), [проверка](../../results/demo/checks/PMC4967509_3.json). |
+| «На странице PMC4608101_2 найди таблицы, восстанови строки, столбцы и объединённые ячейки с текстом. Сохрани JSON, проверь целостность сетки и границы таблиц. Дай ссылку на файл.» ([изображение](inputs/PMC4608101_2.jpg)) | 1 таблица, 112 ячеек, 112 непустых; `valid: true`. [JSON](../../results/demo/answers/PMC4608101_2.json), [проверка](../../results/demo/checks/PMC4608101_2.json). |
 
-## Задачи и результаты
+[Точные задания](tasks.json) · [Происхождение изображений](image-provenance.json) · [Сессии Hermes](../../results/demo/sessions.json) · [Сводка](../../results/demo/summary.json).
 
-Точные запросы: [tasks.json](tasks.json). Входы — две официальные test-страницы PubTables-1M, документы которых не входят в splits кампании. [Происхождение изображений](image-provenance.json).
+Проверяются целостность сетки, диапазоны ячеек, текстовые поля и границы относительно изображения. `valid: true` подтверждает структуру результата, но не точность OCR; эталонов этих двух страниц нет, TEDS не измерялся. Страницы не входят в splits кампании.
 
-| Вход | Таблиц | Ячеек | Непустых | Cold, с | Результат |
-|---|---:|---:|---:|---:|---|
-| [PMC4967509_3](inputs/PMC4967509_3.jpg) | 2 | 92 | 84 | 11,39 | [JSON](../../results/demo/answers/PMC4967509_3.json), [проверка](../../results/demo/checks/PMC4967509_3.json) |
-| [PMC4608101_2](inputs/PMC4608101_2.jpg) | 1 | 112 | 112 | 11,27 | [JSON](../../results/demo/answers/PMC4608101_2.json), [проверка](../../results/demo/checks/PMC4608101_2.json) |
+Запуск: [Hermes Agent](https://github.com/NousResearch/hermes-agent) (`86fa9e6ca1de7ee71132d2be0103f3e37d1fa872`) + [навык ar03-tables](../SKILL.md). Последовательность инструментов: `skill_view → ar03_recognize → ar03_verify`. S08 выполняет распознавание в Cold DockerRunner на CPU.
 
-Время — `DockerRunner.wall_seconds` с холодным запуском, CPU 2, RAM 2 ГиБ, сеть отключена. [Полные сессии](../../results/demo/sessions.json) содержат 16 native-сообщений с реальными tool calls. [Сводка](../../results/demo/summary.json).
-
-Валидатор проверяет положительные размеры, диапазоны объединённых ячеек, строковые тексты, покрытие сетки без пересечений, наличие таблиц и границы относительно изображения. `valid: true` не гарантирует точность OCR: эталоны этих страниц не загружались, TEDS не измерялся.
-
-## Проверить сохранённое демо
-
-Из корня проекта:
+### Проверка сохранённых результатов
 
 ```bash
 uv sync --frozen --python 3.13
@@ -42,9 +21,9 @@ uv pip install --python .venv/bin/python -r case/dataset/requirements.txt -r cas
 .venv/bin/python -B skill/scripts/demo.py --check-saved
 ```
 
-Ожидается `status: verified` и 2/92, 1/112 таблиц/ячеек. Проверяются сохранённые JSON, исходные картинки, результаты и порядок вызовов `skill_view → ar03_recognize → ar03_verify`. Docker, LLM и новый OCR не используются.
+Ожидается `status: verified`. Docker, LLM и новый OCR не используются.
 
-## Запустить живое демо
+### Живое демо в Hermes
 
 Нужны Docker, подготовленные модели и Hermes, ключ LiteLLM в локальном `.env` ([настройка](../../case/REPRODUCE.md#окружение-и-ключ)). Полный датасет кампании не нужен. После установки Python-зависимостей подготовьте отдельный каталог ресурсов:
 
