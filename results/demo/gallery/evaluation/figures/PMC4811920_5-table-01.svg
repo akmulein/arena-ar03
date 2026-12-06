@@ -1,0 +1,813 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1814" height="1672" viewBox="0 0 1814 1672"><rect width="1814" height="1672" fill="#FFFFFF"/><text x="16" y="27" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#243247">PMC4811920_5 / table pair 1</text>
+<text x="16" y="49" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Page TEDS: 0.9128  |  TEDS-Struct: 0.9615  |  Cell F1: 0.0281</text>
+<text x="16" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">Reference</text>
+<rect x="16" y="90" width="125" height="71" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: Structure</title></rect>
+<text x="23" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Structure</text>
+<rect x="141" y="90" width="125" height="71" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: controls ( n = 24) Mean (SD)</title></rect>
+<text x="148" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">controls ( n</text>
+<text x="148" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">= 24) Mean</text>
+<text x="148" y="142" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(SD)</text>
+<rect x="266" y="90" width="125" height="71" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: naMCI ( n = 18) Mean (SD)</title></rect>
+<text x="273" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">naMCI ( n =</text>
+<text x="273" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">18) Mean (SD)</text>
+<rect x="391" y="90" width="125" height="71" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: aMCI ( n = 20) Mean (SD)</title></rect>
+<text x="398" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">aMCI ( n =</text>
+<text x="398" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">20) Mean (SD)</text>
+<rect x="516" y="90" width="125" height="71" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: Cohen’s d (HC vs. aMCI)</title></rect>
+<text x="523" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Cohen’s d (HC</text>
+<text x="523" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">vs. aMCI)</text>
+<rect x="641" y="90" width="125" height="71" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: Cohen’s d (HC vs. naMCI)</title></rect>
+<text x="648" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Cohen’s d (HC</text>
+<text x="648" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">vs. naMCI)</text>
+<rect x="766" y="90" width="125" height="71" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: Cohen’s d (naMCI vs. aMCI)</title></rect>
+<text x="773" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Cohen’s d</text>
+<text x="773" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(naMCI vs.</text>
+<text x="773" y="142" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">aMCI)</text>
+<rect x="16" y="161" width="875" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: CORTICAL THICKNESSa</title></rect>
+<text x="23" y="179" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">CORTICAL THICKNESSa</text>
+<rect x="16" y="198" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Entorhinal cortex</title></rect>
+<text x="23" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Entorhinal</text>
+<text x="23" y="233" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cortex</text>
+<rect x="141" y="198" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3.485 (0.236)</title></rect>
+<text x="148" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3.485 (0.236)</text>
+<rect x="266" y="198" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3.318 (0.255)</title></rect>
+<text x="273" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3.318 (0.255)</text>
+<rect x="391" y="198" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.803 (0.640)</title></rect>
+<text x="398" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.803 (0.640)</text>
+<rect x="516" y="198" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.6*</title></rect>
+<text x="523" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.6*</text>
+<rect x="641" y="198" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.7</title></rect>
+<text x="648" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.7</text>
+<rect x="766" y="198" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.2*</title></rect>
+<text x="773" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.2*</text>
+<rect x="16" y="252" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Fusiform gyrus</title></rect>
+<text x="23" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Fusiform</text>
+<text x="23" y="287" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">gyrus</text>
+<rect x="141" y="252" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.619 (0.158)</title></rect>
+<text x="148" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.619 (0.158)</text>
+<rect x="266" y="252" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.538 (0.169)</title></rect>
+<text x="273" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.538 (0.169)</text>
+<rect x="391" y="252" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.376 (0.252)</title></rect>
+<text x="398" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.376 (0.252)</text>
+<rect x="516" y="252" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.2*</title></rect>
+<text x="523" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.2*</text>
+<rect x="641" y="252" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.5</title></rect>
+<text x="648" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="766" y="252" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.8*</title></rect>
+<text x="773" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.8*</text>
+<rect x="16" y="306" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Isthmus of cingulate gyrus</title></rect>
+<text x="23" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Isthmus of</text>
+<text x="23" y="341" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cingulate</text>
+<text x="23" y="358" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">gyrus</text>
+<rect x="141" y="306" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.287 (0.169)</title></rect>
+<text x="148" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.287 (0.169)</text>
+<rect x="266" y="306" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.178 (0.137)</title></rect>
+<text x="273" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.178 (0.137)</text>
+<rect x="391" y="306" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.103 (0.202)</title></rect>
+<text x="398" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.103 (0.202)</text>
+<rect x="516" y="306" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1*</title></rect>
+<text x="523" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1*</text>
+<rect x="641" y="306" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.7</title></rect>
+<text x="648" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.7</text>
+<rect x="766" y="306" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.4</title></rect>
+<text x="773" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.4</text>
+<rect x="16" y="377" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Parahippocampal gyrus</title></rect>
+<text x="23" y="395" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Parahippocamp</text>
+<text x="23" y="412" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">al gyrus</text>
+<rect x="141" y="377" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.678 (0.317)</title></rect>
+<text x="148" y="395" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.678 (0.317)</text>
+<rect x="266" y="377" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.593 (0.331)</title></rect>
+<text x="273" y="395" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.593 (0.331)</text>
+<rect x="391" y="377" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.499 (0.438)</title></rect>
+<text x="398" y="395" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.499 (0.438)</text>
+<rect x="516" y="377" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.5</title></rect>
+<text x="523" y="395" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="641" y="377" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.3</title></rect>
+<text x="648" y="395" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.3</text>
+<rect x="766" y="377" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.2</title></rect>
+<text x="773" y="395" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.2</text>
+<rect x="16" y="431" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Posterior cingulate</title></rect>
+<text x="23" y="449" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Posterior</text>
+<text x="23" y="466" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cingulate</text>
+<rect x="141" y="431" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.380 (0.103)</title></rect>
+<text x="148" y="449" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.380 (0.103)</text>
+<rect x="266" y="431" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.385 (0.126)</title></rect>
+<text x="273" y="449" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.385 (0.126)</text>
+<rect x="391" y="431" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.332 (0.170)</title></rect>
+<text x="398" y="449" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.332 (0.170)</text>
+<rect x="516" y="431" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.4</title></rect>
+<text x="523" y="449" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.4</text>
+<rect x="641" y="431" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0</title></rect>
+<text x="648" y="449" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0</text>
+<rect x="766" y="431" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.4</title></rect>
+<text x="773" y="449" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.4</text>
+<rect x="16" y="485" width="125" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: Precuneus</title></rect>
+<text x="23" y="503" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Precuneus</text>
+<rect x="141" y="485" width="125" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 2.210 (0.092)</title></rect>
+<text x="148" y="503" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.210 (0.092)</text>
+<rect x="266" y="485" width="125" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 2.101 (0.113)</title></rect>
+<text x="273" y="503" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.101 (0.113)</text>
+<rect x="391" y="485" width="125" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 2.029 (0.155)</title></rect>
+<text x="398" y="503" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.029 (0.155)</text>
+<rect x="516" y="485" width="125" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 1.5*</title></rect>
+<text x="523" y="503" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.5*</text>
+<rect x="641" y="485" width="125" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 1.1*</title></rect>
+<text x="648" y="503" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.1*</text>
+<rect x="766" y="485" width="125" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 0.5</title></rect>
+<text x="773" y="503" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="16" y="522" width="875" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: VOLUMESb</title></rect>
+<text x="23" y="540" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">VOLUMESb</text>
+<rect x="16" y="559" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Entorhinal cortex</title></rect>
+<text x="23" y="577" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Entorhinal</text>
+<text x="23" y="594" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cortex</text>
+<rect x="141" y="559" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.328 (0.061)</title></rect>
+<text x="148" y="577" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.328 (0.061)</text>
+<rect x="266" y="559" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.345 (0.054)</title></rect>
+<text x="273" y="577" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.345 (0.054)</text>
+<rect x="391" y="559" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.285 (0.079)</title></rect>
+<text x="398" y="577" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.285 (0.079)</text>
+<rect x="516" y="559" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.6</title></rect>
+<text x="523" y="577" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.6</text>
+<rect x="641" y="559" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: −0.3</title></rect>
+<text x="648" y="577" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">−0.3</text>
+<rect x="766" y="559" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.9*</title></rect>
+<text x="773" y="577" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.9*</text>
+<rect x="16" y="613" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Fusiform gyrus</title></rect>
+<text x="23" y="631" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Fusiform</text>
+<text x="23" y="648" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">gyrus</text>
+<rect x="141" y="613" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.701 (0.200)</title></rect>
+<text x="148" y="631" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.701 (0.200)</text>
+<rect x="266" y="613" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.631 (0.216)</title></rect>
+<text x="273" y="631" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.631 (0.216)</text>
+<rect x="391" y="613" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.556 (0.191)</title></rect>
+<text x="398" y="631" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.556 (0.191)</text>
+<rect x="516" y="613" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.7</title></rect>
+<text x="523" y="631" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.7</text>
+<rect x="641" y="613" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.3</title></rect>
+<text x="648" y="631" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.3</text>
+<rect x="766" y="613" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.4</title></rect>
+<text x="773" y="631" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.4</text>
+<rect x="16" y="667" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Isthmus of cingulate</title></rect>
+<text x="23" y="685" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Isthmus of</text>
+<text x="23" y="702" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cingulate</text>
+<rect x="141" y="667" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.456 (0.046)</title></rect>
+<text x="148" y="685" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.456 (0.046)</text>
+<rect x="266" y="667" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.468 (0.043)</title></rect>
+<text x="273" y="685" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.468 (0.043)</text>
+<rect x="391" y="667" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.445 (0.051)</title></rect>
+<text x="398" y="685" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.445 (0.051)</text>
+<rect x="516" y="667" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.2</title></rect>
+<text x="523" y="685" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.2</text>
+<rect x="641" y="667" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: −0.3</title></rect>
+<text x="648" y="685" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">−0.3</text>
+<rect x="766" y="667" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.5</title></rect>
+<text x="773" y="685" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="16" y="721" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Parahippocampal gyrus</title></rect>
+<text x="23" y="739" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Parahippocamp</text>
+<text x="23" y="756" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">al gyrus</text>
+<rect x="141" y="721" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.383 (0.044)</title></rect>
+<text x="148" y="739" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.383 (0.044)</text>
+<rect x="266" y="721" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.394 (0.056)</title></rect>
+<text x="273" y="739" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.394 (0.056)</text>
+<rect x="391" y="721" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.367 (0.093)</title></rect>
+<text x="398" y="739" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.367 (0.093)</text>
+<rect x="516" y="721" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.2</title></rect>
+<text x="523" y="739" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.2</text>
+<rect x="641" y="721" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: −0.2</title></rect>
+<text x="648" y="739" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">−0.2</text>
+<rect x="766" y="721" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.4</title></rect>
+<text x="773" y="739" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.4</text>
+<rect x="16" y="775" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Posterior cingulate</title></rect>
+<text x="23" y="793" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Posterior</text>
+<text x="23" y="810" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cingulate</text>
+<rect x="141" y="775" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.578 (0.047)</title></rect>
+<text x="148" y="793" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.578 (0.047)</text>
+<rect x="266" y="775" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.604 (0.058)</title></rect>
+<text x="273" y="793" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.604 (0.058)</text>
+<rect x="391" y="775" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.586 (0.054)</title></rect>
+<text x="398" y="793" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.586 (0.054)</text>
+<rect x="516" y="775" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: −0.2</title></rect>
+<text x="523" y="793" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">−0.2</text>
+<rect x="641" y="775" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: −0.5</title></rect>
+<text x="648" y="793" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">−0.5</text>
+<rect x="766" y="775" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.3</title></rect>
+<text x="773" y="793" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.3</text>
+<rect x="16" y="829" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Precuneus</title></rect>
+<text x="23" y="847" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Precuneus</text>
+<rect x="141" y="829" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.654 (0.104)</title></rect>
+<text x="148" y="847" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.654 (0.104)</text>
+<rect x="266" y="829" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.665 (0.143)</title></rect>
+<text x="273" y="847" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.665 (0.143)</text>
+<rect x="391" y="829" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.621 (0.154)</title></rect>
+<text x="398" y="847" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.621 (0.154)</text>
+<rect x="516" y="829" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.3</title></rect>
+<text x="523" y="847" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.3</text>
+<rect x="641" y="829" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: −0.1</title></rect>
+<text x="648" y="847" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">−0.1</text>
+<rect x="766" y="829" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.3</title></rect>
+<text x="773" y="847" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.3</text>
+<rect x="16" y="866" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Hippocampus</title></rect>
+<text x="23" y="884" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Hippocampus</text>
+<rect x="141" y="866" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.780 (0.044)</title></rect>
+<text x="148" y="884" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.780 (0.044)</text>
+<rect x="266" y="866" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.743 (0.094)</title></rect>
+<text x="273" y="884" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.743 (0.094)</text>
+<rect x="391" y="866" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.637 (0.156)</title></rect>
+<text x="398" y="884" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.637 (0.156)</text>
+<rect x="516" y="866" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.4*</title></rect>
+<text x="523" y="884" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.4*</text>
+<rect x="641" y="866" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.5</title></rect>
+<text x="648" y="884" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="766" y="866" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.8*</title></rect>
+<text x="773" y="884" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.8*</text>
+<rect x="16" y="903" width="125" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: Amygdala</title></rect>
+<text x="23" y="921" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Amygdala</text>
+<rect x="141" y="903" width="125" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 0.310 (0.024)</title></rect>
+<text x="148" y="921" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.310 (0.024)</text>
+<rect x="266" y="903" width="125" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 0.286 (0.035)</title></rect>
+<text x="273" y="921" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.286 (0.035)</text>
+<rect x="391" y="903" width="125" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 0.268 (0.069)</title></rect>
+<text x="398" y="921" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.268 (0.069)</text>
+<rect x="516" y="903" width="125" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 0.9*</title></rect>
+<text x="523" y="921" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.9*</text>
+<rect x="641" y="903" width="125" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 0.8</title></rect>
+<text x="648" y="921" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.8</text>
+<rect x="766" y="903" width="125" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 0.3</title></rect>
+<text x="773" y="921" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.3</text>
+<rect x="16" y="940" width="875" height="37" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: NEUROPSYCHOLOGICAL TEST</title></rect>
+<text x="23" y="958" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">NEUROPSYCHOLOGICAL TEST</text>
+<rect x="16" y="977" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ACE total scorec</title></rect>
+<text x="23" y="995" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ACE total</text>
+<text x="23" y="1012" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">scorec</text>
+<rect x="141" y="977" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 94.000 (3.297)</title></rect>
+<text x="148" y="995" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">94.000</text>
+<text x="148" y="1012" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(3.297)</text>
+<rect x="266" y="977" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 89.111 (5.144)</title></rect>
+<text x="273" y="995" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">89.111</text>
+<text x="273" y="1012" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(5.144)</text>
+<rect x="391" y="977" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 82.211 (7.391)</title></rect>
+<text x="398" y="995" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">82.211</text>
+<text x="398" y="1012" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(7.391)</text>
+<rect x="516" y="977" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.2*</title></rect>
+<text x="523" y="995" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.2*</text>
+<rect x="641" y="977" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.2</title></rect>
+<text x="648" y="995" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.2</text>
+<rect x="766" y="977" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.1*</title></rect>
+<text x="773" y="995" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.1*</text>
+<rect x="16" y="1031" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ACE anterograde memoryd</title></rect>
+<text x="23" y="1049" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ACE</text>
+<text x="23" y="1066" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">anterograde</text>
+<text x="23" y="1083" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">memoryd</text>
+<rect x="141" y="1031" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 26.000 (1.769)</title></rect>
+<text x="148" y="1049" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">26.000</text>
+<text x="148" y="1066" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(1.769)</text>
+<rect x="266" y="1031" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 24.556 (2.640)</title></rect>
+<text x="273" y="1049" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">24.556</text>
+<text x="273" y="1066" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(2.640)</text>
+<rect x="391" y="1031" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 20.842 (4.285)</title></rect>
+<text x="398" y="1049" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">20.842</text>
+<text x="398" y="1066" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(4.285)</text>
+<rect x="516" y="1031" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.7*</title></rect>
+<text x="523" y="1049" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.7*</text>
+<rect x="641" y="1031" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.7</title></rect>
+<text x="648" y="1049" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.7</text>
+<rect x="766" y="1031" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.1*</title></rect>
+<text x="773" y="1049" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.1*</text>
+<rect x="16" y="1102" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ACE category fluencyd</title></rect>
+<text x="23" y="1120" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ACE category</text>
+<text x="23" y="1137" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">fluencyd</text>
+<rect x="141" y="1102" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6.542 (0.658)</title></rect>
+<text x="148" y="1120" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6.542 (0.658)</text>
+<rect x="266" y="1102" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 5.889 (1.323)</title></rect>
+<text x="273" y="1120" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5.889 (1.323)</text>
+<rect x="391" y="1102" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3.947 (1.580)</title></rect>
+<text x="398" y="1120" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3.947 (1.580)</text>
+<rect x="516" y="1102" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.3*</title></rect>
+<text x="523" y="1120" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.3*</text>
+<rect x="641" y="1102" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.7</title></rect>
+<text x="648" y="1120" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.7</text>
+<rect x="766" y="1102" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.3*</title></rect>
+<text x="773" y="1120" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.3*</text>
+<rect x="16" y="1156" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ACE letter fluencyd</title></rect>
+<text x="23" y="1174" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ACE letter</text>
+<text x="23" y="1191" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">fluencyd</text>
+<rect x="141" y="1156" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 5.625 (1.096)</title></rect>
+<text x="148" y="1174" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5.625 (1.096)</text>
+<rect x="266" y="1156" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4.056 (1.830)</title></rect>
+<text x="273" y="1174" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4.056 (1.830)</text>
+<rect x="391" y="1156" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4.579 (1.427)</title></rect>
+<text x="398" y="1174" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4.579 (1.427)</text>
+<rect x="516" y="1156" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.8</title></rect>
+<text x="523" y="1174" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.8</text>
+<rect x="641" y="1156" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.1*</title></rect>
+<text x="648" y="1174" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.1*</text>
+<rect x="766" y="1156" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: −0.3</title></rect>
+<text x="773" y="1174" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">−0.3</text>
+<rect x="16" y="1210" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ACE languaged</title></rect>
+<text x="23" y="1228" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ACE languaged</text>
+<rect x="141" y="1210" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 27.625 (0.711)</title></rect>
+<text x="148" y="1228" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">27.625</text>
+<text x="148" y="1245" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(0.711)</text>
+<rect x="266" y="1210" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 27.444 (1.338)</title></rect>
+<text x="273" y="1228" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">27.444</text>
+<text x="273" y="1245" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(1.338)</text>
+<rect x="391" y="1210" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 26.050 (6.211)</title></rect>
+<text x="398" y="1228" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">26.050</text>
+<text x="398" y="1245" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(6.211)</text>
+<rect x="516" y="1210" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.5</title></rect>
+<text x="523" y="1228" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="641" y="1210" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.2</title></rect>
+<text x="648" y="1228" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.2</text>
+<rect x="766" y="1210" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.4</title></rect>
+<text x="773" y="1228" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.4</text>
+<rect x="16" y="1264" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: MMSEe</title></rect>
+<text x="23" y="1282" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">MMSEe</text>
+<rect x="141" y="1264" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 28.500 (1.351)</title></rect>
+<text x="148" y="1282" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">28.500</text>
+<text x="148" y="1299" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(1.351)</text>
+<rect x="266" y="1264" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 28.278 (0.958)</title></rect>
+<text x="273" y="1282" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">28.278</text>
+<text x="273" y="1299" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(0.958)</text>
+<rect x="391" y="1264" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 27.474 (1.679)</title></rect>
+<text x="398" y="1282" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">27.474</text>
+<text x="398" y="1299" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(1.679)</text>
+<rect x="516" y="1264" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.7</title></rect>
+<text x="523" y="1282" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.7</text>
+<rect x="641" y="1264" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.2</title></rect>
+<text x="648" y="1282" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.2</text>
+<rect x="766" y="1264" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.6</title></rect>
+<text x="773" y="1282" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.6</text>
+<rect x="16" y="1318" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ACE Retrograde memoryd</title></rect>
+<text x="23" y="1336" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ACE</text>
+<text x="23" y="1353" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Retrograde</text>
+<text x="23" y="1370" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">memoryd</text>
+<rect x="141" y="1318" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3.708 (0.955)</title></rect>
+<text x="148" y="1336" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3.708 (0.955)</text>
+<rect x="266" y="1318" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3.222 (0.878)</title></rect>
+<text x="273" y="1336" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3.222 (0.878)</text>
+<rect x="391" y="1318" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.421 (1.346)</title></rect>
+<text x="398" y="1336" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.421 (1.346)</text>
+<rect x="516" y="1318" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.1*</title></rect>
+<text x="523" y="1336" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.1*</text>
+<rect x="641" y="1318" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.5</title></rect>
+<text x="648" y="1336" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="766" y="1318" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.7</title></rect>
+<text x="773" y="1336" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.7</text>
+<rect x="16" y="1389" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ACE Visuospatial functiond</title></rect>
+<text x="23" y="1407" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ACE</text>
+<text x="23" y="1424" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Visuospatial</text>
+<text x="23" y="1441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">functiond</text>
+<rect x="141" y="1389" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4.792 (0.509)</title></rect>
+<text x="148" y="1407" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4.792 (0.509)</text>
+<rect x="266" y="1389" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4.389 (1.145)</title></rect>
+<text x="273" y="1407" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4.389 (1.145)</text>
+<rect x="391" y="1389" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4.421 (0.838)</title></rect>
+<text x="398" y="1407" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4.421 (0.838)</text>
+<rect x="516" y="1389" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.6</title></rect>
+<text x="523" y="1407" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.6</text>
+<rect x="641" y="1389" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.5</title></rect>
+<text x="648" y="1407" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="766" y="1389" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0</title></rect>
+<text x="773" y="1407" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0</text>
+<rect x="16" y="1460" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Trail Making Test part A (sec)</title></rect>
+<text x="23" y="1478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Trail Making</text>
+<text x="23" y="1495" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Test part A</text>
+<text x="23" y="1512" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(sec)</text>
+<rect x="141" y="1460" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 41.917 (22.645)</title></rect>
+<text x="148" y="1478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">41.917</text>
+<text x="148" y="1495" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(22.645)</text>
+<rect x="266" y="1460" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 59.222 (18.057)</title></rect>
+<text x="273" y="1478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">59.222</text>
+<text x="273" y="1495" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(18.057)</text>
+<rect x="391" y="1460" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 75.650 (52.109)</title></rect>
+<text x="398" y="1478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">75.650</text>
+<text x="398" y="1495" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(52.109)</text>
+<rect x="516" y="1460" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: −0.9*</title></rect>
+<text x="523" y="1478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">−0.9*</text>
+<rect x="641" y="1460" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: −0.9</title></rect>
+<text x="648" y="1478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">−0.9</text>
+<rect x="766" y="1460" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: −0.5</title></rect>
+<text x="773" y="1478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">−0.5</text>
+<rect x="16" y="1531" width="125" height="71" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: Trail Making Test part B (sec)</title></rect>
+<text x="23" y="1549" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Trail Making</text>
+<text x="23" y="1566" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Test part B</text>
+<text x="23" y="1583" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(sec)</text>
+<rect x="141" y="1531" width="125" height="71" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 68.542 (31.121)</title></rect>
+<text x="148" y="1549" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">68.542</text>
+<text x="148" y="1566" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(31.121)</text>
+<rect x="266" y="1531" width="125" height="71" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 153.18 (78.212)</title></rect>
+<text x="273" y="1549" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">153.18</text>
+<text x="273" y="1566" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(78.212)</text>
+<rect x="391" y="1531" width="125" height="71" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 199.74 (113.09)</title></rect>
+<text x="398" y="1549" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">199.74</text>
+<text x="398" y="1566" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(113.09)</text>
+<rect x="516" y="1531" width="125" height="71" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: −2*</title></rect>
+<text x="523" y="1549" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">−2*</text>
+<rect x="641" y="1531" width="125" height="71" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: −2*</title></rect>
+<text x="648" y="1549" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">−2*</text>
+<rect x="766" y="1531" width="125" height="71" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: −0.5</title></rect>
+<text x="773" y="1549" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">−0.5</text>
+<text x="923" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">S08 prediction</text>
+<rect x="923" y="90" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: Structure</title></rect>
+<text x="930" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Structure</text>
+<rect x="1048" y="90" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: controls (n = 2 Mean (sD)</title></rect>
+<text x="1055" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">controls (n =</text>
+<text x="1055" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2 Mean (sD)</text>
+<rect x="1173" y="90" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: naMCI (n = 18) Mean (sD)</title></rect>
+<text x="1180" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">naMCI (n =</text>
+<text x="1180" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">18) Mean (sD)</text>
+<rect x="1298" y="90" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: aMCI (n = 20) Mean (SD)</title></rect>
+<text x="1305" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">aMCI (n = 20)</text>
+<text x="1305" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mean (SD)</text>
+<rect x="1423" y="90" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: Cohen&#x27;sd (HC vs.aMCI)</title></rect>
+<text x="1430" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Cohen&#x27;sd (HC</text>
+<text x="1430" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">vs.aMCI)</text>
+<rect x="1548" y="90" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: Cohen&#x27;s d (HC vs.naMCI)</title></rect>
+<text x="1555" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Cohen&#x27;s d (HC</text>
+<text x="1555" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">vs.naMCI)</text>
+<rect x="1673" y="90" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: acohen&#x27;s d</title></rect>
+<text x="1680" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">acohen&#x27;s d</text>
+<rect x="923" y="144" width="875" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: CORTICAL THICKNESsa</title></rect>
+<text x="930" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">CORTICAL THICKNESsa</text>
+<rect x="923" y="181" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: Entorhinal cortex</title></rect>
+<text x="930" y="199" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Entorhinal</text>
+<text x="930" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cortex</text>
+<rect x="1048" y="181" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 3.485 (0.236)</title></rect>
+<text x="1055" y="199" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3.485 (0.236)</text>
+<rect x="1173" y="181" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 3.318(0.255)</title></rect>
+<text x="1180" y="199" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3.318(0.255)</text>
+<rect x="1298" y="181" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 2.803 (0.640)</title></rect>
+<text x="1305" y="199" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.803 (0.640)</text>
+<rect x="1423" y="181" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 1.6*</title></rect>
+<text x="1430" y="199" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.6*</text>
+<rect x="1548" y="181" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 0.7</title></rect>
+<text x="1555" y="199" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.7</text>
+<rect x="1673" y="181" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 1.2</title></rect>
+<text x="1680" y="199" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.2</text>
+<rect x="923" y="235" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Fusiformgyrus</title></rect>
+<text x="930" y="253" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Fusiformgyrus</text>
+<rect x="1048" y="235" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.619 (0.158)</title></rect>
+<text x="1055" y="253" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.619 (0.158)</text>
+<rect x="1173" y="235" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.538 (0.169)</title></rect>
+<text x="1180" y="253" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.538 (0.169)</text>
+<rect x="1298" y="235" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.376 (0.252)</title></rect>
+<text x="1305" y="253" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.376 (0.252)</text>
+<rect x="1423" y="235" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.2*</title></rect>
+<text x="1430" y="253" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.2*</text>
+<rect x="1548" y="235" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.5</title></rect>
+<text x="1555" y="253" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="1673" y="235" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.8*</title></rect>
+<text x="1680" y="253" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.8*</text>
+<rect x="923" y="272" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Isthmus of cingulate gynu</title></rect>
+<text x="930" y="290" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Isthmus of</text>
+<text x="930" y="307" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cingulate</text>
+<text x="930" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">gynu</text>
+<rect x="1048" y="272" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.287(0.169)</title></rect>
+<text x="1055" y="290" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.287(0.169)</text>
+<rect x="1173" y="272" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.178 (0.137)</title></rect>
+<text x="1180" y="290" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.178 (0.137)</text>
+<rect x="1298" y="272" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.103 (0.202)</title></rect>
+<text x="1305" y="290" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.103 (0.202)</text>
+<rect x="1423" y="272" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1*</title></rect>
+<text x="1430" y="290" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1*</text>
+<rect x="1548" y="272" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.7</title></rect>
+<text x="1555" y="290" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.7</text>
+<rect x="1673" y="272" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.4</title></rect>
+<text x="1680" y="290" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.4</text>
+<rect x="923" y="343" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Parahippocampal gyrus</title></rect>
+<text x="930" y="361" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Parahippocamp</text>
+<text x="930" y="378" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">al gyrus</text>
+<rect x="1048" y="343" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.678 (0.317)</title></rect>
+<text x="1055" y="361" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.678 (0.317)</text>
+<rect x="1173" y="343" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.593 (0.331)</title></rect>
+<text x="1180" y="361" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.593 (0.331)</text>
+<rect x="1298" y="343" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.499 (0.438)</title></rect>
+<text x="1305" y="361" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.499 (0.438)</text>
+<rect x="1423" y="343" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.5</title></rect>
+<text x="1430" y="361" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="1548" y="343" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.3</title></rect>
+<text x="1555" y="361" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.3</text>
+<rect x="1673" y="343" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.2</title></rect>
+<text x="1680" y="361" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.2</text>
+<rect x="923" y="397" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Posterior cingulate</title></rect>
+<text x="930" y="415" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Posterior</text>
+<text x="930" y="432" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cingulate</text>
+<rect x="1048" y="397" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.380 (0.103)</title></rect>
+<text x="1055" y="415" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.380 (0.103)</text>
+<rect x="1173" y="397" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.385(0.126)</title></rect>
+<text x="1180" y="415" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.385(0.126)</text>
+<rect x="1298" y="397" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.332 (0.170)</title></rect>
+<text x="1305" y="415" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.332 (0.170)</text>
+<rect x="1423" y="397" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.4</title></rect>
+<text x="1430" y="415" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.4</text>
+<rect x="1548" y="397" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0</title></rect>
+<text x="1555" y="415" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0</text>
+<rect x="1673" y="397" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.4</title></rect>
+<text x="1680" y="415" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.4</text>
+<rect x="923" y="451" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Preouneus</title></rect>
+<text x="930" y="469" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Preouneus</text>
+<rect x="1048" y="451" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.210(0.092)</title></rect>
+<text x="1055" y="469" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.210(0.092)</text>
+<rect x="1173" y="451" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.101(0.113)</title></rect>
+<text x="1180" y="469" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.101(0.113)</text>
+<rect x="1298" y="451" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.029 (0.155)</title></rect>
+<text x="1305" y="469" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.029 (0.155)</text>
+<rect x="1423" y="451" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.5</title></rect>
+<text x="1430" y="469" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.5</text>
+<rect x="1548" y="451" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.1</title></rect>
+<text x="1555" y="469" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.1</text>
+<rect x="1673" y="451" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.5</title></rect>
+<text x="1680" y="469" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="923" y="488" width="875" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: VOLUMEst</title></rect>
+<text x="930" y="506" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">VOLUMEst</text>
+<rect x="923" y="525" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: Entorhinal cortex</title></rect>
+<text x="930" y="543" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Entorhinal</text>
+<text x="930" y="560" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cortex</text>
+<rect x="1048" y="525" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 0.328(0.061)</title></rect>
+<text x="1055" y="543" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.328(0.061)</text>
+<rect x="1173" y="525" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 0.345 (0.054)</title></rect>
+<text x="1180" y="543" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.345 (0.054)</text>
+<rect x="1298" y="525" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 0.285 (0.079)</title></rect>
+<text x="1305" y="543" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.285 (0.079)</text>
+<rect x="1423" y="525" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 0.6</title></rect>
+<text x="1430" y="543" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.6</text>
+<rect x="1548" y="525" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: -0.3</title></rect>
+<text x="1555" y="543" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-0.3</text>
+<rect x="1673" y="525" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 0.9</title></rect>
+<text x="1680" y="543" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.9</text>
+<rect x="923" y="579" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Fusiform gyrus</title></rect>
+<text x="930" y="597" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Fusiform</text>
+<text x="930" y="614" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">gyrus</text>
+<rect x="1048" y="579" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.701(0.200)</title></rect>
+<text x="1055" y="597" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.701(0.200)</text>
+<rect x="1173" y="579" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.631 (0.216)</title></rect>
+<text x="1180" y="597" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.631 (0.216)</text>
+<rect x="1298" y="579" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.556 (0.191</title></rect>
+<text x="1305" y="597" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.556 (0.191</text>
+<rect x="1423" y="579" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.7</title></rect>
+<text x="1430" y="597" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.7</text>
+<rect x="1548" y="579" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.3</title></rect>
+<text x="1555" y="597" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.3</text>
+<rect x="1673" y="579" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.4</title></rect>
+<text x="1680" y="597" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.4</text>
+<rect x="923" y="633" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Isthmus of cinguleate</title></rect>
+<text x="930" y="651" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Isthmus of</text>
+<text x="930" y="668" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cinguleate</text>
+<rect x="1048" y="633" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.456 (0.046)</title></rect>
+<text x="1055" y="651" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.456 (0.046)</text>
+<rect x="1173" y="633" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.468 (0.043)</title></rect>
+<text x="1180" y="651" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.468 (0.043)</text>
+<rect x="1298" y="633" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.445 (0.051</title></rect>
+<text x="1305" y="651" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.445 (0.051</text>
+<rect x="1423" y="633" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.2</title></rect>
+<text x="1430" y="651" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.2</text>
+<rect x="1548" y="633" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -0.3</title></rect>
+<text x="1555" y="651" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-0.3</text>
+<rect x="1673" y="633" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.5</title></rect>
+<text x="1680" y="651" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="923" y="687" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Parahippocampal gyru</title></rect>
+<text x="930" y="705" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Parahippocamp</text>
+<text x="930" y="722" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">al gyru</text>
+<rect x="1048" y="687" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.383 (0.044)</title></rect>
+<text x="1055" y="705" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.383 (0.044)</text>
+<rect x="1173" y="687" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.394 (0.056)</title></rect>
+<text x="1180" y="705" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.394 (0.056)</text>
+<rect x="1298" y="687" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.367 (0.093)</title></rect>
+<text x="1305" y="705" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.367 (0.093)</text>
+<rect x="1423" y="687" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.2</title></rect>
+<text x="1430" y="705" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.2</text>
+<rect x="1548" y="687" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -0.2</title></rect>
+<text x="1555" y="705" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-0.2</text>
+<rect x="1673" y="687" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.4</title></rect>
+<text x="1680" y="705" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.4</text>
+<rect x="923" y="741" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Posterior cingula</title></rect>
+<text x="930" y="759" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Posterior</text>
+<text x="930" y="776" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cingula</text>
+<rect x="1048" y="741" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.578 (0.047)</title></rect>
+<text x="1055" y="759" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.578 (0.047)</text>
+<rect x="1173" y="741" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.604 (0.058)</title></rect>
+<text x="1180" y="759" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.604 (0.058)</text>
+<rect x="1298" y="741" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.586 (0.054)</title></rect>
+<text x="1305" y="759" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.586 (0.054)</text>
+<rect x="1423" y="741" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -0.2</title></rect>
+<text x="1430" y="759" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-0.2</text>
+<rect x="1548" y="741" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -0.5</title></rect>
+<text x="1555" y="759" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-0.5</text>
+<rect x="1673" y="741" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.3</title></rect>
+<text x="1680" y="759" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.3</text>
+<rect x="923" y="795" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Precuneus</title></rect>
+<text x="930" y="813" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Precuneus</text>
+<rect x="1048" y="795" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.654 (0.104)</title></rect>
+<text x="1055" y="813" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.654 (0.104)</text>
+<rect x="1173" y="795" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.665 (0.143)</title></rect>
+<text x="1180" y="813" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.665 (0.143)</text>
+<rect x="1298" y="795" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.621 (0.154</title></rect>
+<text x="1305" y="813" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.621 (0.154</text>
+<rect x="1423" y="795" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.3</title></rect>
+<text x="1430" y="813" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.3</text>
+<rect x="1548" y="795" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -0.1</title></rect>
+<text x="1555" y="813" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-0.1</text>
+<rect x="1673" y="795" width="125" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.3</title></rect>
+<text x="1680" y="813" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.3</text>
+<rect x="923" y="832" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Hippocampus</title></rect>
+<text x="930" y="850" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Hippocampus</text>
+<rect x="1048" y="832" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.780 (0.044)</title></rect>
+<text x="1055" y="850" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.780 (0.044)</text>
+<rect x="1173" y="832" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.743 (0.094)</title></rect>
+<text x="1180" y="850" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.743 (0.094)</text>
+<rect x="1298" y="832" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.637 (0.156</title></rect>
+<text x="1305" y="850" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.637 (0.156</text>
+<rect x="1423" y="832" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.4*</title></rect>
+<text x="1430" y="850" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.4*</text>
+<rect x="1548" y="832" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.5</title></rect>
+<text x="1555" y="850" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="1673" y="832" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.8*</title></rect>
+<text x="1680" y="850" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.8*</text>
+<rect x="923" y="869" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Amygdala</title></rect>
+<text x="930" y="887" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Amygdala</text>
+<rect x="1048" y="869" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.310 (0.02</title></rect>
+<text x="1055" y="887" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.310 (0.02</text>
+<rect x="1173" y="869" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.286 (0.035)</title></rect>
+<text x="1180" y="887" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.286 (0.035)</text>
+<rect x="1298" y="869" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.268 (0.069)</title></rect>
+<text x="1305" y="887" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.268 (0.069)</text>
+<rect x="1423" y="869" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.9</title></rect>
+<text x="1430" y="887" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.9</text>
+<rect x="1548" y="869" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.8</title></rect>
+<text x="1555" y="887" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.8</text>
+<rect x="1673" y="869" width="125" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.3</title></rect>
+<text x="1680" y="887" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.3</text>
+<rect x="923" y="906" width="875" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: NEUROPSYCHOLOGICAL TEST</title></rect>
+<text x="930" y="924" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">NEUROPSYCHOLOGICAL TEST</text>
+<rect x="923" y="943" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: ACE total score&quot;</title></rect>
+<text x="930" y="961" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ACE total</text>
+<text x="930" y="978" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">score&quot;</text>
+<rect x="1048" y="943" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 94.000(3.297)</title></rect>
+<text x="1055" y="961" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">94.000(3.297)</text>
+<rect x="1173" y="943" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 89.111(5.144</title></rect>
+<text x="1180" y="961" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">89.111(5.144</text>
+<rect x="1298" y="943" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 82.211(7.391)</title></rect>
+<text x="1305" y="961" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">82.211(7.391)</text>
+<rect x="1423" y="943" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 22</title></rect>
+<text x="1430" y="961" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">22</text>
+<rect x="1548" y="943" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 1.2</title></rect>
+<text x="1555" y="961" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.2</text>
+<rect x="1673" y="943" width="125" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 1.1</title></rect>
+<text x="1680" y="961" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.1</text>
+<rect x="923" y="997" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ACE anterograde memoryd</title></rect>
+<text x="930" y="1015" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ACE</text>
+<text x="930" y="1032" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">anterograde</text>
+<text x="930" y="1049" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">memoryd</text>
+<rect x="1048" y="997" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 26.000 (1.769)</title></rect>
+<text x="1055" y="1015" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">26.000</text>
+<text x="1055" y="1032" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(1.769)</text>
+<rect x="1173" y="997" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 24.556 (2.640)</title></rect>
+<text x="1180" y="1015" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">24.556</text>
+<text x="1180" y="1032" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(2.640)</text>
+<rect x="1298" y="997" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 20.842 (4.285)</title></rect>
+<text x="1305" y="1015" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">20.842</text>
+<text x="1305" y="1032" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(4.285)</text>
+<rect x="1423" y="997" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.7*</title></rect>
+<text x="1430" y="1015" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.7*</text>
+<rect x="1548" y="997" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.7</title></rect>
+<text x="1555" y="1015" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.7</text>
+<rect x="1673" y="997" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.1</title></rect>
+<text x="1680" y="1015" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.1</text>
+<rect x="923" y="1068" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ACE category fluencyd</title></rect>
+<text x="930" y="1086" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ACE category</text>
+<text x="930" y="1103" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">fluencyd</text>
+<rect x="1048" y="1068" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6.542 (0.658</title></rect>
+<text x="1055" y="1086" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6.542 (0.658</text>
+<rect x="1173" y="1068" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 5.889 (1.323)</title></rect>
+<text x="1180" y="1086" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5.889 (1.323)</text>
+<rect x="1298" y="1068" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3.947 (1.580)</title></rect>
+<text x="1305" y="1086" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3.947 (1.580)</text>
+<rect x="1423" y="1068" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.3*</title></rect>
+<text x="1430" y="1086" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.3*</text>
+<rect x="1548" y="1068" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.7</title></rect>
+<text x="1555" y="1086" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.7</text>
+<rect x="1673" y="1068" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.3</title></rect>
+<text x="1680" y="1086" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.3</text>
+<rect x="923" y="1122" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ACE letter fuency</title></rect>
+<text x="930" y="1140" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ACE letter</text>
+<text x="930" y="1157" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">fuency</text>
+<rect x="1048" y="1122" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 5.625 (1.096)</title></rect>
+<text x="1055" y="1140" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5.625 (1.096)</text>
+<rect x="1173" y="1122" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4.066 (1.830)</title></rect>
+<text x="1180" y="1140" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4.066 (1.830)</text>
+<rect x="1298" y="1122" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4.579 (1.427)</title></rect>
+<text x="1305" y="1140" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4.579 (1.427)</text>
+<rect x="1423" y="1122" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.8</title></rect>
+<text x="1430" y="1140" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.8</text>
+<rect x="1548" y="1122" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.1*</title></rect>
+<text x="1555" y="1140" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.1*</text>
+<rect x="1673" y="1122" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -0.3</title></rect>
+<text x="1680" y="1140" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-0.3</text>
+<rect x="923" y="1176" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ACE languag</title></rect>
+<text x="930" y="1194" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ACE languag</text>
+<rect x="1048" y="1176" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 27.625 (0.71</title></rect>
+<text x="1055" y="1194" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">27.625 (0.71</text>
+<rect x="1173" y="1176" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 27.444 (1.338)</title></rect>
+<text x="1180" y="1194" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">27.444</text>
+<text x="1180" y="1211" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(1.338)</text>
+<rect x="1298" y="1176" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 26.050 (6.211</title></rect>
+<text x="1305" y="1194" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">26.050 (6.211</text>
+<rect x="1423" y="1176" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.5</title></rect>
+<text x="1430" y="1194" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="1548" y="1176" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.2</title></rect>
+<text x="1555" y="1194" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.2</text>
+<rect x="1673" y="1176" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.4</title></rect>
+<text x="1680" y="1194" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.4</text>
+<rect x="923" y="1230" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: MMSE</title></rect>
+<text x="930" y="1248" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">MMSE</text>
+<rect x="1048" y="1230" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 28.500 (1.351</title></rect>
+<text x="1055" y="1248" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">28.500 (1.351</text>
+<rect x="1173" y="1230" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 28.278 (0.958)</title></rect>
+<text x="1180" y="1248" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">28.278</text>
+<text x="1180" y="1265" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(0.958)</text>
+<rect x="1298" y="1230" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 27.474 (1.679</title></rect>
+<text x="1305" y="1248" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">27.474 (1.679</text>
+<rect x="1423" y="1230" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.7</title></rect>
+<text x="1430" y="1248" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.7</text>
+<rect x="1548" y="1230" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.2</title></rect>
+<text x="1555" y="1248" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.2</text>
+<rect x="1673" y="1230" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.6</title></rect>
+<text x="1680" y="1248" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.6</text>
+<rect x="923" y="1284" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ACE Retrograde mernoryd</title></rect>
+<text x="930" y="1302" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ACE</text>
+<text x="930" y="1319" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Retrograde</text>
+<text x="930" y="1336" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">mernoryd</text>
+<rect x="1048" y="1284" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3.708 (0.955</title></rect>
+<text x="1055" y="1302" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3.708 (0.955</text>
+<rect x="1173" y="1284" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3.222 (0.878)</title></rect>
+<text x="1180" y="1302" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3.222 (0.878)</text>
+<rect x="1298" y="1284" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.421 (1.346)</title></rect>
+<text x="1305" y="1302" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.421 (1.346)</text>
+<rect x="1423" y="1284" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1.1*</title></rect>
+<text x="1430" y="1302" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1.1*</text>
+<rect x="1548" y="1284" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.5</title></rect>
+<text x="1555" y="1302" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="1673" y="1284" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.7</title></rect>
+<text x="1680" y="1302" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.7</text>
+<rect x="923" y="1355" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ACE Visuospatial functiond</title></rect>
+<text x="930" y="1373" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ACE</text>
+<text x="930" y="1390" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Visuospatial</text>
+<text x="930" y="1407" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">functiond</text>
+<rect x="1048" y="1355" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4.792 (0.509)</title></rect>
+<text x="1055" y="1373" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4.792 (0.509)</text>
+<rect x="1173" y="1355" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4,389 (1.145)</title></rect>
+<text x="1180" y="1373" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4,389 (1.145)</text>
+<rect x="1298" y="1355" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4.421 (0.838)</title></rect>
+<text x="1305" y="1373" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4.421 (0.838)</text>
+<rect x="1423" y="1355" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.6</title></rect>
+<text x="1430" y="1373" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.6</text>
+<rect x="1548" y="1355" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.5</title></rect>
+<text x="1555" y="1373" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.5</text>
+<rect x="1673" y="1355" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0</title></rect>
+<text x="1680" y="1373" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0</text>
+<rect x="923" y="1426" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Trail Making Test part A (sec</title></rect>
+<text x="930" y="1444" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Trail Making</text>
+<text x="930" y="1461" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Test part A</text>
+<text x="930" y="1478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(sec</text>
+<rect x="1048" y="1426" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 41.917 (22.648</title></rect>
+<text x="1055" y="1444" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">41.917</text>
+<text x="1055" y="1461" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(22.648</text>
+<rect x="1173" y="1426" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 59.222 (18.057</title></rect>
+<text x="1180" y="1444" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">59.222</text>
+<text x="1180" y="1461" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(18.057</text>
+<rect x="1298" y="1426" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 75.650 (52.109)</title></rect>
+<text x="1305" y="1444" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">75.650</text>
+<text x="1305" y="1461" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(52.109)</text>
+<rect x="1423" y="1426" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -0.9*</title></rect>
+<text x="1430" y="1444" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-0.9*</text>
+<rect x="1548" y="1426" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -0.9</title></rect>
+<text x="1555" y="1444" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-0.9</text>
+<rect x="1673" y="1426" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -0.</title></rect>
+<text x="1680" y="1444" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-0.</text>
+<rect x="923" y="1497" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Trail Making Test pert B (sec</title></rect>
+<text x="930" y="1515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Trail Making</text>
+<text x="930" y="1532" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Test pert B</text>
+<text x="930" y="1549" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(sec</text>
+<rect x="1048" y="1497" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 68.542 (31.121)</title></rect>
+<text x="1055" y="1515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">68.542</text>
+<text x="1055" y="1532" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(31.121)</text>
+<rect x="1173" y="1497" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 153.18 (/8.212)</title></rect>
+<text x="1180" y="1515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">153.18</text>
+<text x="1180" y="1532" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(/8.212)</text>
+<rect x="1298" y="1497" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 199.74 (113.09)</title></rect>
+<text x="1305" y="1515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">199.74</text>
+<text x="1305" y="1532" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(113.09)</text>
+<rect x="1423" y="1497" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -2</title></rect>
+<text x="1430" y="1515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-2</text>
+<rect x="1548" y="1497" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -2*</title></rect>
+<text x="1555" y="1515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-2*</text>
+<rect x="1673" y="1497" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -0.5</title></rect>
+<text x="1680" y="1515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-0.5</text>
+<rect x="16" y="1631" width="13" height="13" fill="#D9F2E3" stroke="#18794E"/>
+<text x="35" y="1642" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Exact</text>
+<rect x="281" y="1631" width="13" height="13" fill="#FFF1C2" stroke="#A15C00"/>
+<text x="300" y="1642" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Text differs</text>
+<rect x="16" y="1651" width="13" height="13" fill="#FDE0DF" stroke="#B42318"/>
+<text x="35" y="1662" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Extra span</text>
+<rect x="281" y="1651" width="13" height="13" fill="#E8ECF1" stroke="#667085"/>
+<text x="300" y="1662" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Missing span</text></svg>

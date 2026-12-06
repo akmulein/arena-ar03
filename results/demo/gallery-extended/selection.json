@@ -1,0 +1,48 @@
+{
+  "pages": [
+    "PMC4967509_3",
+    "PMC4608101_2",
+    "PMC5718412_3",
+    "PMC3576293_5",
+    "PMC4811920_5",
+    "PMC4460001_7",
+    "PMC4685659_7",
+    "PMC5891020_13",
+    "PMC3155525_1"
+  ],
+  "source_revision": "35b1c097807e0b07ec5313879b85956b7b3890db",
+  "image_source": "https://huggingface.co/datasets/bsmock/pubtables-1m/resolve/35b1c097807e0b07ec5313879b85956b7b3890db/PubTables-1M-Detection_Images_Test.tar.gz",
+  "selection": "two existing Hermes pages + three distinct documents from the first 24 eligible test JPEG documents, ranked by GT features before OCR",
+  "additional_selection": {
+    "PMC5718412_3": "merged_cells",
+    "PMC3576293_5": "numeric_cells",
+    "PMC4811920_5": "cell_count"
+  },
+  "outside_campaign_documents": true,
+  "verified_manifest_sha256": {
+    "train": "ae5a6c0cba7622d48eecfc8238eef8254d4356b18f3bc3eed0e5472bab209cdb",
+    "public": "bbf13cc50764fec9405317b447ab49b125a7e22dcc0a27f9e665f631bb715475",
+    "private": "b197bd8ad524bfc07a78ed6baf662ab426600a68d8938ffa24712f8ad0ade496"
+  },
+  "pool_size": 24,
+  "usable_pool_size": 20,
+  "license": "CDLA-Permissive-2.0",
+  "base_gallery_pages": [
+    "PMC4967509_3",
+    "PMC4608101_2",
+    "PMC5718412_3",
+    "PMC3576293_5",
+    "PMC4811920_5"
+  ],
+  "mixed_page_selection": {
+    "pages": [
+      "PMC4460001_7",
+      "PMC4685659_7",
+      "PMC5891020_13",
+      "PMC3155525_1"
+    ],
+    "method": "manual visual confirmation of figure + table from official test-page contact sheet, before S08 inference",
+    "pool_size": 96,
+    "usable_pool_size": 79
+  }
+}

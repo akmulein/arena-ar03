@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1664" height="382" viewBox="0 0 1664 382"><rect width="1664" height="382" fill="#FFFFFF"/><text x="16" y="27" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#243247">PMC3155525_1 / table pair 1</text>
+<text x="16" y="49" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Page TEDS: 0.9482  |  TEDS-Struct: 1.0000  |  Cell F1: 0.7500</text>
+<text x="16" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">Reference</text>
+<rect x="16" y="90" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Characteristics</title></rect>
+<text x="23" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Characteristics</text>
+<rect x="216" y="90" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Male (N = 224)</title></rect>
+<text x="223" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Male (N = 224)</text>
+<rect x="416" y="90" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Female (N = 722)</title></rect>
+<text x="423" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Female (N = 722)</text>
+<rect x="616" y="90" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: p</title></rect>
+<text x="623" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">p</text>
+<rect x="16" y="127" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Age (years)</title></rect>
+<text x="23" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Age (years)</text>
+<rect x="216" y="127" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 57 (44, 68)</title></rect>
+<text x="223" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">57 (44, 68)</text>
+<rect x="416" y="127" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 53 (43, 64)</title></rect>
+<text x="423" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">53 (43, 64)</text>
+<rect x="616" y="127" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.023</title></rect>
+<text x="623" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.023</text>
+<rect x="16" y="164" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: BMI (kg/m2)</title></rect>
+<text x="23" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">BMI (kg/m2)</text>
+<rect x="216" y="164" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 25.1 (21.9, 29.2)</title></rect>
+<text x="223" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">25.1 (21.9, 29.2)</text>
+<rect x="416" y="164" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 30.3 (25.8, 34.8)</title></rect>
+<text x="423" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">30.3 (25.8, 34.8)</text>
+<rect x="616" y="164" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ,0.0001</title></rect>
+<text x="623" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">,0.0001</text>
+<rect x="16" y="201" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): FBG (mmol/L)</title></rect>
+<text x="23" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">FBG (mmol/L)</text>
+<rect x="216" y="201" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 5.5 (5.0, 6.5)</title></rect>
+<text x="223" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5.5 (5.0, 6.5)</text>
+<rect x="416" y="201" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 5.6 (5.0, 6.4)</title></rect>
+<text x="423" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5.6 (5.0, 6.4)</text>
+<rect x="616" y="201" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.567</title></rect>
+<text x="623" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.567</text>
+<rect x="16" y="238" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): PostBG (mmol/L)</title></rect>
+<text x="23" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">PostBG (mmol/L)</text>
+<rect x="216" y="238" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 6.4 (5.3, 8.4)</title></rect>
+<text x="223" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6.4 (5.3, 8.4)</text>
+<rect x="416" y="238" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6.9 (5.7, 8.9)</title></rect>
+<text x="423" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6.9 (5.7, 8.9)</text>
+<rect x="616" y="238" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.013</title></rect>
+<text x="623" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.013</text>
+<rect x="16" y="275" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: HbA1c (%)</title></rect>
+<text x="23" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">HbA1c (%)</text>
+<rect x="216" y="275" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 5.9 (5.5, 6.3)</title></rect>
+<text x="223" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5.9 (5.5, 6.3)</text>
+<rect x="416" y="275" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 5.8 (5.5, 6.3)</title></rect>
+<text x="423" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5.8 (5.5, 6.3)</text>
+<rect x="616" y="275" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.856</title></rect>
+<text x="623" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.856</text>
+<text x="848" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">S08 prediction</text>
+<rect x="848" y="90" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Characteristics</title></rect>
+<text x="855" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Characteristics</text>
+<rect x="1048" y="90" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Male (N = 224)</title></rect>
+<text x="1055" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Male (N = 224)</text>
+<rect x="1248" y="90" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Female (N = 722)</title></rect>
+<text x="1255" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Female (N = 722)</text>
+<rect x="1448" y="90" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: P</title></rect>
+<text x="1455" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">P</text>
+<rect x="848" y="127" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Age (years)</title></rect>
+<text x="855" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Age (years)</text>
+<rect x="1048" y="127" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 57 (44, 68)</title></rect>
+<text x="1055" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">57 (44, 68)</text>
+<rect x="1248" y="127" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 53 (43, 64)</title></rect>
+<text x="1255" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">53 (43, 64)</text>
+<rect x="1448" y="127" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.023</title></rect>
+<text x="1455" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.023</text>
+<rect x="848" y="164" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: BMI (kg/m²)</title></rect>
+<text x="855" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">BMI (kg/m²)</text>
+<rect x="1048" y="164" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 25.1 (21.9, 29.</title></rect>
+<text x="1055" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">25.1 (21.9, 29.</text>
+<rect x="1248" y="164" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 30.3 (25.8, 34.8)</title></rect>
+<text x="1255" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">30.3 (25.8, 34.8)</text>
+<rect x="1448" y="164" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: &lt;0.0001</title></rect>
+<text x="1455" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">&lt;0.0001</text>
+<rect x="848" y="201" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): FBG (mmol/L)</title></rect>
+<text x="855" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">FBG (mmol/L)</text>
+<rect x="1048" y="201" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 5.5 (5.0, 6.5)</title></rect>
+<text x="1055" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5.5 (5.0, 6.5)</text>
+<rect x="1248" y="201" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 5.6 (5.0, 6.4)</title></rect>
+<text x="1255" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5.6 (5.0, 6.4)</text>
+<rect x="1448" y="201" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.567</title></rect>
+<text x="1455" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.567</text>
+<rect x="848" y="238" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): PostBG (mmol/L)</title></rect>
+<text x="855" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">PostBG (mmol/L)</text>
+<rect x="1048" y="238" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 6.4 (5.3, 8.4)</title></rect>
+<text x="1055" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6.4 (5.3, 8.4)</text>
+<rect x="1248" y="238" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6.9(5.7,8.9)</title></rect>
+<text x="1255" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6.9(5.7,8.9)</text>
+<rect x="1448" y="238" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.013</title></rect>
+<text x="1455" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.013</text>
+<rect x="848" y="275" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: HbAtc (%)</title></rect>
+<text x="855" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">HbAtc (%)</text>
+<rect x="1048" y="275" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 5.9 (5.5, 6.3)</title></rect>
+<text x="1055" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5.9 (5.5, 6.3)</text>
+<rect x="1248" y="275" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 5.8 (5.5, 6.3)</title></rect>
+<text x="1255" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5.8 (5.5, 6.3)</text>
+<rect x="1448" y="275" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.856</title></rect>
+<text x="1455" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.856</text>
+<rect x="16" y="341" width="13" height="13" fill="#D9F2E3" stroke="#18794E"/>
+<text x="35" y="352" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Exact</text>
+<rect x="281" y="341" width="13" height="13" fill="#FFF1C2" stroke="#A15C00"/>
+<text x="300" y="352" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Text differs</text>
+<rect x="16" y="361" width="13" height="13" fill="#FDE0DF" stroke="#B42318"/>
+<text x="35" y="372" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Extra span</text>
+<rect x="281" y="361" width="13" height="13" fill="#E8ECF1" stroke="#667085"/>
+<text x="300" y="372" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Missing span</text></svg>

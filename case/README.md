@@ -4,8 +4,8 @@
 
 ## Задача
 
-- Вход: JSON-строка `ar03-page-v1` с `image_base64` (изображение страницы; до 500 000 символов входа).
-- Ответ: JSON с `prediction.tables`, `detections`, `error`. Таблица содержит `bbox`, `rows`, `cols`, `cells`; ячейка — включительные `r0/r1/c0/c1`, `text` и координаты. Сетка покрывается полностью без пересечений.
+- Вход: JSON-строка `ar03-page-v1` с `image_base64` (изображение страницы, до 500 000 символов входа).
+- Ответ: JSON с `prediction.tables`, `detections`, `error`. Таблица содержит `bbox`, `rows`, `cols`, `cells`. Ячейка содержит включительные `r0/r1/c0/c1`, `text` и координаты. Сетка покрывается полностью без пересечений.
 - Разрешённые материалы: train и его эталоны, исходный код baseline и метрики (read-only), закреплённые модели в `/assets/models`, разрешённые локальные материалы кампании. Public возвращает только общий score, private — статус без оценок.
 
 ## Разрешённые изменения
@@ -18,12 +18,12 @@
 
 ## Метрика
 
-См. [metric/](metric). Направление: `maximize`. Основной score — средний page TEDS (0–1). Невалидный ответ получает 0; TEDS-struct, Cell F1, numeric accuracy и метрики детекции используются для диагностики. Оценщик программный, без LLM.
+См. [metric/](metric). Направление: `maximize`. Основной score — средний page TEDS (0–1). Невалидный ответ получает 0. TEDS-struct, Cell F1, numeric accuracy и метрики детекции используются для диагностики. Оценщик программный, без LLM.
 
 ## Кампания
 
-См. [campaign/campaign.md](campaign/campaign.md). Лимит 15, финалистов 5, победитель 1. Train — Warm; public/private — Cold. [Подготовка](campaign/preparation.md), [стартовый промпт](campaign/start.md) и [каталог разрешённых материалов](campaign/preparations/catalog.md). Производные build-публикации не используются; фиксированные материалы доступны только в разрешённых границах, а их переиспользование не обнуляет затраты. [Результаты](../results/main-01/RESULTS.md) · [Воспроизведение](REPRODUCE.md).
+Лимит 15, финалистов 5, победитель 1. Условия и ресурсы закреплены в [campaign/campaign.md](campaign/campaign.md). Подготовка описана в `campaign/preparation.md`.
 
 ## Стартовый кандидат
 
-[ways/baseline](ways/baseline/README.md) — DocLayout-YOLO → SLANet_plus → PP-OCRv6_tiny_rec. S01 — зарегистрированная копия исходного решения. [Все кандидаты](ways), [таблицы гипотез и оценок](../results/main-01/RESULTS.md). Основная ветка: S01 → S02 → S06 → S07 → S08. Имена `candNN-*` в исторических трейсах соответствуют ID SNN по номеру регистрации; пути `cases/ar-03/campaigns/main-01` относятся к рабочему пространству исследователя.
+[ways/baseline](ways/baseline/README.md) — DocLayout-YOLO → SLANet_plus → PP-OCRv6_tiny_rec. S01 — зарегистрированная копия исходного решения. [Результаты кандидатов](../results/main-01/RESULTS.md). Основная ветка: S01 → S02 → S06 → S07 → S08.

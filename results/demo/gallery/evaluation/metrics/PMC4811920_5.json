@@ -1,0 +1,22 @@
+{
+  "image_id": "PMC4811920_5",
+  "teds": 0.9127962618161582,
+  "teds_struct": 0.9615384615384616,
+  "cell_f1": 0.028089887640449437,
+  "numeric_accuracy": 0.1,
+  "valid": true,
+  "cell_correct": 5,
+  "cell_predicted": 178,
+  "cell_true": 178,
+  "numeric_correct": 5,
+  "numeric_total": 50,
+  "detection_tp": 1,
+  "detection_fp": 0,
+  "detection_fn": 0,
+  "detection_precision": 1.0,
+  "detection_recall": 1.0,
+  "detection_f1": 1.0,
+  "recognition_error": false,
+  "runner_seconds": 12.461953875143081,
+  "answer_sha256": "ea6aea642576fa8ad7c050f216f0240503192097cb73f71559f7b06369ea00fa"
+}

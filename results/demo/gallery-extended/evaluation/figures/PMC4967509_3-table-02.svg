@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1664" height="666" viewBox="0 0 1664 666"><rect width="1664" height="666" fill="#FFFFFF"/><text x="16" y="27" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#243247">PMC4967509_3 / table pair 2</text>
+<text x="16" y="49" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Page TEDS: 0.8664  |  TEDS-Struct: 0.8906  |  Cell F1: 0.3258</text>
+<text x="16" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">Reference</text>
+<rect x="216" y="90" width="200" height="68" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: Protocol n (%)</title></rect>
+<text x="223" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Protocol n (%)</text>
+<rect x="416" y="90" width="200" height="68" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: Non-protocol n (%)</title></rect>
+<text x="423" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Non-protocol n (%)</text>
+<rect x="616" y="90" width="200" height="68" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: p-value</title></rect>
+<text x="623" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">p-value</text>
+<rect x="16" y="158" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: MACE</title></rect>
+<text x="23" y="176" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">MACE</text>
+<rect x="216" y="158" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6 (6.1)</title></rect>
+<text x="223" y="176" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6 (6.1)</text>
+<rect x="416" y="158" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 31 (10.7)</title></rect>
+<text x="423" y="176" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">31 (10.7)</text>
+<rect x="616" y="158" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.178</title></rect>
+<text x="623" y="176" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.178</text>
+<rect x="16" y="195" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Cardiovascular death</title></rect>
+<text x="23" y="213" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Cardiovascular death</text>
+<rect x="216" y="195" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4 (4.0)</title></rect>
+<text x="223" y="213" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4 (4.0)</text>
+<rect x="416" y="195" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 26 (8.9)</title></rect>
+<text x="423" y="213" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">26 (8.9)</text>
+<rect x="616" y="195" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.114</title></rect>
+<text x="623" y="213" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.114</text>
+<rect x="16" y="232" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Non-fatal myocardial infarction</title></rect>
+<text x="23" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Non-fatal myocardial</text>
+<text x="23" y="267" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">infarction</text>
+<rect x="216" y="232" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0 (0)</title></rect>
+<text x="223" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0 (0)</text>
+<rect x="416" y="232" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1 (0.3)</title></rect>
+<text x="423" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1 (0.3)</text>
+<rect x="616" y="232" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.559</title></rect>
+<text x="623" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.559</text>
+<rect x="16" y="286" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Non-fatal stroke</title></rect>
+<text x="23" y="304" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Non-fatal stroke</text>
+<rect x="216" y="286" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1 (1.0)</title></rect>
+<text x="223" y="304" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1 (1.0)</text>
+<rect x="416" y="286" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4 (1.4)</title></rect>
+<text x="423" y="304" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4 (1.4)</text>
+<rect x="616" y="286" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.781</title></rect>
+<text x="623" y="304" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.781</text>
+<rect x="16" y="323" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Target vessel revascularisation</title></rect>
+<text x="23" y="341" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Target vessel</text>
+<text x="23" y="358" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">revascularisation</text>
+<rect x="216" y="323" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1 (1.0)</title></rect>
+<text x="223" y="341" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1 (1.0)</text>
+<rect x="416" y="323" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3 (1.0)</title></rect>
+<text x="423" y="341" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3 (1.0)</text>
+<rect x="616" y="323" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.986</title></rect>
+<text x="623" y="341" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.986</text>
+<rect x="16" y="377" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Death from any cause</title></rect>
+<text x="23" y="395" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Death from any cause</text>
+<rect x="216" y="377" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 5 (5.1)</title></rect>
+<text x="223" y="395" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5 (5.1)</text>
+<rect x="416" y="377" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 28 (9.6)</title></rect>
+<text x="423" y="395" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">28 (9.6)</text>
+<rect x="616" y="377" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.158</title></rect>
+<text x="623" y="395" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.158</text>
+<rect x="16" y="414" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Severe GUSTO bleeding</title></rect>
+<text x="23" y="432" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Severe GUSTO bleeding</text>
+<rect x="216" y="414" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0 (0)</title></rect>
+<text x="223" y="432" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0 (0)</text>
+<rect x="416" y="414" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3 (1.0)</title></rect>
+<text x="423" y="432" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3 (1.0)</text>
+<rect x="616" y="414" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.311</title></rect>
+<text x="623" y="432" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.311</text>
+<rect x="16" y="451" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mild or minor GUSTO bleeding</title></rect>
+<text x="23" y="469" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mild or minor GUSTO</text>
+<text x="23" y="486" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">bleeding</text>
+<rect x="216" y="451" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3 (3.0)</title></rect>
+<text x="223" y="469" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3 (3.0)</text>
+<rect x="416" y="451" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6 (2.1)</title></rect>
+<text x="423" y="469" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6 (2.1)</text>
+<rect x="616" y="451" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.579</title></rect>
+<text x="623" y="469" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.579</text>
+<rect x="16" y="505" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Major TIMI bleeding</title></rect>
+<text x="23" y="523" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Major TIMI bleeding</text>
+<rect x="216" y="505" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0 (0)</title></rect>
+<text x="223" y="523" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0 (0)</text>
+<rect x="416" y="505" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1 (0.3)</title></rect>
+<text x="423" y="523" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1 (0.3)</text>
+<rect x="616" y="505" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.559</title></rect>
+<text x="623" y="523" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.559</text>
+<rect x="16" y="542" width="200" height="54" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: Minor or minimal TIMI bleeding</title></rect>
+<text x="23" y="560" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Minor or minimal TIMI</text>
+<text x="23" y="577" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">bleeding</text>
+<rect x="216" y="542" width="200" height="54" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 2 (2.0)</title></rect>
+<text x="223" y="560" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2 (2.0)</text>
+<rect x="416" y="542" width="200" height="54" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 4 (1.4)</title></rect>
+<text x="423" y="560" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4 (1.4)</text>
+<rect x="616" y="542" width="200" height="54" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: 0.652</title></rect>
+<text x="623" y="560" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.652</text>
+<rect x="16" y="90" width="200" height="68" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: </title></rect>
+<text x="23" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<text x="848" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">S08 prediction</text>
+<rect x="848" y="90" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="855" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1048" y="90" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: Protocol</title></rect>
+<text x="1055" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Protocol</text>
+<rect x="1248" y="90" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: Non-protoc</title></rect>
+<text x="1255" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Non-protoc</text>
+<rect x="1448" y="90" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: pvalue</title></rect>
+<text x="1455" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">pvalue</text>
+<rect x="848" y="127" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: MACE</title></rect>
+<text x="855" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">MACE</text>
+<rect x="1048" y="127" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 6 (6.1)</title></rect>
+<text x="1055" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6 (6.1)</text>
+<rect x="1248" y="127" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 31 (10.</title></rect>
+<text x="1255" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">31 (10.</text>
+<rect x="1448" y="127" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 0.178</title></rect>
+<text x="1455" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.178</text>
+<rect x="848" y="164" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Cardiovascular death</title></rect>
+<text x="855" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Cardiovascular death</text>
+<rect x="1048" y="164" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4 (4.0)</title></rect>
+<text x="1055" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4 (4.0)</text>
+<rect x="1248" y="164" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 26 (8.9)</title></rect>
+<text x="1255" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">26 (8.9)</text>
+<rect x="1448" y="164" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.114</title></rect>
+<text x="1455" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.114</text>
+<rect x="848" y="201" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Non-fatal myocardial infarctior</title></rect>
+<text x="855" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Non-fatal myocardial</text>
+<text x="855" y="236" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">infarctior</text>
+<rect x="1048" y="201" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0 (0)</title></rect>
+<text x="1055" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0 (0)</text>
+<rect x="1248" y="201" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1 (0.3)</title></rect>
+<text x="1255" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1 (0.3)</text>
+<rect x="1448" y="201" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.559</title></rect>
+<text x="1455" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.559</text>
+<rect x="848" y="255" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Non-fatal stroke</title></rect>
+<text x="855" y="273" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Non-fatal stroke</text>
+<rect x="1048" y="255" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1 (1.0</title></rect>
+<text x="1055" y="273" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1 (1.0</text>
+<rect x="1248" y="255" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4 (1.4)</title></rect>
+<text x="1255" y="273" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4 (1.4)</text>
+<rect x="1448" y="255" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.781</title></rect>
+<text x="1455" y="273" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.781</text>
+<rect x="848" y="292" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Target vessel revascularisation</title></rect>
+<text x="855" y="310" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Target vessel</text>
+<text x="855" y="327" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">revascularisation</text>
+<rect x="1048" y="292" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1 (1.0</title></rect>
+<text x="1055" y="310" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1 (1.0</text>
+<rect x="1248" y="292" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3 (1.0)</title></rect>
+<text x="1255" y="310" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3 (1.0)</text>
+<rect x="1448" y="292" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.986</title></rect>
+<text x="1455" y="310" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.986</text>
+<rect x="848" y="346" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Death from any cause</title></rect>
+<text x="855" y="364" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Death from any cause</text>
+<rect x="1048" y="346" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 5 (5.1</title></rect>
+<text x="1055" y="364" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5 (5.1</text>
+<rect x="1248" y="346" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 28 (9.6)</title></rect>
+<text x="1255" y="364" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">28 (9.6)</text>
+<rect x="1448" y="346" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.158</title></rect>
+<text x="1455" y="364" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.158</text>
+<rect x="848" y="383" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Severe GUSTO bleeding</title></rect>
+<text x="855" y="401" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Severe GUSTO bleeding</text>
+<rect x="1048" y="383" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0 (0)</title></rect>
+<text x="1055" y="401" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0 (0)</text>
+<rect x="1248" y="383" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3 (1.0)</title></rect>
+<text x="1255" y="401" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3 (1.0)</text>
+<rect x="1448" y="383" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.311</title></rect>
+<text x="1455" y="401" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.311</text>
+<rect x="848" y="420" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mild or minor GUSTO bleed</title></rect>
+<text x="855" y="438" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mild or minor GUSTO</text>
+<text x="855" y="455" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">bleed</text>
+<rect x="1048" y="420" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3 (3.0</title></rect>
+<text x="1055" y="438" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3 (3.0</text>
+<rect x="1248" y="420" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6(2.1)</title></rect>
+<text x="1255" y="438" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6(2.1)</text>
+<rect x="1448" y="420" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.579</title></rect>
+<text x="1455" y="438" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.579</text>
+<rect x="848" y="474" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Major TIMI bleeding</title></rect>
+<text x="855" y="492" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Major TIMI bleeding</text>
+<rect x="1048" y="474" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0 (0)</title></rect>
+<text x="1055" y="492" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0 (0)</text>
+<rect x="1248" y="474" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1 (0.3)</title></rect>
+<text x="1255" y="492" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1 (0.3)</text>
+<rect x="1448" y="474" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.559</title></rect>
+<text x="1455" y="492" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.559</text>
+<rect x="848" y="511" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Minor or minimal TIMI bleeding</title></rect>
+<text x="855" y="529" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Minor or minimal TIMI</text>
+<text x="855" y="546" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">bleeding</text>
+<rect x="1048" y="511" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ing2 (2.0)</title></rect>
+<text x="1055" y="529" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ing2 (2.0)</text>
+<rect x="1248" y="511" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4 (1.4)</title></rect>
+<text x="1255" y="529" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4 (1.4)</text>
+<rect x="1448" y="511" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.652</title></rect>
+<text x="1455" y="529" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.652</text>
+<rect x="16" y="625" width="13" height="13" fill="#D9F2E3" stroke="#18794E"/>
+<text x="35" y="636" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Exact</text>
+<rect x="281" y="625" width="13" height="13" fill="#FFF1C2" stroke="#A15C00"/>
+<text x="300" y="636" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Text differs</text>
+<rect x="16" y="645" width="13" height="13" fill="#FDE0DF" stroke="#B42318"/>
+<text x="35" y="656" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Extra span</text>
+<rect x="281" y="645" width="13" height="13" fill="#E8ECF1" stroke="#667085"/>
+<text x="300" y="656" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Missing span</text></svg>

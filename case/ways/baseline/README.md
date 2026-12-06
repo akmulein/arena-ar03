@@ -4,6 +4,6 @@
 
 Baseline выбран как простой воспроизводимый каскад фиксированных моделей без дополнительных OCR-вариантов и эвристик S08. TEDS: train 0,804262, public 0,779644, private 0,761658.
 
-Интерфейс — по [контракту runner Arena](../../../arena/common/runner-contract.md): [solve.py](solve.py) получает JSON-задание и печатает JSON-ответ; `--serve` поддерживает JSONL для Warm. [solution.json](solution.json) задаёт программный harness, реализация — в [runtime/](runtime).
+Интерфейс — по [контракту runner Arena](../../../arena/common/runner-contract.md): [solve.py](solve.py) получает JSON-задание и печатает JSON-ответ. `--serve` поддерживает JSONL для Warm. [solution.json](solution.json) задаёт программный harness, реализация — в [runtime/](runtime).
 
-Точный зарегистрированный снимок baseline для train/public — [S01](../S01). Этот README не входит в исполняемый пакет baseline и не копируется в исследовательский workspace. Для нового контрольного прогона используйте отдельное имя `--reference-name`; исходные результаты не перезаписывайте. [Сравнение с S08](../../../results/main-01/RESULTS.md).
+S01 — зарегистрированный снимок исходного алгоритма. [Сравнение с S08](../../../results/main-01/RESULTS.md).

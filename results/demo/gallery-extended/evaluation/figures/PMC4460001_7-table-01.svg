@@ -1,0 +1,387 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1664" height="1716" viewBox="0 0 1664 1716"><rect width="1664" height="1716" fill="#FFFFFF"/><text x="16" y="27" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#243247">PMC4460001_7 / table pair 1</text>
+<text x="16" y="49" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Page TEDS: 0.1250  |  TEDS-Struct: 0.1667  |  Cell F1: 0.0233</text>
+<text x="16" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">Reference</text>
+<rect x="16" y="90" width="200" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="23" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="216" y="90" width="200" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Vector</title></rect>
+<text x="223" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Vector</text>
+<rect x="416" y="90" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: C57BL/6 Mice (Injection Vol 1 μL)</title></rect>
+<text x="423" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">C57BL/6 Mice (Injection</text>
+<text x="423" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Vol 1 μL)</text>
+<rect x="616" y="90" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Sprague Dawley Rats (Injection Vol 2 μL)</title></rect>
+<text x="623" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Sprague Dawley Rats</text>
+<text x="623" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(Injection Vol 2 μL)</text>
+<rect x="16" y="144" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Group 1</title></rect>
+<text x="23" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Group 1</text>
+<rect x="216" y="144" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: scAAV2 WT~2x1012</title></rect>
+<text x="223" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">scAAV2 WT~2x1012</text>
+<rect x="416" y="144" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: cornea—NPE + chamber angle + iris -</title></rect>
+<text x="423" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cornea—NPE + chamber</text>
+<text x="423" y="179" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angle + iris -</text>
+<rect x="616" y="144" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: cornea—NPE—chamber angle + iris +</title></rect>
+<text x="623" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cornea—NPE—chamber</text>
+<text x="623" y="179" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angle + iris +</text>
+<rect x="16" y="198" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Group 2</title></rect>
+<text x="23" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Group 2</text>
+<rect x="216" y="198" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: scAAV2(Y444F) ~9x1011</title></rect>
+<text x="223" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">scAAV2(Y444F) ~9x1011</text>
+<rect x="416" y="198" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: cornea + NPE ++ chamber angle ++ iris+</title></rect>
+<text x="423" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cornea + NPE ++ chamber</text>
+<text x="423" y="233" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angle ++ iris+</text>
+<rect x="616" y="198" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: cornea—NPE ++ chamber angle ++ iris +</title></rect>
+<text x="623" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cornea—NPE ++ chamber</text>
+<text x="623" y="233" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angle ++ iris +</text>
+<rect x="16" y="252" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Group 3</title></rect>
+<text x="23" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Group 3</text>
+<rect x="216" y="252" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: scAAV2(triple) ~3x1012</title></rect>
+<text x="223" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">scAAV2(triple) ~3x1012</text>
+<rect x="416" y="252" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: cornea ++*NPE ++ chamber angle ++ iris +</title></rect>
+<text x="423" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cornea ++*NPE ++</text>
+<text x="423" y="287" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">chamber angle ++ iris +</text>
+<rect x="616" y="252" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: cornea ++*NPE ++ chamber angle ++ iris +</title></rect>
+<text x="623" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cornea ++*NPE ++</text>
+<text x="623" y="287" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">chamber angle ++ iris +</text>
+<rect x="16" y="306" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Group 4</title></rect>
+<text x="23" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Group 4</text>
+<rect x="216" y="306" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: scAAV(septuple) ~2x1012</title></rect>
+<text x="223" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">scAAV(septuple) ~2x1012</text>
+<rect x="416" y="306" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: cornea—NPE-/+ chamber angle—iris -</title></rect>
+<text x="423" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cornea—NPE-/+ chamber</text>
+<text x="423" y="341" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angle—iris -</text>
+<rect x="616" y="306" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: cornea—NPE—chamber angle-/+ iris-/+</title></rect>
+<text x="623" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cornea—NPE—chamber</text>
+<text x="623" y="341" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angle-/+ iris-/+</text>
+<rect x="16" y="360" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Group 5</title></rect>
+<text x="23" y="378" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Group 5</text>
+<rect x="216" y="360" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: scAAV8(Y733F) ~2x1012</title></rect>
+<text x="223" y="378" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">scAAV8(Y733F) ~2x1012</text>
+<rect x="416" y="360" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: cornea -**NPE—chamber angle—iris-/+</title></rect>
+<text x="423" y="378" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cornea -**NPE—chamber</text>
+<text x="423" y="395" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angle—iris-/+</text>
+<rect x="616" y="360" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: cornea -**NPE—chamber angle—iris -</title></rect>
+<text x="623" y="378" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cornea -**NPE—chamber</text>
+<text x="623" y="395" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angle—iris -</text>
+<text x="848" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">S08 prediction</text>
+<rect x="848" y="90" width="200" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="855" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1048" y="90" width="200" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Vector</title></rect>
+<text x="1055" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Vector</text>
+<rect x="1248" y="90" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 57BL/6 Mice (Injection Vol 1μL)</title></rect>
+<text x="1255" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">57BL/6 Mice (Injection</text>
+<text x="1255" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Vol 1μL)</text>
+<rect x="1448" y="90" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: prague Dawley Rats (Injection Vol 2 μL</title></rect>
+<text x="1455" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">prague Dawley Rats</text>
+<text x="1455" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(Injection Vol 2 μL</text>
+<rect x="848" y="144" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0</title></rect>
+<text x="855" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0</text>
+<rect x="1048" y="144" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: SCAAV2 WT~2x1012</title></rect>
+<text x="1055" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">SCAAV2 WT~2x1012</text>
+<rect x="1248" y="144" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: comea–NPE + chamber angle + is-</title></rect>
+<text x="1255" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">comea–NPE + chamber</text>
+<text x="1255" y="179" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angle + is-</text>
+<rect x="1448" y="144" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: comeaNPE—chamber angle ris *</title></rect>
+<text x="1455" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">comeaNPE—chamber angle</text>
+<text x="1455" y="179" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ris *</text>
+<rect x="848" y="198" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: G 2 号</title></rect>
+<text x="855" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">G 2 号</text>
+<rect x="1048" y="198" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: SCAAV(4) -9×101</title></rect>
+<text x="1055" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">SCAAV(4) -9×101</text>
+<rect x="1248" y="198" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: cormea + NPE + chamber angl it</title></rect>
+<text x="1255" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cormea + NPE + chamber</text>
+<text x="1255" y="233" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angl it</text>
+<rect x="1448" y="198" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: comea NPE+ chamber angle + i +</title></rect>
+<text x="1455" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">comea NPE+ chamber</text>
+<text x="1455" y="233" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angle + i +</text>
+<rect x="848" y="252" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0 3 0</title></rect>
+<text x="855" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0 3 0</text>
+<rect x="1048" y="252" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: SCAV2(ril) -31012e</title></rect>
+<text x="1055" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">SCAV2(ril) -31012e</text>
+<rect x="1248" y="252" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: comea + NPE +chambr agle i t</title></rect>
+<text x="1255" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">comea + NPE +chambr</text>
+<text x="1255" y="287" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">agle i t</text>
+<rect x="1448" y="252" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: comea + NPE+ chamberangle + is</title></rect>
+<text x="1455" y="270" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">comea + NPE+</text>
+<text x="1455" y="287" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">chamberangle + is</text>
+<rect x="848" y="306" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0</title></rect>
+<text x="855" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0</text>
+<rect x="1048" y="306" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1055" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="306" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1255" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="306" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1455" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="343" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: C</title></rect>
+<text x="855" y="361" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">C</text>
+<rect x="1048" y="343" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: cen.vicetnlo) ein1e</title></rect>
+<text x="1055" y="361" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cen.vicetnlo) ein1e</text>
+<rect x="1248" y="343" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: cormea_NpEl chamberanale is.</title></rect>
+<text x="1255" y="361" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cormea_NpEl</text>
+<text x="1255" y="378" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">chamberanale is.</text>
+<rect x="1448" y="343" width="200" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: unr m</title></rect>
+<text x="1455" y="361" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">unr m</text>
+<rect x="848" y="397" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 0</title></rect>
+<text x="855" y="415" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0</text>
+<rect x="1048" y="397" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: scooyrcarturle) -10</title></rect>
+<text x="1055" y="415" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">scooyrcarturle) -10</text>
+<rect x="1248" y="397" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: norga NDEamterarcle rie</title></rect>
+<text x="1255" y="415" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">norga NDEamterarcle rie</text>
+<rect x="1448" y="397" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: pw</title></rect>
+<text x="1455" y="415" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">pw</text>
+<rect x="848" y="434" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 0</title></rect>
+<text x="855" y="452" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0</text>
+<rect x="1048" y="434" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: scAAvieeptuple)-2×101</title></rect>
+<text x="1055" y="452" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">scAAvieeptuple)-2×101</text>
+<rect x="1248" y="434" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: cormea-NPE/+ chamber anole ris .</title></rect>
+<text x="1255" y="452" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cormea-NPE/+ chamber</text>
+<text x="1255" y="469" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">anole ris .</text>
+<rect x="1448" y="434" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: airrkpy. iN</title></rect>
+<text x="1455" y="452" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">airrkpy. iN</text>
+<rect x="848" y="488" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 4</title></rect>
+<text x="855" y="506" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4</text>
+<rect x="1048" y="488" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: scAAV(sentuple) -2x10²</title></rect>
+<text x="1055" y="506" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">scAAV(sentuple) -2x10²</text>
+<rect x="1248" y="488" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: cormea—NPE-/+ chamber angle—Hiris -</title></rect>
+<text x="1255" y="506" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cormea—NPE-/+ chamber</text>
+<text x="1255" y="523" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angle—Hiris -</text>
+<rect x="1448" y="488" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: comea—NPE—chamber angle-/+ iris-1+</title></rect>
+<text x="1455" y="506" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">comea—NPE—chamber</text>
+<text x="1455" y="523" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angle-/+ iris-1+</text>
+<rect x="848" y="542" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 4 0</title></rect>
+<text x="855" y="560" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4 0</text>
+<rect x="1048" y="542" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: scAAV(septuple) -2x10</title></rect>
+<text x="1055" y="560" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">scAAV(septuple) -2x10</text>
+<rect x="1248" y="542" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: comea—NPE-/+ chamber angie—iris-</title></rect>
+<text x="1255" y="560" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">comea—NPE-/+ chamber</text>
+<text x="1255" y="577" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angie—iris-</text>
+<rect x="1448" y="542" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: comea—NPEchamberangle-+ iris-/+</title></rect>
+<text x="1455" y="560" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">comea—NPEchamberangle-+</text>
+<text x="1455" y="577" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">iris-/+</text>
+<rect x="848" y="596" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 1</title></rect>
+<text x="855" y="614" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1</text>
+<rect x="1048" y="596" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: sCAA0Sepapiey-210</title></rect>
+<text x="1055" y="614" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">sCAA0Sepapiey-210</text>
+<rect x="1248" y="596" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 2</title></rect>
+<text x="1255" y="614" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2</text>
+<rect x="1448" y="596" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: oouDag</title></rect>
+<text x="1455" y="614" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">oouDag</text>
+<rect x="848" y="633" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 1</title></rect>
+<text x="855" y="651" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1</text>
+<rect x="1048" y="633" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: e</title></rect>
+<text x="1055" y="651" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">e</text>
+<rect x="1248" y="633" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="651" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="633" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: a5sre9a01ete7</title></rect>
+<text x="1455" y="651" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">a5sre9a01ete7</text>
+<rect x="848" y="670" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 6</title></rect>
+<text x="855" y="688" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6</text>
+<rect x="1048" y="670" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="688" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="670" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="688" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="670" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="688" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="707" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 1</title></rect>
+<text x="855" y="725" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1</text>
+<rect x="1048" y="707" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="725" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="707" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="725" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="707" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="725" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="744" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 6</title></rect>
+<text x="855" y="762" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6</text>
+<rect x="1048" y="744" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="762" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="744" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="762" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="744" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="762" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="781" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: G 6</title></rect>
+<text x="855" y="799" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">G 6</text>
+<rect x="1048" y="781" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="799" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="781" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="799" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="781" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="799" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="818" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 6</title></rect>
+<text x="855" y="836" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6</text>
+<rect x="1048" y="818" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: scAAyB/Y733E)-2×1012</title></rect>
+<text x="1055" y="836" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">scAAyB/Y733E)-2×1012</text>
+<rect x="1248" y="818" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: oomoo +tbRE ahombor onglorio</title></rect>
+<text x="1255" y="836" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">oomoo +tbRE ahombor</text>
+<text x="1255" y="853" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">onglorio</text>
+<rect x="1448" y="818" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: t四d11家1</title></rect>
+<text x="1455" y="836" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">t四d11家1</text>
+<rect x="848" y="872" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 6 P</title></rect>
+<text x="855" y="890" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6 P</text>
+<rect x="1048" y="872" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: scAAV8Y733F)~2x10²</title></rect>
+<text x="1055" y="890" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">scAAV8Y733F)~2x10²</text>
+<rect x="1248" y="872" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: cormea-**NPE—chamber angle—iris-/+</title></rect>
+<text x="1255" y="890" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cormea-**NPE—chamber</text>
+<text x="1255" y="907" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">angle—iris-/+</text>
+<rect x="1448" y="872" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: comea-**NPE—chamber anoleris-</title></rect>
+<text x="1455" y="890" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">comea-**NPE—chamber</text>
+<text x="1455" y="907" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">anoleris-</text>
+<rect x="848" y="926" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: P</title></rect>
+<text x="855" y="944" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">P</text>
+<rect x="1048" y="926" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: sCAAvo733r)*2k10</title></rect>
+<text x="1055" y="944" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">sCAAvo733r)*2k10</text>
+<rect x="1248" y="926" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 6o1nod1 Lorrdnbo1 81grO.Hno 11</title></rect>
+<text x="1255" y="944" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6o1nod1 Lorrdnbo1</text>
+<text x="1255" y="961" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">81grO.Hno 11</text>
+<rect x="1448" y="926" width="200" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 011r6eI *.- 1N1 LIn6011To16011g16Td *</title></rect>
+<text x="1455" y="944" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">011r6eI *.- 1N1</text>
+<text x="1455" y="961" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">LIn6011To16011g16Td *</text>
+<rect x="848" y="980" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: U</title></rect>
+<text x="855" y="998" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">U</text>
+<rect x="1048" y="980" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="998" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="980" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: -</title></rect>
+<text x="1255" y="998" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-</text>
+<rect x="1448" y="980" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 5</title></rect>
+<text x="1455" y="998" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5</text>
+<rect x="848" y="1017" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 0</title></rect>
+<text x="855" y="1035" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0</text>
+<rect x="1048" y="1017" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="1035" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="1017" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="1035" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="1017" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="1035" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="1054" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 1</title></rect>
+<text x="855" y="1072" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1</text>
+<rect x="1048" y="1054" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="1072" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="1054" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="1072" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="1054" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="1072" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="1091" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: F</title></rect>
+<text x="855" y="1109" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">F</text>
+<rect x="1048" y="1091" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="1109" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="1091" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="1109" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="1091" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="1109" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="1128" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 1</title></rect>
+<text x="855" y="1146" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1</text>
+<rect x="1048" y="1128" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="1146" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="1128" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="1146" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="1128" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="1146" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="1165" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 5</title></rect>
+<text x="855" y="1183" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5</text>
+<rect x="1048" y="1165" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="1183" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="1165" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="1183" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="1165" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="1183" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="1202" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="855" y="1220" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1048" y="1202" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="1220" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="1202" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="1220" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="1202" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="1220" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="1239" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="855" y="1257" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1048" y="1239" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: Tm</title></rect>
+<text x="1055" y="1257" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm</text>
+<rect x="1248" y="1239" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: mm</title></rect>
+<text x="1255" y="1257" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">mm</text>
+<rect x="1448" y="1239" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: m</title></rect>
+<text x="1455" y="1257" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">m</text>
+<rect x="848" y="1276" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: m</title></rect>
+<text x="855" y="1294" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">m</text>
+<rect x="1048" y="1276" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="1294" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="1276" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="1294" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="1276" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="1294" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="1313" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="855" y="1331" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1048" y="1313" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="1331" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="1313" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="1331" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="1313" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="1331" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="1350" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="855" y="1368" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1048" y="1350" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="1368" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="1350" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 日</title></rect>
+<text x="1255" y="1368" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">日</text>
+<rect x="1448" y="1350" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="1368" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="1387" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="855" y="1405" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1048" y="1387" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="1405" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="1387" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="1405" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="1387" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="1405" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="1424" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="855" y="1442" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1048" y="1424" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="1442" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="1424" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="1442" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="1424" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1455" y="1442" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="848" y="1461" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="855" y="1479" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1048" y="1461" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="1479" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="1461" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1255" y="1479" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1448" y="1461" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 于</title></rect>
+<text x="1455" y="1479" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">于</text>
+<rect x="848" y="1498" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="855" y="1516" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1048" y="1498" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="1516" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="1498" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 111目1目</title></rect>
+<text x="1255" y="1516" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">111目1目</text>
+<rect x="1448" y="1498" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 111目1</title></rect>
+<text x="1455" y="1516" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">111目1</text>
+<rect x="848" y="1535" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="855" y="1553" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1048" y="1535" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1055" y="1553" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1248" y="1535" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 1111</title></rect>
+<text x="1255" y="1553" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1111</text>
+<rect x="1448" y="1535" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 日</title></rect>
+<text x="1455" y="1553" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">日</text>
+<rect x="848" y="1572" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: LLEE</title></rect>
+<text x="855" y="1590" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">LLEE</text>
+<rect x="1048" y="1572" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 日E</title></rect>
+<text x="1055" y="1590" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">日E</text>
+<rect x="1248" y="1572" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 1L1</title></rect>
+<text x="1255" y="1590" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1L1</text>
+<rect x="1448" y="1572" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: L</title></rect>
+<text x="1455" y="1590" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">L</text>
+<rect x="848" y="1609" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: ELE</title></rect>
+<text x="855" y="1627" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ELE</text>
+<rect x="1048" y="1609" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: LIL</title></rect>
+<text x="1055" y="1627" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">LIL</text>
+<rect x="1248" y="1609" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: TH0HHLuTaT</title></rect>
+<text x="1255" y="1627" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">TH0HHLuTaT</text>
+<rect x="1448" y="1609" width="200" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: T</title></rect>
+<text x="1455" y="1627" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">T</text>
+<rect x="16" y="1675" width="13" height="13" fill="#D9F2E3" stroke="#18794E"/>
+<text x="35" y="1686" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Exact</text>
+<rect x="281" y="1675" width="13" height="13" fill="#FFF1C2" stroke="#A15C00"/>
+<text x="300" y="1686" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Text differs</text>
+<rect x="16" y="1695" width="13" height="13" fill="#FDE0DF" stroke="#B42318"/>
+<text x="35" y="1706" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Extra span</text>
+<rect x="281" y="1695" width="13" height="13" fill="#E8ECF1" stroke="#667085"/>
+<text x="300" y="1706" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Missing span</text></svg>

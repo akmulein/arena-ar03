@@ -1,0 +1,732 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1824" height="1620" viewBox="0 0 1824 1620"><rect width="1824" height="1620" fill="#FFFFFF"/><text x="16" y="27" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#243247">PMC5718412_3 / table pair 1</text>
+<text x="16" y="49" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Page TEDS: 0.7832  |  TEDS-Struct: 0.8170  |  Cell F1: 0.1003</text>
+<text x="16" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">Reference</text>
+<rect x="16" y="90" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Factor</title></rect>
+<text x="23" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Factor</text>
+<rect x="192" y="90" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="199" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="368" y="90" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: White N = 362797</title></rect>
+<text x="375" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">White N = 362797</text>
+<rect x="544" y="90" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Black N = 44110</title></rect>
+<text x="551" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Black N = 44110</text>
+<rect x="720" y="90" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): P-value</title></rect>
+<text x="727" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">P-value</text>
+<rect x="16" y="127" width="176" height="185" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: AGE</title></rect>
+<text x="23" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">AGE</text>
+<rect x="192" y="127" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0–30 years</title></rect>
+<text x="199" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0–30 years</text>
+<rect x="368" y="127" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2301 (1%)</title></rect>
+<text x="375" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2301 (1%)</text>
+<rect x="544" y="127" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 602 (1%)</title></rect>
+<text x="551" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">602 (1%)</text>
+<rect x="720" y="127" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.23</title></rect>
+<text x="727" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.23</text>
+<rect x="192" y="164" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 31–45 years</title></rect>
+<text x="199" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">31–45 years</text>
+<rect x="368" y="164" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 51097 (14%)</title></rect>
+<text x="375" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">51097 (14%)</text>
+<rect x="544" y="164" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 8627 (20%)</title></rect>
+<text x="551" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">8627 (20%)</text>
+<rect x="720" y="164" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="727" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="201" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 46–60 years</title></rect>
+<text x="199" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">46–60 years</text>
+<rect x="368" y="201" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 134195 (37%)</title></rect>
+<text x="375" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">134195 (37%)</text>
+<rect x="544" y="201" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 18198 (41%)</title></rect>
+<text x="551" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">18198 (41%)</text>
+<rect x="720" y="201" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="238" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 61–75 years</title></rect>
+<text x="199" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">61–75 years</text>
+<rect x="368" y="238" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 121007 (33%)</title></rect>
+<text x="375" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">121007 (33%)</text>
+<rect x="544" y="238" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 12498 (28%)</title></rect>
+<text x="551" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">12498 (28%)</text>
+<rect x="720" y="238" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="275" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 76+ years</title></rect>
+<text x="199" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">76+ years</text>
+<rect x="368" y="275" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 54197 (15%)</title></rect>
+<text x="375" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">54197 (15%)</text>
+<rect x="544" y="275" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4185 (9%)</title></rect>
+<text x="551" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4185 (9%)</text>
+<rect x="720" y="275" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="16" y="312" width="176" height="148" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: INCOME</title></rect>
+<text x="23" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">INCOME</text>
+<rect x="192" y="312" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Q1</title></rect>
+<text x="199" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Q1</text>
+<rect x="368" y="312" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 80859 (23%)</title></rect>
+<text x="375" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">80859 (23%)</text>
+<rect x="544" y="312" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 16393 (39%)</title></rect>
+<text x="551" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">16393 (39%)</text>
+<rect x="720" y="312" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.0003</title></rect>
+<text x="727" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.0003</text>
+<rect x="192" y="349" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Q2</title></rect>
+<text x="199" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Q2</text>
+<rect x="368" y="349" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 84564 (24%)</title></rect>
+<text x="375" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">84564 (24%)</text>
+<rect x="544" y="349" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 11339 (27%)</title></rect>
+<text x="551" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">11339 (27%)</text>
+<rect x="720" y="349" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="727" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="386" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Q3</title></rect>
+<text x="199" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Q3</text>
+<rect x="368" y="386" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 91366 (26%)</title></rect>
+<text x="375" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">91366 (26%)</text>
+<rect x="544" y="386" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 8229 (20%)</title></rect>
+<text x="551" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">8229 (20%)</text>
+<rect x="720" y="386" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="423" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Q4</title></rect>
+<text x="199" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Q4</text>
+<rect x="368" y="423" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 90401 (26%)</title></rect>
+<text x="375" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">90401 (26%)</text>
+<rect x="544" y="423" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6040 (14%)</title></rect>
+<text x="551" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6040 (14%)</text>
+<rect x="720" y="423" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="16" y="460" width="176" height="148" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: EDUCATION</title></rect>
+<text x="23" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">EDUCATION</text>
+<rect x="192" y="460" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Q1</title></rect>
+<text x="199" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Q1</text>
+<rect x="368" y="460" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 89327 (26%)</title></rect>
+<text x="375" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">89327 (26%)</text>
+<rect x="544" y="460" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6062 (14%)</title></rect>
+<text x="551" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6062 (14%)</text>
+<rect x="720" y="460" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.001</title></rect>
+<text x="727" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.001</text>
+<rect x="192" y="497" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Q2</title></rect>
+<text x="199" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Q2</text>
+<rect x="368" y="497" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 87420 (25%)</title></rect>
+<text x="375" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">87420 (25%)</text>
+<rect x="544" y="497" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 9069 (22%)</title></rect>
+<text x="551" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">9069 (22%)</text>
+<rect x="720" y="497" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="727" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="534" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Q3</title></rect>
+<text x="199" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Q3</text>
+<rect x="368" y="534" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 83997 (24%)</title></rect>
+<text x="375" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">83997 (24%)</text>
+<rect x="544" y="534" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 15979 (38%)</title></rect>
+<text x="551" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">15979 (38%)</text>
+<rect x="720" y="534" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="571" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Q4</title></rect>
+<text x="199" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Q4</text>
+<rect x="368" y="571" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 86446 (25%)</title></rect>
+<text x="375" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">86446 (25%)</text>
+<rect x="544" y="571" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 10891 (26%)</title></rect>
+<text x="551" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">10891 (26%)</text>
+<rect x="720" y="571" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="16" y="608" width="176" height="111" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: TUMOR SIZE</title></rect>
+<text x="23" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">TUMOR SIZE</text>
+<rect x="192" y="608" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: &lt;2.0 cm</title></rect>
+<text x="199" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">&lt;2.0 cm</text>
+<rect x="368" y="608" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 241951 (67%)</title></rect>
+<text x="375" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">241951 (67%)</text>
+<rect x="544" y="608" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 23774 (54%)</title></rect>
+<text x="551" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">23774 (54%)</text>
+<rect x="720" y="608" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.04</title></rect>
+<text x="727" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.04</text>
+<rect x="192" y="645" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.1–5.0 cm</title></rect>
+<text x="199" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.1–5.0 cm</text>
+<rect x="368" y="645" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 104350 (29%)</title></rect>
+<text x="375" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">104350 (29%)</text>
+<rect x="544" y="645" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 16375 (37%)</title></rect>
+<text x="551" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">16375 (37%)</text>
+<rect x="720" y="645" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="727" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="682" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: &gt;5 cm</title></rect>
+<text x="199" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">&gt;5 cm</text>
+<rect x="368" y="682" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 16496 (5%)</title></rect>
+<text x="375" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">16496 (5%)</text>
+<rect x="544" y="682" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3961 (9%)</title></rect>
+<text x="551" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3961 (9%)</text>
+<rect x="720" y="682" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="16" y="719" width="176" height="111" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: LYMPH NODE</title></rect>
+<text x="23" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">LYMPH NODE</text>
+<rect x="192" y="719" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: No nodes</title></rect>
+<text x="199" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">No nodes</text>
+<rect x="368" y="719" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 247139 (68%)</title></rect>
+<text x="375" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">247139 (68%)</text>
+<rect x="544" y="719" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 26412 (60%)</title></rect>
+<text x="551" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">26412 (60%)</text>
+<rect x="720" y="719" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.25</title></rect>
+<text x="727" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.25</text>
+<rect x="192" y="756" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1–3 positive</title></rect>
+<text x="199" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1–3 positive</text>
+<rect x="368" y="756" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 77528 (21%)</title></rect>
+<text x="375" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">77528 (21%)</text>
+<rect x="544" y="756" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 11044 (25%)</title></rect>
+<text x="551" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">11044 (25%)</text>
+<rect x="720" y="756" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="727" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="793" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: &gt;3 positive</title></rect>
+<text x="199" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">&gt;3 positive</text>
+<rect x="368" y="793" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 38130 (11%)</title></rect>
+<text x="375" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">38130 (11%)</text>
+<rect x="544" y="793" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6654 (15%)</title></rect>
+<text x="551" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6654 (15%)</text>
+<rect x="720" y="793" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="16" y="830" width="176" height="148" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: GRADE</title></rect>
+<text x="23" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">GRADE</text>
+<rect x="192" y="830" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1</title></rect>
+<text x="199" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1</text>
+<rect x="368" y="830" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 73205 (20%)</title></rect>
+<text x="375" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">73205 (20%)</text>
+<rect x="544" y="830" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4884 (11%)</title></rect>
+<text x="551" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4884 (11%)</text>
+<rect x="720" y="830" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.002</title></rect>
+<text x="727" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.002</text>
+<rect x="192" y="867" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2</title></rect>
+<text x="199" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2</text>
+<rect x="368" y="867" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 151419 (42%)</title></rect>
+<text x="375" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">151419 (42%)</text>
+<rect x="544" y="867" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 15183 (34%)</title></rect>
+<text x="551" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">15183 (34%)</text>
+<rect x="720" y="867" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="727" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="904" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3</title></rect>
+<text x="199" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3</text>
+<rect x="368" y="904" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 131543 (36%)</title></rect>
+<text x="375" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">131543 (36%)</text>
+<rect x="544" y="904" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 23168 (53%)</title></rect>
+<text x="551" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">23168 (53%)</text>
+<rect x="720" y="904" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="941" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4</title></rect>
+<text x="199" y="959" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4</text>
+<rect x="368" y="941" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6630 (2%)</title></rect>
+<text x="375" y="959" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6630 (2%)</text>
+<rect x="544" y="941" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 875 (2%)</title></rect>
+<text x="551" y="959" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">875 (2%)</text>
+<rect x="720" y="941" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="959" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="16" y="978" width="176" height="111" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: ER STATUS</title></rect>
+<text x="23" y="996" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ER STATUS</text>
+<rect x="192" y="978" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Positive</title></rect>
+<text x="199" y="996" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Positive</text>
+<rect x="368" y="978" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 264884 (73%)</title></rect>
+<text x="375" y="996" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">264884 (73%)</text>
+<rect x="544" y="978" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 25625 (58%)</title></rect>
+<text x="551" y="996" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">25625 (58%)</text>
+<rect x="720" y="978" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.002</title></rect>
+<text x="727" y="996" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.002</text>
+<rect x="192" y="1015" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Negative</title></rect>
+<text x="199" y="1033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Negative</text>
+<rect x="368" y="1015" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 70808 (20%)</title></rect>
+<text x="375" y="1033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">70808 (20%)</text>
+<rect x="544" y="1015" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 14879 (34%)</title></rect>
+<text x="551" y="1033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">14879 (34%)</text>
+<rect x="720" y="1015" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="727" y="1033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="1052" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Unknown</title></rect>
+<text x="199" y="1070" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Unknown</text>
+<rect x="368" y="1052" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 27105 (7%)</title></rect>
+<text x="375" y="1070" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">27105 (7%)</text>
+<rect x="544" y="1052" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3606 (8%)</title></rect>
+<text x="551" y="1070" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3606 (8%)</text>
+<rect x="720" y="1052" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="1070" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="16" y="1089" width="176" height="111" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: PR STATUS</title></rect>
+<text x="23" y="1107" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">PR STATUS</text>
+<rect x="192" y="1089" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Positive</title></rect>
+<text x="199" y="1107" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Positive</text>
+<rect x="368" y="1089" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 226009 (62%)</title></rect>
+<text x="375" y="1107" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">226009 (62%)</text>
+<rect x="544" y="1089" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 20953 (48%)</title></rect>
+<text x="551" y="1107" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">20953 (48%)</text>
+<rect x="720" y="1089" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="1107" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="1126" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Negative</title></rect>
+<text x="199" y="1144" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Negative</text>
+<rect x="368" y="1126" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 105642 (29%)</title></rect>
+<text x="375" y="1144" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">105642 (29%)</text>
+<rect x="544" y="1126" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 19054 (43%)</title></rect>
+<text x="551" y="1144" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19054 (43%)</text>
+<rect x="720" y="1126" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.013</title></rect>
+<text x="727" y="1144" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.013</text>
+<rect x="192" y="1163" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Unknown</title></rect>
+<text x="199" y="1181" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Unknown</text>
+<rect x="368" y="1163" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 31146 (9%)</title></rect>
+<text x="375" y="1181" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">31146 (9%)</text>
+<rect x="544" y="1163" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4103 (9%)</title></rect>
+<text x="551" y="1181" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4103 (9%)</text>
+<rect x="720" y="1163" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="727" y="1181" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="16" y="1200" width="176" height="128" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: SURGERY</title></rect>
+<text x="23" y="1218" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">SURGERY</text>
+<rect x="192" y="1200" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Lumpectomy</title></rect>
+<text x="199" y="1218" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Lumpectomy</text>
+<rect x="368" y="1200" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 201352 (55%)</title></rect>
+<text x="375" y="1218" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">201352 (55%)</text>
+<rect x="544" y="1200" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 22544 (51%)</title></rect>
+<text x="551" y="1218" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">22544 (51%)</text>
+<rect x="720" y="1200" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.20</title></rect>
+<text x="727" y="1218" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.20</text>
+<rect x="192" y="1237" width="176" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Unilateral Mastectomy</title></rect>
+<text x="199" y="1255" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Unilateral</text>
+<text x="199" y="1272" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mastectomy</text>
+<rect x="368" y="1237" width="176" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 133339 (37%)</title></rect>
+<text x="375" y="1255" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">133339 (37%)</text>
+<rect x="544" y="1237" width="176" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 19305 (44%)</title></rect>
+<text x="551" y="1255" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19305 (44%)</text>
+<rect x="720" y="1237" width="176" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="727" y="1255" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="1291" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Bilateral Mastectomy</title></rect>
+<text x="199" y="1309" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Bilateral Mastectomy</text>
+<rect x="368" y="1291" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 28106 (8%)</title></rect>
+<text x="375" y="1309" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">28106 (8%)</text>
+<rect x="544" y="1291" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2261 (5%)</title></rect>
+<text x="551" y="1309" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2261 (5%)</text>
+<rect x="720" y="1291" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="1309" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="16" y="1328" width="176" height="111" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: RECONSTRUCTION</title></rect>
+<text x="23" y="1346" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">RECONSTRUCTION</text>
+<rect x="192" y="1328" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Yes</title></rect>
+<text x="199" y="1346" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Yes</text>
+<rect x="368" y="1328" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 35247 (10%)</title></rect>
+<text x="375" y="1346" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">35247 (10%)</text>
+<rect x="544" y="1328" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3800 (9%)</title></rect>
+<text x="551" y="1346" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3800 (9%)</text>
+<rect x="720" y="1328" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.59</title></rect>
+<text x="727" y="1346" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.59</text>
+<rect x="192" y="1365" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: No</title></rect>
+<text x="199" y="1383" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">No</text>
+<rect x="368" y="1365" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 126198 (35%)</title></rect>
+<text x="375" y="1383" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">126198 (35%)</text>
+<rect x="544" y="1365" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 17766 (40%)</title></rect>
+<text x="551" y="1383" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">17766 (40%)</text>
+<rect x="720" y="1365" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="727" y="1383" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="192" y="1402" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Not applicable</title></rect>
+<text x="199" y="1420" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Not applicable</text>
+<rect x="368" y="1402" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 201352 (55%)</title></rect>
+<text x="375" y="1420" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">201352 (55%)</text>
+<rect x="544" y="1402" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 22544 (51%)</title></rect>
+<text x="551" y="1420" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">22544 (51%)</text>
+<rect x="720" y="1402" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="727" y="1420" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="16" y="1439" width="176" height="74" fill="#E8ECF1" stroke="#667085" stroke-width="0.8"><title>Reference span absent in prediction: RADIATION</title></rect>
+<text x="23" y="1457" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">RADIATION</text>
+<rect x="192" y="1439" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Yes</title></rect>
+<text x="199" y="1457" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Yes</text>
+<rect x="368" y="1439" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 188343 (52%)</title></rect>
+<text x="375" y="1457" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">188343 (52%)</text>
+<rect x="544" y="1439" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 21828 (49%)</title></rect>
+<text x="551" y="1457" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">21828 (49%)</text>
+<rect x="720" y="1439" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.55</title></rect>
+<text x="727" y="1457" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.55</text>
+<rect x="192" y="1476" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: No</title></rect>
+<text x="199" y="1494" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">No</text>
+<rect x="368" y="1476" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 174454 (48%)</title></rect>
+<text x="375" y="1494" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">174454 (48%)</text>
+<rect x="544" y="1476" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 22282 (51%)</title></rect>
+<text x="551" y="1494" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">22282 (51%)</text>
+<rect x="720" y="1476" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="727" y="1494" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<text x="928" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">S08 prediction</text>
+<rect x="928" y="90" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Factor</title></rect>
+<text x="935" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Factor</text>
+<rect x="1104" y="90" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1111" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1280" y="90" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: White</title></rect>
+<text x="1287" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">White</text>
+<rect x="1456" y="90" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Black</title></rect>
+<text x="1463" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Black</text>
+<rect x="1632" y="90" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): P-value</title></rect>
+<text x="1639" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">P-value</text>
+<rect x="928" y="127" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="127" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1111" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1280" y="127" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: N=362797</title></rect>
+<text x="1287" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">N=362797</text>
+<rect x="1456" y="127" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: N=44110</title></rect>
+<text x="1463" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">N=44110</text>
+<rect x="1632" y="127" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1639" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="164" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: AGE</title></rect>
+<text x="935" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">AGE</text>
+<rect x="1104" y="164" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0-30 years</title></rect>
+<text x="1111" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0-30 years</text>
+<rect x="1280" y="164" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2301(1%)</title></rect>
+<text x="1287" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2301(1%)</text>
+<rect x="1456" y="164" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 602(1%)</title></rect>
+<text x="1463" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">602(1%)</text>
+<rect x="1632" y="164" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.23</title></rect>
+<text x="1639" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.23</text>
+<rect x="928" y="201" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="201" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 31-45 years</title></rect>
+<text x="1111" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">31-45 years</text>
+<rect x="1280" y="201" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 51097 (14%)</title></rect>
+<text x="1287" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">51097 (14%)</text>
+<rect x="1456" y="201" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 8627 (20%)</title></rect>
+<text x="1463" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">8627 (20%)</text>
+<rect x="1632" y="201" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="238" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="238" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 46-60 years</title></rect>
+<text x="1111" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">46-60 years</text>
+<rect x="1280" y="238" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 134195(37%)</title></rect>
+<text x="1287" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">134195(37%)</text>
+<rect x="1456" y="238" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 18198(41%)</title></rect>
+<text x="1463" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">18198(41%)</text>
+<rect x="1632" y="238" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="275" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="275" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 61-75 years</title></rect>
+<text x="1111" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">61-75 years</text>
+<rect x="1280" y="275" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 121007 (33%)</title></rect>
+<text x="1287" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">121007 (33%)</text>
+<rect x="1456" y="275" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 12498 (28%)</title></rect>
+<text x="1463" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">12498 (28%)</text>
+<rect x="1632" y="275" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="312" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="312" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 76+ years</title></rect>
+<text x="1111" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">76+ years</text>
+<rect x="1280" y="312" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 54197(15%)</title></rect>
+<text x="1287" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">54197(15%)</text>
+<rect x="1456" y="312" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4185(9%)</title></rect>
+<text x="1463" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4185(9%)</text>
+<rect x="1632" y="312" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1639" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="349" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: INCOME</title></rect>
+<text x="935" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">INCOME</text>
+<rect x="1104" y="349" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Q1</title></rect>
+<text x="1111" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Q1</text>
+<rect x="1280" y="349" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 80859(23%)</title></rect>
+<text x="1287" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">80859(23%)</text>
+<rect x="1456" y="349" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 16393 (39%)</title></rect>
+<text x="1463" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">16393 (39%)</text>
+<rect x="1632" y="349" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.0003</title></rect>
+<text x="1639" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.0003</text>
+<rect x="928" y="386" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="386" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2</title></rect>
+<text x="1111" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2</text>
+<rect x="1280" y="386" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 84564 (24%)</title></rect>
+<text x="1287" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">84564 (24%)</text>
+<rect x="1456" y="386" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 11339(27%)</title></rect>
+<text x="1463" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">11339(27%)</text>
+<rect x="1632" y="386" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="423" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="423" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3</title></rect>
+<text x="1111" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3</text>
+<rect x="1280" y="423" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 91366(26%)</title></rect>
+<text x="1287" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">91366(26%)</text>
+<rect x="1456" y="423" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 8229 (20%)</title></rect>
+<text x="1463" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">8229 (20%)</text>
+<rect x="1632" y="423" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="460" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="460" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: O4</title></rect>
+<text x="1111" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">O4</text>
+<rect x="1280" y="460" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 90401(26%)</title></rect>
+<text x="1287" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">90401(26%)</text>
+<rect x="1456" y="460" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6040 (14%)</title></rect>
+<text x="1463" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6040 (14%)</text>
+<rect x="1632" y="460" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1639" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="497" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: EDUCATION</title></rect>
+<text x="935" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">EDUCATION</text>
+<rect x="1104" y="497" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 01</title></rect>
+<text x="1111" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">01</text>
+<rect x="1280" y="497" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 89327(26%)</title></rect>
+<text x="1287" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">89327(26%)</text>
+<rect x="1456" y="497" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6062 (14%)</title></rect>
+<text x="1463" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6062 (14%)</text>
+<rect x="1632" y="497" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.001</title></rect>
+<text x="1639" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.001</text>
+<rect x="928" y="534" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="534" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Q2</title></rect>
+<text x="1111" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Q2</text>
+<rect x="1280" y="534" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 87420(25%)</title></rect>
+<text x="1287" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">87420(25%)</text>
+<rect x="1456" y="534" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 9069 (22%)</title></rect>
+<text x="1463" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">9069 (22%)</text>
+<rect x="1632" y="534" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="571" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="571" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Q3</title></rect>
+<text x="1111" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Q3</text>
+<rect x="1280" y="571" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 83997(24%)</title></rect>
+<text x="1287" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">83997(24%)</text>
+<rect x="1456" y="571" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 15979 (38%)</title></rect>
+<text x="1463" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">15979 (38%)</text>
+<rect x="1632" y="571" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="608" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="608" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4</title></rect>
+<text x="1111" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4</text>
+<rect x="1280" y="608" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 86446(25%)</title></rect>
+<text x="1287" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">86446(25%)</text>
+<rect x="1456" y="608" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 10891 (26%)</title></rect>
+<text x="1463" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">10891 (26%)</text>
+<rect x="1632" y="608" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1639" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="645" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: TUMOR SIZE</title></rect>
+<text x="935" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">TUMOR SIZE</text>
+<rect x="1104" y="645" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: &lt;2.0cm</title></rect>
+<text x="1111" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">&lt;2.0cm</text>
+<rect x="1280" y="645" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 241951 (67%)</title></rect>
+<text x="1287" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">241951 (67%)</text>
+<rect x="1456" y="645" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 23774 (54%)</title></rect>
+<text x="1463" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">23774 (54%)</text>
+<rect x="1632" y="645" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.04</title></rect>
+<text x="1639" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.04</text>
+<rect x="928" y="682" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="682" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2.1-5.0cm</title></rect>
+<text x="1111" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2.1-5.0cm</text>
+<rect x="1280" y="682" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 104350 (29%)</title></rect>
+<text x="1287" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">104350 (29%)</text>
+<rect x="1456" y="682" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 16375(37%)</title></rect>
+<text x="1463" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">16375(37%)</text>
+<rect x="1632" y="682" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="719" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="719" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: &gt;5cm</title></rect>
+<text x="1111" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">&gt;5cm</text>
+<rect x="1280" y="719" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 16496 (5%)</title></rect>
+<text x="1287" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">16496 (5%)</text>
+<rect x="1456" y="719" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3961(9%)</title></rect>
+<text x="1463" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3961(9%)</text>
+<rect x="1632" y="719" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1639" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="756" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: LYMPHNODE</title></rect>
+<text x="935" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">LYMPHNODE</text>
+<rect x="1104" y="756" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Nonodes</title></rect>
+<text x="1111" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Nonodes</text>
+<rect x="1280" y="756" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 247139 (68%)</title></rect>
+<text x="1287" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">247139 (68%)</text>
+<rect x="1456" y="756" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 26412(60%)</title></rect>
+<text x="1463" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">26412(60%)</text>
+<rect x="1632" y="756" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.25</title></rect>
+<text x="1639" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.25</text>
+<rect x="928" y="793" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="793" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1-3 positive</title></rect>
+<text x="1111" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1-3 positive</text>
+<rect x="1280" y="793" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 77528(21%)</title></rect>
+<text x="1287" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">77528(21%)</text>
+<rect x="1456" y="793" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 11044 (25%)</title></rect>
+<text x="1463" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">11044 (25%)</text>
+<rect x="1632" y="793" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="830" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: cRADr</title></rect>
+<text x="935" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">cRADr</text>
+<rect x="1104" y="830" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: &gt;3positive</title></rect>
+<text x="1111" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">&gt;3positive</text>
+<rect x="1280" y="830" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 38130(11%)</title></rect>
+<text x="1287" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">38130(11%)</text>
+<rect x="1456" y="830" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6654(15%)</title></rect>
+<text x="1463" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6654(15%)</text>
+<rect x="1632" y="830" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1639" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="867" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: GRADE</title></rect>
+<text x="935" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">GRADE</text>
+<rect x="1104" y="867" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1</title></rect>
+<text x="1111" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1</text>
+<rect x="1280" y="867" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 73205(20%)</title></rect>
+<text x="1287" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">73205(20%)</text>
+<rect x="1456" y="867" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4884 (11%)</title></rect>
+<text x="1463" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4884 (11%)</text>
+<rect x="1632" y="867" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.002</title></rect>
+<text x="1639" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.002</text>
+<rect x="928" y="904" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="904" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2</title></rect>
+<text x="1111" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2</text>
+<rect x="1280" y="904" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 151419 (42%)</title></rect>
+<text x="1287" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">151419 (42%)</text>
+<rect x="1456" y="904" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 15183(34%)</title></rect>
+<text x="1463" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">15183(34%)</text>
+<rect x="1632" y="904" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="941" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="959" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="941" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3</title></rect>
+<text x="1111" y="959" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3</text>
+<rect x="1280" y="941" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 131543 (36%)</title></rect>
+<text x="1287" y="959" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">131543 (36%)</text>
+<rect x="1456" y="941" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 23168 (53%)</title></rect>
+<text x="1463" y="959" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">23168 (53%)</text>
+<rect x="1632" y="941" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="959" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="978" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: FDoTATIe</title></rect>
+<text x="935" y="996" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">FDoTATIe</text>
+<rect x="1104" y="978" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4</title></rect>
+<text x="1111" y="996" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4</text>
+<rect x="1280" y="978" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 6630 (2%)</title></rect>
+<text x="1287" y="996" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6630 (2%)</text>
+<rect x="1456" y="978" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 875(2%)</title></rect>
+<text x="1463" y="996" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">875(2%)</text>
+<rect x="1632" y="978" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1639" y="996" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="1015" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: ERSTATUS</title></rect>
+<text x="935" y="1033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ERSTATUS</text>
+<rect x="1104" y="1015" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Positive</title></rect>
+<text x="1111" y="1033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Positive</text>
+<rect x="1280" y="1015" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 264884 (73%)</title></rect>
+<text x="1287" y="1033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">264884 (73%)</text>
+<rect x="1456" y="1015" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 25625 (58%)</title></rect>
+<text x="1463" y="1033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">25625 (58%)</text>
+<rect x="1632" y="1015" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.002</title></rect>
+<text x="1639" y="1033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.002</text>
+<rect x="928" y="1052" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="1070" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="1052" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Negative</title></rect>
+<text x="1111" y="1070" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Negative</text>
+<rect x="1280" y="1052" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 70808(20%)</title></rect>
+<text x="1287" y="1070" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">70808(20%)</text>
+<rect x="1456" y="1052" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 14879(34%)</title></rect>
+<text x="1463" y="1070" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">14879(34%)</text>
+<rect x="1632" y="1052" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="1070" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="1089" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: ppoTATLIo</title></rect>
+<text x="935" y="1107" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">ppoTATLIo</text>
+<rect x="1104" y="1089" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Unknown</title></rect>
+<text x="1111" y="1107" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Unknown</text>
+<rect x="1280" y="1089" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 27105(7%)</title></rect>
+<text x="1287" y="1107" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">27105(7%)</text>
+<rect x="1456" y="1089" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3606 (8%)</title></rect>
+<text x="1463" y="1107" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3606 (8%)</text>
+<rect x="1632" y="1089" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="1107" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="1126" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: PRSTATUS</title></rect>
+<text x="935" y="1144" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">PRSTATUS</text>
+<rect x="1104" y="1126" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Positive</title></rect>
+<text x="1111" y="1144" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Positive</text>
+<rect x="1280" y="1126" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 226009 (62%)</title></rect>
+<text x="1287" y="1144" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">226009 (62%)</text>
+<rect x="1456" y="1126" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 20953 (48%)</title></rect>
+<text x="1463" y="1144" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">20953 (48%)</text>
+<rect x="1632" y="1126" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1639" y="1144" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="1163" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="1181" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="1163" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Negative</title></rect>
+<text x="1111" y="1181" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Negative</text>
+<rect x="1280" y="1163" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 105642 (29%)</title></rect>
+<text x="1287" y="1181" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">105642 (29%)</text>
+<rect x="1456" y="1163" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 19054 (43%)</title></rect>
+<text x="1463" y="1181" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19054 (43%)</text>
+<rect x="1632" y="1163" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.013</title></rect>
+<text x="1639" y="1181" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.013</text>
+<rect x="928" y="1200" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: DIporD</title></rect>
+<text x="935" y="1218" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">DIporD</text>
+<rect x="1104" y="1200" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Unknown</title></rect>
+<text x="1111" y="1218" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Unknown</text>
+<rect x="1280" y="1200" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 31146(9%)</title></rect>
+<text x="1287" y="1218" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">31146(9%)</text>
+<rect x="1456" y="1200" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 4103 (9%)</title></rect>
+<text x="1463" y="1218" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4103 (9%)</text>
+<rect x="1632" y="1200" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1639" y="1218" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="1237" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: SURGERY</title></rect>
+<text x="935" y="1255" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">SURGERY</text>
+<rect x="1104" y="1237" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Lumpectomy</title></rect>
+<text x="1111" y="1255" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Lumpectomy</text>
+<rect x="1280" y="1237" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 201352 (55%)</title></rect>
+<text x="1287" y="1255" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">201352 (55%)</text>
+<rect x="1456" y="1237" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 22544 (51%)</title></rect>
+<text x="1463" y="1255" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">22544 (51%)</text>
+<rect x="1632" y="1237" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.20</title></rect>
+<text x="1639" y="1255" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.20</text>
+<rect x="928" y="1274" width="176" height="54" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="1292" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="1274" width="176" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Unilateral Mastectomy</title></rect>
+<text x="1111" y="1292" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Unilateral</text>
+<text x="1111" y="1309" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mastectomy</text>
+<rect x="1280" y="1274" width="176" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 133339 (37%)</title></rect>
+<text x="1287" y="1292" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">133339 (37%)</text>
+<rect x="1456" y="1274" width="176" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 19305 (44%)</title></rect>
+<text x="1463" y="1292" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19305 (44%)</text>
+<rect x="1632" y="1274" width="176" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="1292" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="1328" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: Bmeeememe</title></rect>
+<text x="935" y="1346" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Bmeeememe</text>
+<rect x="1104" y="1328" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Bilateral Mastectomy</title></rect>
+<text x="1111" y="1346" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Bilateral Mastectomy</text>
+<rect x="1280" y="1328" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 28106 (8%)</title></rect>
+<text x="1287" y="1346" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">28106 (8%)</text>
+<rect x="1456" y="1328" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2261 (5%)</title></rect>
+<text x="1463" y="1346" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2261 (5%)</text>
+<rect x="1632" y="1328" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1639" y="1346" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="1365" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: RECONSTRUCTION</title></rect>
+<text x="935" y="1383" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">RECONSTRUCTION</text>
+<rect x="1104" y="1365" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Yes</title></rect>
+<text x="1111" y="1383" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Yes</text>
+<rect x="1280" y="1365" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 35247(10%)</title></rect>
+<text x="1287" y="1383" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">35247(10%)</text>
+<rect x="1456" y="1365" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 3800 (9%)</title></rect>
+<text x="1463" y="1383" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3800 (9%)</text>
+<rect x="1632" y="1365" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.59</title></rect>
+<text x="1639" y="1383" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.59</text>
+<rect x="928" y="1402" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="1420" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="1402" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: No</title></rect>
+<text x="1111" y="1420" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">No</text>
+<rect x="1280" y="1402" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 126198 (35%)</title></rect>
+<text x="1287" y="1420" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">126198 (35%)</text>
+<rect x="1456" y="1402" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 17766(40%)</title></rect>
+<text x="1463" y="1420" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">17766(40%)</text>
+<rect x="1632" y="1402" width="176" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): </title></rect>
+<text x="1639" y="1420" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="1439" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="935" y="1457" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="1104" y="1439" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Not applicable</title></rect>
+<text x="1111" y="1457" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Not applicable</text>
+<rect x="1280" y="1439" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 201352 (55%)</title></rect>
+<text x="1287" y="1457" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">201352 (55%)</text>
+<rect x="1456" y="1439" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 22544 (51%)</title></rect>
+<text x="1463" y="1457" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">22544 (51%)</text>
+<rect x="1632" y="1439" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: </title></rect>
+<text x="1639" y="1457" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="928" y="1476" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: RADIATIONY</title></rect>
+<text x="935" y="1494" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">RADIATIONY</text>
+<rect x="1104" y="1476" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Yes</title></rect>
+<text x="1111" y="1494" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Yes</text>
+<rect x="1280" y="1476" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 188343 (52%)</title></rect>
+<text x="1287" y="1494" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">188343 (52%)</text>
+<rect x="1456" y="1476" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 21828 (49%)</title></rect>
+<text x="1463" y="1494" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">21828 (49%)</text>
+<rect x="1632" y="1476" width="176" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.55</title></rect>
+<text x="1639" y="1494" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.55</text>
+<rect x="928" y="1513" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: No</title></rect>
+<text x="935" y="1531" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">No</text>
+<rect x="1104" y="1513" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: No</title></rect>
+<text x="1111" y="1531" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">No</text>
+<rect x="1280" y="1513" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 174454 (48%)</title></rect>
+<text x="1287" y="1531" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">174454 (48%)</text>
+<rect x="1456" y="1513" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: 22282(51%)</title></rect>
+<text x="1463" y="1531" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">22282(51%)</text>
+<rect x="1632" y="1513" width="176" height="37" fill="#FDE0DF" stroke="#B42318" stroke-width="0.8"><title>Predicted span absent in reference: </title></rect>
+<text x="1639" y="1531" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247"></text>
+<rect x="16" y="1579" width="13" height="13" fill="#D9F2E3" stroke="#18794E"/>
+<text x="35" y="1590" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Exact</text>
+<rect x="281" y="1579" width="13" height="13" fill="#FFF1C2" stroke="#A15C00"/>
+<text x="300" y="1590" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Text differs</text>
+<rect x="16" y="1599" width="13" height="13" fill="#FDE0DF" stroke="#B42318"/>
+<text x="35" y="1610" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Extra span</text>
+<rect x="281" y="1599" width="13" height="13" fill="#E8ECF1" stroke="#667085"/>
+<text x="300" y="1610" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Missing span</text></svg>

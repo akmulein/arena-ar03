@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1264" height="271" viewBox="0 0 1264 271"><rect width="1264" height="271" fill="#FFFFFF"/><text x="16" y="27" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#243247">PMC5891020_13 / table pair 1</text>
+<text x="16" y="49" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Page TEDS: 0.9322  |  TEDS-Struct: 1.0000  |  Cell F1: 0.3333</text>
+<text x="16" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">Reference</text>
+<rect x="16" y="90" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Viruses</title></rect>
+<text x="23" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Viruses</text>
+<rect x="216" y="90" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Vmax (μM/min)a</title></rect>
+<text x="223" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Vmax (μM/min)a</text>
+<rect x="416" y="90" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Km (μM)b</title></rect>
+<text x="423" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Km (μM)b</text>
+<rect x="16" y="127" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): CA/04</title></rect>
+<text x="23" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">CA/04</text>
+<rect x="216" y="127" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.70 ± 0.02</title></rect>
+<text x="223" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.70 ± 0.02</text>
+<rect x="416" y="127" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 34.35 ± 3.77</title></rect>
+<text x="423" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">34.35 ± 3.77</text>
+<rect x="16" y="164" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): CA/04+MAA</title></rect>
+<text x="23" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">CA/04+MAA</text>
+<rect x="216" y="164" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.31 ± 0.01</title></rect>
+<text x="223" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.31 ± 0.01</text>
+<rect x="416" y="164" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 29.89 ± 2.74</title></rect>
+<text x="423" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">29.89 ± 2.74</text>
+<text x="648" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">S08 prediction</text>
+<rect x="648" y="90" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Viruses</title></rect>
+<text x="655" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Viruses</text>
+<rect x="848" y="90" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Vmax(μM/min)²</title></rect>
+<text x="855" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Vmax(μM/min)²</text>
+<rect x="1048" y="90" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Km(μM)b</title></rect>
+<text x="1055" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Km(μM)b</text>
+<rect x="648" y="127" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): CA/04</title></rect>
+<text x="655" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">CA/04</text>
+<rect x="848" y="127" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.70±0.02</title></rect>
+<text x="855" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.70±0.02</text>
+<rect x="1048" y="127" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 34.35±3.77</title></rect>
+<text x="1055" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">34.35±3.77</text>
+<rect x="648" y="164" width="200" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): CA/04+MAA</title></rect>
+<text x="655" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">CA/04+MAA</text>
+<rect x="848" y="164" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0.31±0.01</title></rect>
+<text x="855" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.31±0.01</text>
+<rect x="1048" y="164" width="200" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 29.89 ±2.74</title></rect>
+<text x="1055" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">29.89 ±2.74</text>
+<rect x="16" y="230" width="13" height="13" fill="#D9F2E3" stroke="#18794E"/>
+<text x="35" y="241" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Exact</text>
+<rect x="281" y="230" width="13" height="13" fill="#FFF1C2" stroke="#A15C00"/>
+<text x="300" y="241" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Text differs</text>
+<rect x="16" y="250" width="13" height="13" fill="#FDE0DF" stroke="#B42318"/>
+<text x="35" y="261" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Extra span</text>
+<rect x="281" y="250" width="13" height="13" fill="#E8ECF1" stroke="#667085"/>
+<text x="300" y="261" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Missing span</text></svg>

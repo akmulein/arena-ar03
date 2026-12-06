@@ -1,0 +1,47 @@
+{
+  "PMC4967509_3": {
+    "source": "https://huggingface.co/datasets/bsmock/pubtables-1m/resolve/35b1c097807e0b07ec5313879b85956b7b3890db/PubTables-1M-PDF_Annotations.tar.gz",
+    "source_revision": "35b1c097807e0b07ec5313879b85956b7b3890db",
+    "native_file": "PMC4967509_tables.json",
+    "native_sha256": "77155f9dcff8a4b90492775f403af2d1786b9f50fb1d487adb94c0416a1b35c9",
+    "image_sha256": "7cbeb38a729648b2554e8314dc544bac6488bc5cc699d572cd825b73c4d7515f",
+    "pdf_page_index": 3,
+    "reference_sha256": "cc275cc9ce96474815d5d260acb258cf384d6c27f1297c795544471d7c2e5a46"
+  },
+  "PMC4608101_2": {
+    "source": "https://huggingface.co/datasets/bsmock/pubtables-1m/resolve/35b1c097807e0b07ec5313879b85956b7b3890db/PubTables-1M-PDF_Annotations.tar.gz",
+    "source_revision": "35b1c097807e0b07ec5313879b85956b7b3890db",
+    "native_file": "PMC4608101_tables.json",
+    "native_sha256": "c6b3552e481cec1d505a80c9f8c8738aac8905ff5acca1befacc1bcde4f8db89",
+    "image_sha256": "583c1b1cef18934a9daffc7b9bf36f1d777fa139beb5184c7977ca883fe423b7",
+    "pdf_page_index": 2,
+    "reference_sha256": "e00e316f2ac3e947d1d32d00a5f3dc1f3a76fb30f0349f128ac381619208fcd8"
+  },
+  "PMC5718412_3": {
+    "source": "https://huggingface.co/datasets/bsmock/pubtables-1m/resolve/35b1c097807e0b07ec5313879b85956b7b3890db/PubTables-1M-PDF_Annotations.tar.gz",
+    "source_revision": "35b1c097807e0b07ec5313879b85956b7b3890db",
+    "native_file": "PMC5718412_tables.json",
+    "native_sha256": "4ea42ed2be9d757d58505dd20faf795adda2e4724937f8a2153fbf659fb80870",
+    "image_sha256": "31ad509196fe156bdc350da6f25680bf7f32c8d2e7fb60da251e9f5aaa500fd7",
+    "pdf_page_index": 3,
+    "reference_sha256": "a0f63db4d745e6ebaae2419779b4cc6d6678fbed6a881ba9958146eb5a0143dc"
+  },
+  "PMC3576293_5": {
+    "source": "https://huggingface.co/datasets/bsmock/pubtables-1m/resolve/35b1c097807e0b07ec5313879b85956b7b3890db/PubTables-1M-PDF_Annotations.tar.gz",
+    "source_revision": "35b1c097807e0b07ec5313879b85956b7b3890db",
+    "native_file": "PMC3576293_tables.json",
+    "native_sha256": "137cc8444f350b966a64be738901905fc168240ae916e597c0d686ca6ef2d08a",
+    "image_sha256": "617e79b48fd787bd9b9650df5f816f5ef18fde000eeee095ef9104c9801e6aec",
+    "pdf_page_index": 5,
+    "reference_sha256": "dfb2bb707f2143a16be3e10ca3ebd9311d3f017281b2ed47156db42a4b28bd63"
+  },
+  "PMC4811920_5": {
+    "source": "https://huggingface.co/datasets/bsmock/pubtables-1m/resolve/35b1c097807e0b07ec5313879b85956b7b3890db/PubTables-1M-PDF_Annotations.tar.gz",
+    "source_revision": "35b1c097807e0b07ec5313879b85956b7b3890db",
+    "native_file": "PMC4811920_tables.json",
+    "native_sha256": "7757bc6111931091149f85650b8735e170d188844e88cc3bb34da55e50256760",
+    "image_sha256": "145ce503ce37393246709c5c36058d48ef91189b545f8ee35102d1097841f026",
+    "pdf_page_index": 5,
+    "reference_sha256": "f7785db8141ebd1d58d696650461fb4b42b7828b4cff3029d5e0c14459cd7e38"
+  }
+}

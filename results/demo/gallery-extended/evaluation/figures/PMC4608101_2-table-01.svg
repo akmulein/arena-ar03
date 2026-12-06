@@ -1,0 +1,543 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1814" height="1262" viewBox="0 0 1814 1262"><rect width="1814" height="1262" fill="#FFFFFF"/><text x="16" y="27" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#243247">PMC4608101_2 / table pair 1</text>
+<text x="16" y="49" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Page TEDS: 0.8594  |  TEDS-Struct: 1.0000  |  Cell F1: 0.5000</text>
+<text x="16" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">Reference</text>
+<rect x="16" y="90" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Name</title></rect>
+<text x="23" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Name</text>
+<rect x="141" y="90" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1° /2°</title></rect>
+<text x="148" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1° /2°</text>
+<rect x="266" y="90" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Target</title></rect>
+<text x="273" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Target</text>
+<rect x="391" y="90" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Dilution</title></rect>
+<text x="398" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Dilution</text>
+<rect x="516" y="90" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Species</title></rect>
+<text x="523" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Species</text>
+<rect x="641" y="90" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Commercial availability</title></rect>
+<text x="648" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Commercial</text>
+<text x="648" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">availability</text>
+<rect x="766" y="90" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Ref.</title></rect>
+<text x="773" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Ref.</text>
+<rect x="16" y="144" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: α/9d</title></rect>
+<text x="23" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">α/9d</text>
+<rect x="141" y="144" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 1°</title></rect>
+<text x="148" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="266" y="144" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Tm1, 2, 3, 5a*, 5b*, 6*</title></rect>
+<text x="273" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm1, 2, 3,</text>
+<text x="273" y="179" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5a*, 5b*, 6*</text>
+<rect x="391" y="144" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB/IF: 1:500</title></rect>
+<text x="398" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB/IF: 1:500</text>
+<rect x="516" y="144" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse monoclonal (IgG2b κ; clone 15D12.2</title></rect>
+<text x="523" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="523" y="179" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal</text>
+<text x="523" y="196" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(IgG2b κ;</text>
+<text x="523" y="213" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">clone 15D12.2</text>
+<rect x="641" y="144" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: –</title></rect>
+<text x="648" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">–</text>
+<rect x="766" y="144" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: [79]</title></rect>
+<text x="773" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[79]</text>
+<rect x="16" y="232" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: γ/9d</title></rect>
+<text x="23" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">γ/9d</text>
+<rect x="141" y="232" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 1°</title></rect>
+<text x="148" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="266" y="232" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Tm5NM1/2</title></rect>
+<text x="273" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm5NM1/2</text>
+<rect x="391" y="232" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB/IF: 1:500</title></rect>
+<text x="398" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB/IF: 1:500</text>
+<rect x="516" y="232" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse monoclonal (IgG2b κ; clone 2G10.2)</title></rect>
+<text x="523" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="523" y="267" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal</text>
+<text x="523" y="284" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(IgG2b κ;</text>
+<text x="523" y="301" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">clone 2G10.2)</text>
+<rect x="641" y="232" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: –</title></rect>
+<text x="648" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">–</text>
+<rect x="766" y="232" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [79]</title></rect>
+<text x="773" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[79]</text>
+<rect x="16" y="320" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WD4/9d</title></rect>
+<text x="23" y="338" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WD4/9d</text>
+<rect x="141" y="320" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1°</title></rect>
+<text x="148" y="338" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="266" y="320" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Tm4</title></rect>
+<text x="273" y="338" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm4</text>
+<rect x="391" y="320" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: WB/IF: 1:500</title></rect>
+<text x="398" y="338" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB/IF: 1:500</text>
+<rect x="516" y="320" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Rabbit polyclonal</title></rect>
+<text x="523" y="338" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Rabbit</text>
+<text x="523" y="355" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">polyclonal</text>
+<rect x="641" y="320" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Millipore</title></rect>
+<text x="648" y="338" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Millipore</text>
+<rect x="766" y="320" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [80]</title></rect>
+<text x="773" y="338" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[80]</text>
+<rect x="16" y="374" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): CG1</title></rect>
+<text x="23" y="392" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">CG1</text>
+<rect x="141" y="374" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1°</title></rect>
+<text x="148" y="392" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="266" y="374" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Tm1</title></rect>
+<text x="273" y="392" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm1</text>
+<rect x="391" y="374" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: IF: 1:50</title></rect>
+<text x="398" y="392" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">IF: 1:50</text>
+<rect x="516" y="374" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Mouse monoclonal (IgG)</title></rect>
+<text x="523" y="392" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="523" y="409" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal</text>
+<text x="523" y="426" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(IgG)</text>
+<rect x="641" y="374" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: –</title></rect>
+<text x="648" y="392" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">–</text>
+<rect x="766" y="374" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [79]</title></rect>
+<text x="773" y="392" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[79]</text>
+<rect x="16" y="445" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): CG3</title></rect>
+<text x="23" y="463" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">CG3</text>
+<rect x="141" y="445" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 1°</title></rect>
+<text x="148" y="463" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="266" y="445" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Tm5NM1-11</title></rect>
+<text x="273" y="463" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm5NM1-11</text>
+<rect x="391" y="445" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB/IF: 1:150</title></rect>
+<text x="398" y="463" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB/IF: 1:150</text>
+<rect x="516" y="445" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse monoclonal (IgM)</title></rect>
+<text x="523" y="463" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="523" y="480" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal</text>
+<text x="523" y="497" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(IgM)</text>
+<rect x="641" y="445" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: –</title></rect>
+<text x="648" y="463" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">–</text>
+<rect x="766" y="445" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: [79]</title></rect>
+<text x="773" y="463" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[79]</text>
+<rect x="16" y="516" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): CGβ6</title></rect>
+<text x="23" y="534" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">CGβ6</text>
+<rect x="141" y="516" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 1°</title></rect>
+<text x="148" y="534" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="266" y="516" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Tm2, 3</title></rect>
+<text x="273" y="534" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm2, 3</text>
+<rect x="391" y="516" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: IF: 1:150</title></rect>
+<text x="398" y="534" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">IF: 1:150</text>
+<rect x="516" y="516" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse monoclonal (IgM)</title></rect>
+<text x="523" y="534" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="523" y="551" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal</text>
+<text x="523" y="568" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(IgM)</text>
+<rect x="641" y="516" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: –</title></rect>
+<text x="648" y="534" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">–</text>
+<rect x="766" y="516" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [79]</title></rect>
+<text x="773" y="534" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[79]</text>
+<rect x="16" y="587" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Tm311</title></rect>
+<text x="23" y="605" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm311</text>
+<rect x="141" y="587" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1°</title></rect>
+<text x="148" y="605" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="266" y="587" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Tm1, 2, 3, 6*, Br1*, plus α-,β-, γ-muscle*</title></rect>
+<text x="273" y="605" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm1, 2, 3,</text>
+<text x="273" y="622" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6*, Br1*,</text>
+<text x="273" y="639" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">plus α-,β-,</text>
+<text x="273" y="656" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">γ-muscle*</text>
+<rect x="391" y="587" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): IF: 1:500</title></rect>
+<text x="398" y="605" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">IF: 1:500</text>
+<rect x="516" y="587" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Mouse monoclonal (IgG1), clone TM311</title></rect>
+<text x="523" y="605" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="523" y="622" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal</text>
+<text x="523" y="639" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(IgG1), clone</text>
+<text x="523" y="656" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">TM311</text>
+<rect x="641" y="587" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Sigma-Aldrich</title></rect>
+<text x="648" y="605" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Sigma-Aldrich</text>
+<rect x="766" y="587" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: [81]</title></rect>
+<text x="773" y="605" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[81]</text>
+<rect x="16" y="675" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): C4 Actin</title></rect>
+<text x="23" y="693" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">C4 Actin</text>
+<rect x="141" y="675" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1°</title></rect>
+<text x="148" y="693" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="266" y="675" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Actin</title></rect>
+<text x="273" y="693" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Actin</text>
+<rect x="391" y="675" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB: 1:5000</title></rect>
+<text x="398" y="693" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB: 1:5000</text>
+<rect x="516" y="675" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse monoclonal, (IgG1κ; clone C4)</title></rect>
+<text x="523" y="693" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="523" y="710" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal,</text>
+<text x="523" y="727" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(IgG1κ; clone</text>
+<text x="523" y="744" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">C4)</text>
+<rect x="641" y="675" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Millipore</title></rect>
+<text x="648" y="693" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Millipore</text>
+<rect x="766" y="675" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: [82]</title></rect>
+<text x="773" y="693" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[82]</text>
+<rect x="16" y="763" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: α-actinin</title></rect>
+<text x="23" y="781" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">α-actinin</text>
+<rect x="141" y="763" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1°</title></rect>
+<text x="148" y="781" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="266" y="763" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: α-actinin 1-4</title></rect>
+<text x="273" y="781" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">α-actinin 1-4</text>
+<rect x="391" y="763" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB: 1:200</title></rect>
+<text x="398" y="781" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB: 1:200</text>
+<rect x="516" y="763" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Rabbit polyclonal (H-300)</title></rect>
+<text x="523" y="781" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Rabbit</text>
+<text x="523" y="798" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">polyclonal</text>
+<text x="523" y="815" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(H-300)</text>
+<rect x="641" y="763" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Santa Cruz Biotechnology</title></rect>
+<text x="648" y="781" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Santa Cruz</text>
+<text x="648" y="798" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Biotechnology</text>
+<rect x="766" y="763" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [83]</title></rect>
+<text x="773" y="781" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[83]</text>
+<rect x="16" y="834" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: HIF-1α</title></rect>
+<text x="23" y="852" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">HIF-1α</text>
+<rect x="141" y="834" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1°</title></rect>
+<text x="148" y="852" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="266" y="834" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: HIF-1α</title></rect>
+<text x="273" y="852" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">HIF-1α</text>
+<rect x="391" y="834" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB: 1:500</title></rect>
+<text x="398" y="852" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB: 1:500</text>
+<rect x="516" y="834" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse monoclonal (IgG1; clone 54)</title></rect>
+<text x="523" y="852" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="523" y="869" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal</text>
+<text x="523" y="886" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(IgG1; clone</text>
+<text x="523" y="903" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">54)</text>
+<rect x="641" y="834" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): BD Biosciences</title></rect>
+<text x="648" y="852" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">BD</text>
+<text x="648" y="869" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Biosciences</text>
+<rect x="766" y="834" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: [20]</title></rect>
+<text x="773" y="852" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[20]</text>
+<rect x="16" y="922" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: HIF-2α</title></rect>
+<text x="23" y="940" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">HIF-2α</text>
+<rect x="141" y="922" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1°</title></rect>
+<text x="148" y="940" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="266" y="922" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): HIF-2α</title></rect>
+<text x="273" y="940" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">HIF-2α</text>
+<rect x="391" y="922" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB: 1:500</title></rect>
+<text x="398" y="940" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB: 1:500</text>
+<rect x="516" y="922" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Rabbit polyclonal</title></rect>
+<text x="523" y="940" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Rabbit</text>
+<text x="523" y="957" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">polyclonal</text>
+<rect x="641" y="922" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Novus Biologicals</title></rect>
+<text x="648" y="940" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Novus</text>
+<text x="648" y="957" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Biologicals</text>
+<rect x="766" y="922" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [84]</title></rect>
+<text x="773" y="940" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[84]</text>
+<rect x="16" y="976" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): GAM-HRP</title></rect>
+<text x="23" y="994" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">GAM-HRP</text>
+<rect x="141" y="976" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2°</title></rect>
+<text x="148" y="994" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2°</text>
+<rect x="266" y="976" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse (H + L)</title></rect>
+<text x="273" y="994" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse (H + L)</text>
+<rect x="391" y="976" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB: 1:5000</title></rect>
+<text x="398" y="994" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB: 1:5000</text>
+<rect x="516" y="976" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Goat polyclonal</title></rect>
+<text x="523" y="994" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Goat</text>
+<text x="523" y="1011" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">polyclonal</text>
+<rect x="641" y="976" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Bio-Rad</title></rect>
+<text x="648" y="994" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Bio-Rad</text>
+<rect x="766" y="976" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: [85]</title></rect>
+<text x="773" y="994" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[85]</text>
+<rect x="16" y="1030" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): GAR-HRP</title></rect>
+<text x="23" y="1048" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">GAR-HRP</text>
+<rect x="141" y="1030" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2°</title></rect>
+<text x="148" y="1048" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2°</text>
+<rect x="266" y="1030" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Rabbit (H + L)</title></rect>
+<text x="273" y="1048" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Rabbit (H +</text>
+<text x="273" y="1065" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">L)</text>
+<rect x="391" y="1030" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: WB: 1:5000</title></rect>
+<text x="398" y="1048" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB: 1:5000</text>
+<rect x="516" y="1030" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Goat polyclonal</title></rect>
+<text x="523" y="1048" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Goat</text>
+<text x="523" y="1065" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">polyclonal</text>
+<rect x="641" y="1030" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Bio-Rad</title></rect>
+<text x="648" y="1048" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Bio-Rad</text>
+<rect x="766" y="1030" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [85]</title></rect>
+<text x="773" y="1048" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[85]</text>
+<rect x="16" y="1084" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Alexa Fluor® 555 GAM</title></rect>
+<text x="23" y="1102" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Alexa Fluor®</text>
+<text x="23" y="1119" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">555 GAM</text>
+<rect x="141" y="1084" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2°</title></rect>
+<text x="148" y="1102" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2°</text>
+<rect x="266" y="1084" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse (H + L)</title></rect>
+<text x="273" y="1102" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse (H + L)</text>
+<rect x="391" y="1084" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): IF: 1:1000</title></rect>
+<text x="398" y="1102" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">IF: 1:1000</text>
+<rect x="516" y="1084" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Goat polyclonal</title></rect>
+<text x="523" y="1102" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Goat</text>
+<text x="523" y="1119" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">polyclonal</text>
+<rect x="641" y="1084" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Molecular Probes</title></rect>
+<text x="648" y="1102" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Molecular</text>
+<text x="648" y="1119" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Probes</text>
+<rect x="766" y="1084" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [86]</title></rect>
+<text x="773" y="1102" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[86]</text>
+<rect x="16" y="1138" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Alexa Fluor® 488 GAR</title></rect>
+<text x="23" y="1156" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Alexa Fluor®</text>
+<text x="23" y="1173" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">488 GAR</text>
+<rect x="141" y="1138" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2°</title></rect>
+<text x="148" y="1156" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2°</text>
+<rect x="266" y="1138" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Rabbit (H + L)</title></rect>
+<text x="273" y="1156" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Rabbit (H +</text>
+<text x="273" y="1173" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">L)</text>
+<rect x="391" y="1138" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): IF: 1:1000</title></rect>
+<text x="398" y="1156" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">IF: 1:1000</text>
+<rect x="516" y="1138" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Goat polyclonal</title></rect>
+<text x="523" y="1156" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Goat</text>
+<text x="523" y="1173" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">polyclonal</text>
+<rect x="641" y="1138" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Molecular Probes</title></rect>
+<text x="648" y="1156" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Molecular</text>
+<text x="648" y="1173" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Probes</text>
+<rect x="766" y="1138" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [86]</title></rect>
+<text x="773" y="1156" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[86]</text>
+<text x="923" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">S08 prediction</text>
+<rect x="923" y="90" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Name</title></rect>
+<text x="930" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Name</text>
+<rect x="1048" y="90" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1°/2</title></rect>
+<text x="1055" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°/2</text>
+<rect x="1173" y="90" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Target</title></rect>
+<text x="1180" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Target</text>
+<rect x="1298" y="90" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Dilution</title></rect>
+<text x="1305" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Dilution</text>
+<rect x="1423" y="90" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 5pecies</title></rect>
+<text x="1430" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5pecies</text>
+<rect x="1548" y="90" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Commercial availability</title></rect>
+<text x="1555" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Commercial</text>
+<text x="1555" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">availability</text>
+<rect x="1673" y="90" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Ref.</title></rect>
+<text x="1680" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Ref.</text>
+<rect x="923" y="144" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0/9d</title></rect>
+<text x="930" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0/9d</text>
+<rect x="1048" y="144" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 1°</title></rect>
+<text x="1055" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="1173" y="144" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Tm1, 2, 3, 5a*,5b*,6*</title></rect>
+<text x="1180" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm1, 2, 3,</text>
+<text x="1180" y="179" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5a*,5b*,6*</text>
+<rect x="1298" y="144" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB/IF: 1:500</title></rect>
+<text x="1305" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB/IF: 1:500</text>
+<rect x="1423" y="144" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse monoclonal liG2b k;:</title></rect>
+<text x="1430" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="1430" y="179" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal</text>
+<text x="1430" y="196" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">liG2b k;:</text>
+<rect x="1548" y="144" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -</title></rect>
+<text x="1555" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-</text>
+<rect x="1673" y="144" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: [79</title></rect>
+<text x="1680" y="162" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[79</text>
+<rect x="923" y="215" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: /9d</title></rect>
+<text x="930" y="233" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">/9d</text>
+<rect x="1048" y="215" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 1°</title></rect>
+<text x="1055" y="233" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="1173" y="215" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Tm5NM1/2</title></rect>
+<text x="1180" y="233" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm5NM1/2</text>
+<rect x="1298" y="215" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB/IF: 1:500</title></rect>
+<text x="1305" y="233" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB/IF: 1:500</text>
+<rect x="1423" y="215" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mousemonoclonal (IgG2b clone2G10.2)</title></rect>
+<text x="1430" y="233" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mousemonoclon</text>
+<text x="1430" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">al (IgG2b</text>
+<text x="1430" y="267" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">clone2G10.2)</text>
+<rect x="1548" y="215" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 一</title></rect>
+<text x="1555" y="233" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">一</text>
+<rect x="1673" y="215" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [79]</title></rect>
+<text x="1680" y="233" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[79]</text>
+<rect x="923" y="286" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WD4/9d</title></rect>
+<text x="930" y="304" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WD4/9d</text>
+<rect x="1048" y="286" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 19</title></rect>
+<text x="1055" y="304" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19</text>
+<rect x="1173" y="286" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: m4</title></rect>
+<text x="1180" y="304" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">m4</text>
+<rect x="1298" y="286" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: WB/IF: 1:50</title></rect>
+<text x="1305" y="304" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB/IF: 1:50</text>
+<rect x="1423" y="286" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Rabbit polyclonal</title></rect>
+<text x="1430" y="304" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Rabbit</text>
+<text x="1430" y="321" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">polyclonal</text>
+<rect x="1548" y="286" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Millipore</title></rect>
+<text x="1555" y="304" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Millipore</text>
+<rect x="1673" y="286" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [80]</title></rect>
+<text x="1680" y="304" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[80]</text>
+<rect x="923" y="340" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): CG1</title></rect>
+<text x="930" y="358" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">CG1</text>
+<rect x="1048" y="340" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 19</title></rect>
+<text x="1055" y="358" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19</text>
+<rect x="1173" y="340" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Tm1</title></rect>
+<text x="1180" y="358" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm1</text>
+<rect x="1298" y="340" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: IF:1:50</title></rect>
+<text x="1305" y="358" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">IF:1:50</text>
+<rect x="1423" y="340" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Mouse monoclonal (IgG)</title></rect>
+<text x="1430" y="358" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="1430" y="375" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal</text>
+<text x="1430" y="392" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(IgG)</text>
+<rect x="1548" y="340" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -</title></rect>
+<text x="1555" y="358" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-</text>
+<rect x="1673" y="340" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [79]</title></rect>
+<text x="1680" y="358" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[79]</text>
+<rect x="923" y="411" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): CG3</title></rect>
+<text x="930" y="429" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">CG3</text>
+<rect x="1048" y="411" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 1°</title></rect>
+<text x="1055" y="429" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="1173" y="411" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Tm5NM1-</title></rect>
+<text x="1180" y="429" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm5NM1-</text>
+<rect x="1298" y="411" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB/IF: 1:150</title></rect>
+<text x="1305" y="429" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB/IF: 1:150</text>
+<rect x="1423" y="411" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse monoclonal (IlgM)</title></rect>
+<text x="1430" y="429" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="1430" y="446" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal</text>
+<text x="1430" y="463" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(IlgM)</text>
+<rect x="1548" y="411" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -</title></rect>
+<text x="1555" y="429" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-</text>
+<rect x="1673" y="411" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: [79</title></rect>
+<text x="1680" y="429" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[79</text>
+<rect x="923" y="482" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): CGβ6</title></rect>
+<text x="930" y="500" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">CGβ6</text>
+<rect x="1048" y="482" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 1°</title></rect>
+<text x="1055" y="500" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1°</text>
+<rect x="1173" y="482" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Tm2,3</title></rect>
+<text x="1180" y="500" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm2,3</text>
+<rect x="1298" y="482" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: F: 1:150</title></rect>
+<text x="1305" y="500" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">F: 1:150</text>
+<rect x="1423" y="482" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse monoclonal (IgM</title></rect>
+<text x="1430" y="500" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="1430" y="517" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal</text>
+<text x="1430" y="534" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(IgM</text>
+<rect x="1548" y="482" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: -</title></rect>
+<text x="1555" y="500" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-</text>
+<rect x="1673" y="482" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [79]</title></rect>
+<text x="1680" y="500" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[79]</text>
+<rect x="923" y="553" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Tm311</title></rect>
+<text x="930" y="571" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm311</text>
+<rect x="1048" y="553" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1</title></rect>
+<text x="1055" y="571" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1</text>
+<rect x="1173" y="553" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Tm1, 2, 3, 6*, Br1* plus o-,β, -muscle* IF:</title></rect>
+<text x="1180" y="571" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Tm1, 2, 3,</text>
+<text x="1180" y="588" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6*, Br1* plus</text>
+<text x="1180" y="605" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">o-,β,</text>
+<text x="1180" y="622" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-muscle* IF:</text>
+<rect x="1298" y="553" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): IF: 1:500</title></rect>
+<text x="1305" y="571" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">IF: 1:500</text>
+<rect x="1423" y="553" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Mouse monoclonal (IgG1), clone TM311</title></rect>
+<text x="1430" y="571" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="1430" y="588" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal</text>
+<text x="1430" y="605" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(IgG1), clone</text>
+<text x="1430" y="622" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">TM311</text>
+<rect x="1548" y="553" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Sigma-Aldrio</title></rect>
+<text x="1555" y="571" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Sigma-Aldrio</text>
+<rect x="1673" y="553" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: [81</title></rect>
+<text x="1680" y="571" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[81</text>
+<rect x="923" y="641" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): C4 Actin</title></rect>
+<text x="930" y="659" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">C4 Actin</text>
+<rect x="1048" y="641" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 0</title></rect>
+<text x="1055" y="659" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0</text>
+<rect x="1173" y="641" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Actin</title></rect>
+<text x="1180" y="659" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Actin</text>
+<rect x="1298" y="641" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB: 1:5000</title></rect>
+<text x="1305" y="659" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB: 1:5000</text>
+<rect x="1423" y="641" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse monoclonal (lgGlk;</title></rect>
+<text x="1430" y="659" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="1430" y="676" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal</text>
+<text x="1430" y="693" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(lgGlk;</text>
+<rect x="1548" y="641" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Millipore</title></rect>
+<text x="1555" y="659" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Millipore</text>
+<rect x="1673" y="641" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: [821</title></rect>
+<text x="1680" y="659" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[821</text>
+<rect x="923" y="712" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: α-actinir</title></rect>
+<text x="930" y="730" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">α-actinir</text>
+<rect x="1048" y="712" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1</title></rect>
+<text x="1055" y="730" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1</text>
+<rect x="1173" y="712" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1-actinin 1-4</title></rect>
+<text x="1180" y="730" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1-actinin 1-4</text>
+<rect x="1298" y="712" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB: 1:200</title></rect>
+<text x="1305" y="730" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB: 1:200</text>
+<rect x="1423" y="712" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Rabit polyclonal (H-300)</title></rect>
+<text x="1430" y="730" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Rabit</text>
+<text x="1430" y="747" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">polyclonal</text>
+<text x="1430" y="764" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(H-300)</text>
+<rect x="1548" y="712" width="125" height="71" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Santa Cruz Biotechnolog</title></rect>
+<text x="1555" y="730" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Santa Cruz</text>
+<text x="1555" y="747" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Biotechnolog</text>
+<rect x="1673" y="712" width="125" height="71" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [83]</title></rect>
+<text x="1680" y="730" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[83]</text>
+<rect x="923" y="783" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: HIF-10</title></rect>
+<text x="930" y="801" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">HIF-10</text>
+<rect x="1048" y="783" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: °</title></rect>
+<text x="1055" y="801" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">°</text>
+<rect x="1173" y="783" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: HIF-1a</title></rect>
+<text x="1180" y="801" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">HIF-1a</text>
+<rect x="1298" y="783" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB: 1:500</title></rect>
+<text x="1305" y="801" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB: 1:500</text>
+<rect x="1423" y="783" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse monoclonal (lgGl; clone54)</title></rect>
+<text x="1430" y="801" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse</text>
+<text x="1430" y="818" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">monoclonal</text>
+<text x="1430" y="835" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">(lgGl;</text>
+<text x="1430" y="852" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">clone54)</text>
+<rect x="1548" y="783" width="125" height="88" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): BD Biosciences</title></rect>
+<text x="1555" y="801" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">BD</text>
+<text x="1555" y="818" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Biosciences</text>
+<rect x="1673" y="783" width="125" height="88" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: [20</title></rect>
+<text x="1680" y="801" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[20</text>
+<rect x="923" y="871" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: HIF-20</title></rect>
+<text x="930" y="889" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">HIF-20</text>
+<rect x="1048" y="871" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: ”</title></rect>
+<text x="1055" y="889" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">”</text>
+<rect x="1173" y="871" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): HIF-2α</title></rect>
+<text x="1180" y="889" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">HIF-2α</text>
+<rect x="1298" y="871" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB: 1:500</title></rect>
+<text x="1305" y="889" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB: 1:500</text>
+<rect x="1423" y="871" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Rabit polyclonal</title></rect>
+<text x="1430" y="889" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Rabit</text>
+<text x="1430" y="906" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">polyclonal</text>
+<rect x="1548" y="871" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Novus Biologicals</title></rect>
+<text x="1555" y="889" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Novus</text>
+<text x="1555" y="906" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Biologicals</text>
+<rect x="1673" y="871" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [84]</title></rect>
+<text x="1680" y="889" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[84]</text>
+<rect x="923" y="925" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): GAM-HRP</title></rect>
+<text x="930" y="943" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">GAM-HRP</text>
+<rect x="1048" y="925" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2</title></rect>
+<text x="1055" y="943" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2</text>
+<rect x="1173" y="925" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse (H + L</title></rect>
+<text x="1180" y="943" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse (H + L</text>
+<rect x="1298" y="925" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): WB: 1:5000</title></rect>
+<text x="1305" y="943" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB: 1:5000</text>
+<rect x="1423" y="925" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: joat polyclonal</title></rect>
+<text x="1430" y="943" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">joat</text>
+<text x="1430" y="960" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">polyclonal</text>
+<rect x="1548" y="925" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Bio-Rad</title></rect>
+<text x="1555" y="943" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Bio-Rad</text>
+<rect x="1673" y="925" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: [85</title></rect>
+<text x="1680" y="943" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[85</text>
+<rect x="923" y="979" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): GAR-HRP</title></rect>
+<text x="930" y="997" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">GAR-HRP</text>
+<rect x="1048" y="979" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2</title></rect>
+<text x="1055" y="997" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2</text>
+<rect x="1173" y="979" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Rabbit (H + L)</title></rect>
+<text x="1180" y="997" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Rabbit (H +</text>
+<text x="1180" y="1014" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">L)</text>
+<rect x="1298" y="979" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: WB: 1:500C</title></rect>
+<text x="1305" y="997" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">WB: 1:500C</text>
+<rect x="1423" y="979" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Goat polyclonal</title></rect>
+<text x="1430" y="997" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Goat</text>
+<text x="1430" y="1014" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">polyclonal</text>
+<rect x="1548" y="979" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: io-Rad</title></rect>
+<text x="1555" y="997" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">io-Rad</text>
+<rect x="1673" y="979" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [85]</title></rect>
+<text x="1680" y="997" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[85]</text>
+<rect x="923" y="1033" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Alexa Fluor*555 GA</title></rect>
+<text x="930" y="1051" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Alexa</text>
+<text x="930" y="1068" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Fluor*555 GA</text>
+<rect x="1048" y="1033" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2</title></rect>
+<text x="1055" y="1051" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2</text>
+<rect x="1173" y="1033" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Mouse (H + L</title></rect>
+<text x="1180" y="1051" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Mouse (H + L</text>
+<rect x="1298" y="1033" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): IF: 1:1000</title></rect>
+<text x="1305" y="1051" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">IF: 1:1000</text>
+<rect x="1423" y="1033" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Goat polyclonal</title></rect>
+<text x="1430" y="1051" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Goat</text>
+<text x="1430" y="1068" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">polyclonal</text>
+<rect x="1548" y="1033" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Molecular Probes</title></rect>
+<text x="1555" y="1051" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Molecular</text>
+<text x="1555" y="1068" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Probes</text>
+<rect x="1673" y="1033" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [86]</title></rect>
+<text x="1680" y="1051" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[86]</text>
+<rect x="923" y="1087" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: Alexa Fluor″488 GAR</title></rect>
+<text x="930" y="1105" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Alexa</text>
+<text x="930" y="1122" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Fluor″488 GAR</text>
+<rect x="1048" y="1087" width="125" height="54" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 2</title></rect>
+<text x="1055" y="1105" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2</text>
+<rect x="1173" y="1087" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Rabbit (H + L)</title></rect>
+<text x="1180" y="1105" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Rabbit (H +</text>
+<text x="1180" y="1122" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">L)</text>
+<rect x="1298" y="1087" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): IF: 1:1000</title></rect>
+<text x="1305" y="1105" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">IF: 1:1000</text>
+<rect x="1423" y="1087" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Goat polyclonal</title></rect>
+<text x="1430" y="1105" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Goat</text>
+<text x="1430" y="1122" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">polyclonal</text>
+<rect x="1548" y="1087" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Molecular Probes</title></rect>
+<text x="1555" y="1105" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Molecular</text>
+<text x="1555" y="1122" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Probes</text>
+<rect x="1673" y="1087" width="125" height="54" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): [86]</title></rect>
+<text x="1680" y="1105" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">[86]</text>
+<rect x="16" y="1221" width="13" height="13" fill="#D9F2E3" stroke="#18794E"/>
+<text x="35" y="1232" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Exact</text>
+<rect x="281" y="1221" width="13" height="13" fill="#FFF1C2" stroke="#A15C00"/>
+<text x="300" y="1232" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Text differs</text>
+<rect x="16" y="1241" width="13" height="13" fill="#FDE0DF" stroke="#B42318"/>
+<text x="35" y="1252" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Extra span</text>
+<rect x="281" y="1241" width="13" height="13" fill="#E8ECF1" stroke="#667085"/>
+<text x="300" y="1252" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Missing span</text></svg>

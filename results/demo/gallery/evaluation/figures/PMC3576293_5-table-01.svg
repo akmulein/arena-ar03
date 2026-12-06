@@ -1,0 +1,564 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1816" height="1011" viewBox="0 0 1816 1011"><rect width="1816" height="1011" fill="#FFFFFF"/><text x="16" y="27" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#243247">PMC3576293_5 / table pair 1</text>
+<text x="16" y="49" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Page TEDS: 0.9947  |  TEDS-Struct: 1.0000  |  Cell F1: 0.9710</text>
+<text x="16" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">Reference</text>
+<rect x="16" y="90" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): OBJECTID</title></rect>
+<text x="23" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">OBJECTID</text>
+<rect x="162" y="90" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): GVSU_ID</title></rect>
+<text x="169" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">GVSU_ID</text>
+<rect x="308" y="90" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Sample_Order</title></rect>
+<text x="315" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Sample_Order</text>
+<rect x="454" y="90" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Random_no</title></rect>
+<text x="461" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Random_no</text>
+<rect x="600" y="90" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Longitude</title></rect>
+<text x="607" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Longitude</text>
+<rect x="746" y="90" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Latitude</title></rect>
+<text x="753" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Latitude</text>
+<rect x="16" y="127" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 1</title></rect>
+<text x="23" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1</text>
+<rect x="162" y="127" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-31</title></rect>
+<text x="169" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-31</text>
+<rect x="308" y="127" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 1</title></rect>
+<text x="315" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1</text>
+<rect x="454" y="127" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.01149229844</title></rect>
+<text x="461" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.01149229844</text>
+<rect x="600" y="127" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.498970817</title></rect>
+<text x="607" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.498970817</text>
+<rect x="746" y="127" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076093979</title></rect>
+<text x="753" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076093979</text>
+<rect x="16" y="164" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 2</title></rect>
+<text x="23" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2</text>
+<rect x="162" y="164" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-34</title></rect>
+<text x="169" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-34</text>
+<rect x="308" y="164" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 2</title></rect>
+<text x="315" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2</text>
+<rect x="454" y="164" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.01827961793</title></rect>
+<text x="461" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.01827961793</text>
+<rect x="600" y="164" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.499270420</title></rect>
+<text x="607" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.499270420</text>
+<rect x="746" y="164" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076230928</title></rect>
+<text x="753" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076230928</text>
+<rect x="16" y="201" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 3</title></rect>
+<text x="23" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3</text>
+<rect x="162" y="201" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-18</title></rect>
+<text x="169" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-18</text>
+<rect x="308" y="201" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 3</title></rect>
+<text x="315" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3</text>
+<rect x="454" y="201" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.05403995752</title></rect>
+<text x="461" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.05403995752</text>
+<rect x="600" y="201" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.499427800</title></rect>
+<text x="607" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.499427800</text>
+<rect x="746" y="201" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.074163608</title></rect>
+<text x="753" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.074163608</text>
+<rect x="16" y="238" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 4</title></rect>
+<text x="23" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4</text>
+<rect x="162" y="238" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-25</title></rect>
+<text x="169" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-25</text>
+<rect x="308" y="238" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 4</title></rect>
+<text x="315" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4</text>
+<rect x="454" y="238" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.05975003586</title></rect>
+<text x="461" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.05975003586</text>
+<rect x="600" y="238" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.497521680</title></rect>
+<text x="607" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.497521680</text>
+<rect x="746" y="238" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.075499980</title></rect>
+<text x="753" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.075499980</text>
+<rect x="16" y="275" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 5</title></rect>
+<text x="23" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5</text>
+<rect x="162" y="275" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-43</title></rect>
+<text x="169" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-43</text>
+<rect x="308" y="275" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 5</title></rect>
+<text x="315" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5</text>
+<rect x="454" y="275" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.08377157472</title></rect>
+<text x="461" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.08377157472</text>
+<rect x="600" y="275" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.496706672</title></rect>
+<text x="607" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.496706672</text>
+<rect x="746" y="275" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076214581</title></rect>
+<text x="753" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076214581</text>
+<rect x="16" y="312" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 6</title></rect>
+<text x="23" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6</text>
+<rect x="162" y="312" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-32</title></rect>
+<text x="169" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-32</text>
+<rect x="308" y="312" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 6</title></rect>
+<text x="315" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6</text>
+<rect x="454" y="312" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.08571745333</title></rect>
+<text x="461" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.08571745333</text>
+<rect x="600" y="312" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.498367128</title></rect>
+<text x="607" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.498367128</text>
+<rect x="746" y="312" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.075961350</title></rect>
+<text x="753" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.075961350</text>
+<rect x="16" y="349" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 7</title></rect>
+<text x="23" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">7</text>
+<rect x="162" y="349" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-37</title></rect>
+<text x="169" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-37</text>
+<rect x="308" y="349" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 7</title></rect>
+<text x="315" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">7</text>
+<rect x="454" y="349" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.08664302715</title></rect>
+<text x="461" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.08664302715</text>
+<rect x="600" y="349" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.499569703</title></rect>
+<text x="607" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.499569703</text>
+<rect x="746" y="349" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.075585606</title></rect>
+<text x="753" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.075585606</text>
+<rect x="16" y="386" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 8</title></rect>
+<text x="23" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">8</text>
+<rect x="162" y="386" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-56</title></rect>
+<text x="169" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-56</text>
+<rect x="308" y="386" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 8</title></rect>
+<text x="315" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">8</text>
+<rect x="454" y="386" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.12194280027</title></rect>
+<text x="461" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.12194280027</text>
+<rect x="600" y="386" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.498046910</title></rect>
+<text x="607" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.498046910</text>
+<rect x="746" y="386" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076895770</title></rect>
+<text x="753" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076895770</text>
+<rect x="16" y="423" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 9</title></rect>
+<text x="23" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">9</text>
+<rect x="162" y="423" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-39</title></rect>
+<text x="169" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-39</text>
+<rect x="308" y="423" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 9</title></rect>
+<text x="315" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">9</text>
+<rect x="454" y="423" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.14165299621</title></rect>
+<text x="461" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.14165299621</text>
+<rect x="600" y="423" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.499963138</title></rect>
+<text x="607" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.499963138</text>
+<rect x="746" y="423" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.075850242</title></rect>
+<text x="753" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.075850242</text>
+<rect x="16" y="460" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 10</title></rect>
+<text x="23" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">10</text>
+<rect x="162" y="460" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-52</title></rect>
+<text x="169" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-52</text>
+<rect x="308" y="460" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 10</title></rect>
+<text x="315" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">10</text>
+<rect x="454" y="460" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.19335796388</title></rect>
+<text x="461" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.19335796388</text>
+<rect x="600" y="460" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.498023657</title></rect>
+<text x="607" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.498023657</text>
+<rect x="746" y="460" width="146" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 19.076108015</title></rect>
+<text x="753" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076108015</text>
+<rect x="16" y="497" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 11</title></rect>
+<text x="23" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">11</text>
+<rect x="162" y="497" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-33</title></rect>
+<text x="169" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-33</text>
+<rect x="308" y="497" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 11</title></rect>
+<text x="315" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">11</text>
+<rect x="454" y="497" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.19348332138</title></rect>
+<text x="461" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.19348332138</text>
+<rect x="600" y="497" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.499451467</title></rect>
+<text x="607" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.499451467</text>
+<rect x="746" y="497" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076067500</title></rect>
+<text x="753" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076067500</text>
+<rect x="16" y="534" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 12</title></rect>
+<text x="23" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">12</text>
+<rect x="162" y="534" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-17</title></rect>
+<text x="169" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-17</text>
+<rect x="308" y="534" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 12</title></rect>
+<text x="315" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">12</text>
+<rect x="454" y="534" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.19705891490</title></rect>
+<text x="461" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.19705891490</text>
+<rect x="600" y="534" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.499290284</title></rect>
+<text x="607" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.499290284</text>
+<rect x="746" y="534" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.074004758</title></rect>
+<text x="753" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.074004758</text>
+<rect x="16" y="571" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 13</title></rect>
+<text x="23" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">13</text>
+<rect x="162" y="571" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-6</title></rect>
+<text x="169" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-6</text>
+<rect x="308" y="571" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 13</title></rect>
+<text x="315" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">13</text>
+<rect x="454" y="571" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.19907687246</title></rect>
+<text x="461" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.19907687246</text>
+<rect x="600" y="571" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.498054155</title></rect>
+<text x="607" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.498054155</text>
+<rect x="746" y="571" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.074578809</title></rect>
+<text x="753" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.074578809</text>
+<rect x="16" y="608" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 14</title></rect>
+<text x="23" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">14</text>
+<rect x="162" y="608" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-46</title></rect>
+<text x="169" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-46</text>
+<rect x="308" y="608" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 14</title></rect>
+<text x="315" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">14</text>
+<rect x="454" y="608" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.21060435716</title></rect>
+<text x="461" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.21060435716</text>
+<rect x="600" y="608" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.496620005</title></rect>
+<text x="607" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.496620005</text>
+<rect x="746" y="608" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076746775</title></rect>
+<text x="753" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076746775</text>
+<rect x="16" y="645" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 15</title></rect>
+<text x="23" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">15</text>
+<rect x="162" y="645" width="146" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: H-1-7</title></rect>
+<text x="169" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-7</text>
+<rect x="308" y="645" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 15</title></rect>
+<text x="315" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">15</text>
+<rect x="454" y="645" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.25007727144</title></rect>
+<text x="461" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.25007727144</text>
+<rect x="600" y="645" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.497646039</title></rect>
+<text x="607" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.497646039</text>
+<rect x="746" y="645" width="146" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 19.073284607</title></rect>
+<text x="753" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.073284607</text>
+<rect x="16" y="682" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 16</title></rect>
+<text x="23" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">16</text>
+<rect x="162" y="682" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-44</title></rect>
+<text x="169" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-44</text>
+<rect x="308" y="682" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 16</title></rect>
+<text x="315" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">16</text>
+<rect x="454" y="682" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.26452753465</title></rect>
+<text x="461" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.26452753465</text>
+<rect x="600" y="682" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.497272413</title></rect>
+<text x="607" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.497272413</text>
+<rect x="746" y="682" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076373471</title></rect>
+<text x="753" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076373471</text>
+<rect x="16" y="719" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 17</title></rect>
+<text x="23" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">17</text>
+<rect x="162" y="719" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-45</title></rect>
+<text x="169" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-45</text>
+<rect x="308" y="719" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 17</title></rect>
+<text x="315" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">17</text>
+<rect x="454" y="719" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.27173287408</title></rect>
+<text x="461" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.27173287408</text>
+<rect x="600" y="719" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.497747780</title></rect>
+<text x="607" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.497747780</text>
+<rect x="746" y="719" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076187511</title></rect>
+<text x="753" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076187511</text>
+<rect x="16" y="756" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 18</title></rect>
+<text x="23" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">18</text>
+<rect x="162" y="756" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-13</title></rect>
+<text x="169" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-13</text>
+<rect x="308" y="756" width="146" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 18</title></rect>
+<text x="315" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">18</text>
+<rect x="454" y="756" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.27507139853</title></rect>
+<text x="461" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.27507139853</text>
+<rect x="600" y="756" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.497780219</title></rect>
+<text x="607" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.497780219</text>
+<rect x="746" y="756" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.074519407</title></rect>
+<text x="753" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.074519407</text>
+<rect x="16" y="793" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19</title></rect>
+<text x="23" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19</text>
+<rect x="162" y="793" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-26</title></rect>
+<text x="169" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-26</text>
+<rect x="308" y="793" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19</title></rect>
+<text x="315" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19</text>
+<rect x="454" y="793" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.28955065050</title></rect>
+<text x="461" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.28955065050</text>
+<rect x="600" y="793" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.497639192</title></rect>
+<text x="607" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.497639192</text>
+<rect x="746" y="793" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.075524139</title></rect>
+<text x="753" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.075524139</text>
+<rect x="16" y="830" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 20</title></rect>
+<text x="23" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">20</text>
+<rect x="162" y="830" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-62</title></rect>
+<text x="169" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-62</text>
+<rect x="308" y="830" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 20</title></rect>
+<text x="315" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">20</text>
+<rect x="454" y="830" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.29334220958</title></rect>
+<text x="461" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.29334220958</text>
+<rect x="600" y="830" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.496385904</title></rect>
+<text x="607" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.496385904</text>
+<rect x="746" y="830" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.077126559</title></rect>
+<text x="753" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.077126559</text>
+<rect x="16" y="867" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 21</title></rect>
+<text x="23" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">21</text>
+<rect x="162" y="867" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-5</title></rect>
+<text x="169" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-5</text>
+<rect x="308" y="867" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 21</title></rect>
+<text x="315" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">21</text>
+<rect x="454" y="867" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.29419897483</title></rect>
+<text x="461" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.29419897483</text>
+<rect x="600" y="867" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.497958235</title></rect>
+<text x="607" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.497958235</text>
+<rect x="746" y="867" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.074562629</title></rect>
+<text x="753" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.074562629</text>
+<rect x="16" y="904" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 22</title></rect>
+<text x="23" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">22</text>
+<rect x="162" y="904" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-66</title></rect>
+<text x="169" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-66</text>
+<rect x="308" y="904" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 22</title></rect>
+<text x="315" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">22</text>
+<rect x="454" y="904" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.29790014023</title></rect>
+<text x="461" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.29790014023</text>
+<rect x="600" y="904" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.495913123</title></rect>
+<text x="607" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.495913123</text>
+<rect x="746" y="904" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076722700</title></rect>
+<text x="753" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076722700</text>
+<text x="924" y="78" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#243247">S08 prediction</text>
+<rect x="924" y="90" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): OBJECTID</title></rect>
+<text x="931" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">OBJECTID</text>
+<rect x="1070" y="90" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): GVSU_ID</title></rect>
+<text x="1077" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">GVSU_ID</text>
+<rect x="1216" y="90" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Sample_Order</title></rect>
+<text x="1223" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Sample_Order</text>
+<rect x="1362" y="90" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Random_no</title></rect>
+<text x="1369" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Random_no</text>
+<rect x="1508" y="90" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Longitude</title></rect>
+<text x="1515" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Longitude</text>
+<rect x="1654" y="90" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): Latitude</title></rect>
+<text x="1661" y="108" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">Latitude</text>
+<rect x="924" y="127" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 1</title></rect>
+<text x="931" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1</text>
+<rect x="1070" y="127" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-31</title></rect>
+<text x="1077" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-31</text>
+<rect x="1216" y="127" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 1</title></rect>
+<text x="1223" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1</text>
+<rect x="1362" y="127" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.01149229844</title></rect>
+<text x="1369" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.01149229844</text>
+<rect x="1508" y="127" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.498970817</title></rect>
+<text x="1515" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.498970817</text>
+<rect x="1654" y="127" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076093979</title></rect>
+<text x="1661" y="145" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076093979</text>
+<rect x="924" y="164" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 2</title></rect>
+<text x="931" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2</text>
+<rect x="1070" y="164" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-34</title></rect>
+<text x="1077" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-34</text>
+<rect x="1216" y="164" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 2</title></rect>
+<text x="1223" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">2</text>
+<rect x="1362" y="164" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.01827961793</title></rect>
+<text x="1369" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.01827961793</text>
+<rect x="1508" y="164" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.499270420</title></rect>
+<text x="1515" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.499270420</text>
+<rect x="1654" y="164" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076230928</title></rect>
+<text x="1661" y="182" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076230928</text>
+<rect x="924" y="201" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 3</title></rect>
+<text x="931" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3</text>
+<rect x="1070" y="201" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-18</title></rect>
+<text x="1077" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-18</text>
+<rect x="1216" y="201" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 3</title></rect>
+<text x="1223" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">3</text>
+<rect x="1362" y="201" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.05403995752</title></rect>
+<text x="1369" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.05403995752</text>
+<rect x="1508" y="201" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.499427800</title></rect>
+<text x="1515" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.499427800</text>
+<rect x="1654" y="201" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.074163608</title></rect>
+<text x="1661" y="219" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.074163608</text>
+<rect x="924" y="238" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 4</title></rect>
+<text x="931" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4</text>
+<rect x="1070" y="238" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-25</title></rect>
+<text x="1077" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-25</text>
+<rect x="1216" y="238" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 4</title></rect>
+<text x="1223" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">4</text>
+<rect x="1362" y="238" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.05975003586</title></rect>
+<text x="1369" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.05975003586</text>
+<rect x="1508" y="238" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.497521680</title></rect>
+<text x="1515" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.497521680</text>
+<rect x="1654" y="238" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.075499980</title></rect>
+<text x="1661" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.075499980</text>
+<rect x="924" y="275" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 5</title></rect>
+<text x="931" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5</text>
+<rect x="1070" y="275" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-43</title></rect>
+<text x="1077" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-43</text>
+<rect x="1216" y="275" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 5</title></rect>
+<text x="1223" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">5</text>
+<rect x="1362" y="275" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.08377157472</title></rect>
+<text x="1369" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.08377157472</text>
+<rect x="1508" y="275" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.496706672</title></rect>
+<text x="1515" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.496706672</text>
+<rect x="1654" y="275" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076214581</title></rect>
+<text x="1661" y="293" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076214581</text>
+<rect x="924" y="312" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 6</title></rect>
+<text x="931" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6</text>
+<rect x="1070" y="312" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-32</title></rect>
+<text x="1077" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-32</text>
+<rect x="1216" y="312" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 6</title></rect>
+<text x="1223" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">6</text>
+<rect x="1362" y="312" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.08571745333</title></rect>
+<text x="1369" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.08571745333</text>
+<rect x="1508" y="312" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.498367128</title></rect>
+<text x="1515" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.498367128</text>
+<rect x="1654" y="312" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.075961350</title></rect>
+<text x="1661" y="330" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.075961350</text>
+<rect x="924" y="349" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 7</title></rect>
+<text x="931" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">7</text>
+<rect x="1070" y="349" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-37</title></rect>
+<text x="1077" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-37</text>
+<rect x="1216" y="349" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 7</title></rect>
+<text x="1223" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">7</text>
+<rect x="1362" y="349" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.08664302715</title></rect>
+<text x="1369" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.08664302715</text>
+<rect x="1508" y="349" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.499569703</title></rect>
+<text x="1515" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.499569703</text>
+<rect x="1654" y="349" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.075585606</title></rect>
+<text x="1661" y="367" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.075585606</text>
+<rect x="924" y="386" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 8</title></rect>
+<text x="931" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">8</text>
+<rect x="1070" y="386" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-56</title></rect>
+<text x="1077" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-56</text>
+<rect x="1216" y="386" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 8</title></rect>
+<text x="1223" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">8</text>
+<rect x="1362" y="386" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.12194280027</title></rect>
+<text x="1369" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.12194280027</text>
+<rect x="1508" y="386" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.498046910</title></rect>
+<text x="1515" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.498046910</text>
+<rect x="1654" y="386" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076895770</title></rect>
+<text x="1661" y="404" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076895770</text>
+<rect x="924" y="423" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 9</title></rect>
+<text x="931" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">9</text>
+<rect x="1070" y="423" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-39</title></rect>
+<text x="1077" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-39</text>
+<rect x="1216" y="423" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 9</title></rect>
+<text x="1223" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">9</text>
+<rect x="1362" y="423" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.14165299621</title></rect>
+<text x="1369" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.14165299621</text>
+<rect x="1508" y="423" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.499963138</title></rect>
+<text x="1515" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.499963138</text>
+<rect x="1654" y="423" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.075850242</title></rect>
+<text x="1661" y="441" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.075850242</text>
+<rect x="924" y="460" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 10</title></rect>
+<text x="931" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">10</text>
+<rect x="1070" y="460" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-52</title></rect>
+<text x="1077" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-52</text>
+<rect x="1216" y="460" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 10</title></rect>
+<text x="1223" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">10</text>
+<rect x="1362" y="460" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.19335796388</title></rect>
+<text x="1369" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.19335796388</text>
+<rect x="1508" y="460" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.498023657</title></rect>
+<text x="1515" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.498023657</text>
+<rect x="1654" y="460" width="146" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 9.076108015</title></rect>
+<text x="1661" y="478" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">9.076108015</text>
+<rect x="924" y="497" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 11</title></rect>
+<text x="931" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">11</text>
+<rect x="1070" y="497" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-33</title></rect>
+<text x="1077" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-33</text>
+<rect x="1216" y="497" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 11</title></rect>
+<text x="1223" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">11</text>
+<rect x="1362" y="497" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.19348332138</title></rect>
+<text x="1369" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.19348332138</text>
+<rect x="1508" y="497" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.499451467</title></rect>
+<text x="1515" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.499451467</text>
+<rect x="1654" y="497" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076067500</title></rect>
+<text x="1661" y="515" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076067500</text>
+<rect x="924" y="534" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 12</title></rect>
+<text x="931" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">12</text>
+<rect x="1070" y="534" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-17</title></rect>
+<text x="1077" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-17</text>
+<rect x="1216" y="534" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 12</title></rect>
+<text x="1223" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">12</text>
+<rect x="1362" y="534" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.19705891490</title></rect>
+<text x="1369" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.19705891490</text>
+<rect x="1508" y="534" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.499290284</title></rect>
+<text x="1515" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.499290284</text>
+<rect x="1654" y="534" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.074004758</title></rect>
+<text x="1661" y="552" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.074004758</text>
+<rect x="924" y="571" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 13</title></rect>
+<text x="931" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">13</text>
+<rect x="1070" y="571" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-6</title></rect>
+<text x="1077" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-6</text>
+<rect x="1216" y="571" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 13</title></rect>
+<text x="1223" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">13</text>
+<rect x="1362" y="571" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.19907687246</title></rect>
+<text x="1369" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.19907687246</text>
+<rect x="1508" y="571" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.498054155</title></rect>
+<text x="1515" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.498054155</text>
+<rect x="1654" y="571" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.074578809</title></rect>
+<text x="1661" y="589" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.074578809</text>
+<rect x="924" y="608" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 14</title></rect>
+<text x="931" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">14</text>
+<rect x="1070" y="608" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-46</title></rect>
+<text x="1077" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-46</text>
+<rect x="1216" y="608" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 14</title></rect>
+<text x="1223" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">14</text>
+<rect x="1362" y="608" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.21060435716</title></rect>
+<text x="1369" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.21060435716</text>
+<rect x="1508" y="608" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.496620005</title></rect>
+<text x="1515" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.496620005</text>
+<rect x="1654" y="608" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076746775</title></rect>
+<text x="1661" y="626" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076746775</text>
+<rect x="924" y="645" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 15</title></rect>
+<text x="931" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">15</text>
+<rect x="1070" y="645" width="146" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: H1-7</title></rect>
+<text x="1077" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H1-7</text>
+<rect x="1216" y="645" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 15</title></rect>
+<text x="1223" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">15</text>
+<rect x="1362" y="645" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.25007727144</title></rect>
+<text x="1369" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.25007727144</text>
+<rect x="1508" y="645" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.497646039</title></rect>
+<text x="1515" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.497646039</text>
+<rect x="1654" y="645" width="146" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 9.073284607</title></rect>
+<text x="1661" y="663" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">9.073284607</text>
+<rect x="924" y="682" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 16</title></rect>
+<text x="931" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">16</text>
+<rect x="1070" y="682" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-44</title></rect>
+<text x="1077" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-44</text>
+<rect x="1216" y="682" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 16</title></rect>
+<text x="1223" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">16</text>
+<rect x="1362" y="682" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.26452753465</title></rect>
+<text x="1369" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.26452753465</text>
+<rect x="1508" y="682" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.497272413</title></rect>
+<text x="1515" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.497272413</text>
+<rect x="1654" y="682" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076373471</title></rect>
+<text x="1661" y="700" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076373471</text>
+<rect x="924" y="719" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 17</title></rect>
+<text x="931" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">17</text>
+<rect x="1070" y="719" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-45</title></rect>
+<text x="1077" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-45</text>
+<rect x="1216" y="719" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 17</title></rect>
+<text x="1223" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">17</text>
+<rect x="1362" y="719" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.27173287408</title></rect>
+<text x="1369" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.27173287408</text>
+<rect x="1508" y="719" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.497747780</title></rect>
+<text x="1515" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.497747780</text>
+<rect x="1654" y="719" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076187511</title></rect>
+<text x="1661" y="737" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076187511</text>
+<rect x="924" y="756" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 18</title></rect>
+<text x="931" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">18</text>
+<rect x="1070" y="756" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-13</title></rect>
+<text x="1077" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-13</text>
+<rect x="1216" y="756" width="146" height="37" fill="#FFF1C2" stroke="#A15C00" stroke-width="0.8"><title>Same span, different text: 1B</title></rect>
+<text x="1223" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">1B</text>
+<rect x="1362" y="756" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.27507139853</title></rect>
+<text x="1369" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.27507139853</text>
+<rect x="1508" y="756" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.497780219</title></rect>
+<text x="1515" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.497780219</text>
+<rect x="1654" y="756" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.074519407</title></rect>
+<text x="1661" y="774" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.074519407</text>
+<rect x="924" y="793" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19</title></rect>
+<text x="931" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19</text>
+<rect x="1070" y="793" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-26</title></rect>
+<text x="1077" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-26</text>
+<rect x="1216" y="793" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19</title></rect>
+<text x="1223" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19</text>
+<rect x="1362" y="793" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.28955065050</title></rect>
+<text x="1369" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.28955065050</text>
+<rect x="1508" y="793" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.497639192</title></rect>
+<text x="1515" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.497639192</text>
+<rect x="1654" y="793" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.075524139</title></rect>
+<text x="1661" y="811" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.075524139</text>
+<rect x="924" y="830" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 20</title></rect>
+<text x="931" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">20</text>
+<rect x="1070" y="830" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-62</title></rect>
+<text x="1077" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-62</text>
+<rect x="1216" y="830" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 20</title></rect>
+<text x="1223" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">20</text>
+<rect x="1362" y="830" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.29334220958</title></rect>
+<text x="1369" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.29334220958</text>
+<rect x="1508" y="830" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.496385904</title></rect>
+<text x="1515" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.496385904</text>
+<rect x="1654" y="830" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.077126559</title></rect>
+<text x="1661" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.077126559</text>
+<rect x="924" y="867" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 21</title></rect>
+<text x="931" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">21</text>
+<rect x="1070" y="867" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-5</title></rect>
+<text x="1077" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-5</text>
+<rect x="1216" y="867" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 21</title></rect>
+<text x="1223" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">21</text>
+<rect x="1362" y="867" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.29419897483</title></rect>
+<text x="1369" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.29419897483</text>
+<rect x="1508" y="867" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.497958235</title></rect>
+<text x="1515" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.497958235</text>
+<rect x="1654" y="867" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.074562629</title></rect>
+<text x="1661" y="885" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.074562629</text>
+<rect x="924" y="904" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 22</title></rect>
+<text x="931" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">22</text>
+<rect x="1070" y="904" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): H-1-66</title></rect>
+<text x="1077" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">H-1-66</text>
+<rect x="1216" y="904" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 22</title></rect>
+<text x="1223" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">22</text>
+<rect x="1362" y="904" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 0.29790014023</title></rect>
+<text x="1369" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">0.29790014023</text>
+<rect x="1508" y="904" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): -72.495913123</title></rect>
+<text x="1515" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">-72.495913123</text>
+<rect x="1654" y="904" width="146" height="37" fill="#D9F2E3" stroke="#18794E" stroke-width="0.8"><title>Exact cell (span + normalized text): 19.076722700</title></rect>
+<text x="1661" y="922" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#243247">19.076722700</text>
+<rect x="16" y="970" width="13" height="13" fill="#D9F2E3" stroke="#18794E"/>
+<text x="35" y="981" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Exact</text>
+<rect x="281" y="970" width="13" height="13" fill="#FFF1C2" stroke="#A15C00"/>
+<text x="300" y="981" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Text differs</text>
+<rect x="16" y="990" width="13" height="13" fill="#FDE0DF" stroke="#B42318"/>
+<text x="35" y="1001" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Extra span</text>
+<rect x="281" y="990" width="13" height="13" fill="#E8ECF1" stroke="#667085"/>
+<text x="300" y="1001" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#243247">Missing span</text></svg>

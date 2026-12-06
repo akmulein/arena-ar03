@@ -1,418 +1,127 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="856.8pt" height="511.05pt" viewBox="0 0 856.8 511.05" xmlns="http://www.w3.org/2000/svg" version="1.1">
- <metadata>
-  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
-   <cc:Work>
-    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-03</dc:date>
-    <dc:format>image/svg+xml</dc:format>
-    <dc:creator>
-     <cc:Agent>
-      <dc:title>AR-03 project</dc:title>
-     </cc:Agent>
-    </dc:creator>
-   </cc:Work>
-  </rdf:RDF>
- </metadata>
- <defs>
-  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
- </defs>
- <g id="figure_1">
-  <g id="patch_1">
-   <path d="M 0 511.05 
-L 856.8 511.05 
-L 856.8 0 
-L 0 0 
-z
-" style="fill: #ffffff"/>
-  </g>
-  <g id="axes_1">
-   <g id="text_1">
-    <g id="patch_2">
-     <path d="M 53.093243 218.090591 
-L 84.584806 218.090591 
-Q 88.634806 218.090591 88.634806 214.040591 
-L 88.634806 195.252247 
-Q 88.634806 191.202247 84.584806 191.202247 
-L 53.093243 191.202247 
-Q 49.043243 191.202247 49.043243 195.252247 
-L 49.043243 214.040591 
-Q 49.043243 218.090591 53.093243 218.090591 
-z
-" style="fill: #7b8794; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(60.255978 202.090841)">S01</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(53.093243 212.168872)">0.7796</text>
-   </g>
-   <g id="patch_3">
-    <path d="M 96.837553 204.646419 
-Q 140.751206 204.646419 183.323219 204.646419 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-    <path d="M 179.323219 202.646419 
-L 183.323219 204.646419 
-L 179.323219 206.646419 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-   </g>
-   <g id="text_2">
-    <g id="patch_4">
-     <path d="M 196.917633 218.090591 
-L 228.409196 218.090591 
-Q 232.459196 218.090591 232.459196 214.040591 
-L 232.459196 195.252247 
-Q 232.459196 191.202247 228.409196 191.202247 
-L 196.917633 191.202247 
-Q 192.867633 191.202247 192.867633 195.252247 
-L 192.867633 214.040591 
-Q 192.867633 218.090591 196.917633 218.090591 
-z
-" style="fill: #336b87; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(204.080368 202.090841)">S02</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(196.917633 212.168872)">0.8086</text>
-   </g>
-   <g id="patch_5">
-    <path d="M 233.430782 185.862428 
-Q 284.576545 139.601316 334.727301 94.240183 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-    <path d="M 330.419156 95.440133 
-L 334.727301 94.240183 
-L 333.102374 98.40667 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-   </g>
-   <g id="text_3">
-    <g id="patch_6">
-     <path d="M 340.742024 88.002077 
-L 372.233586 88.002077 
-Q 376.283586 88.002077 376.283586 83.952077 
-L 376.283586 65.163734 
-Q 376.283586 61.113734 372.233586 61.113734 
-L 340.742024 61.113734 
-Q 336.692024 61.113734 336.692024 65.163734 
-L 336.692024 83.952077 
-Q 336.692024 88.002077 340.742024 88.002077 
-z
-" style="fill: #7b8794; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(347.904758 72.002327)">S03</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(340.742024 82.080359)">0.7066</text>
-   </g>
-   <g id="patch_7">
-    <path d="M 238.177672 193.107654 
-Q 284.5749 172.124612 329.749687 151.694416 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-    <path d="M 325.280939 151.520377 
-L 329.749687 151.694416 
-L 326.929207 155.164991 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-   </g>
-   <g id="text_4">
-    <g id="patch_8">
-     <path d="M 340.742024 153.046334 
-L 372.233586 153.046334 
-Q 376.283586 153.046334 376.283586 148.996334 
-L 376.283586 130.20799 
-Q 376.283586 126.15799 372.233586 126.15799 
-L 340.742024 126.15799 
-Q 336.692024 126.15799 336.692024 130.20799 
-L 336.692024 148.996334 
-Q 336.692024 153.046334 340.742024 153.046334 
-z
-" style="fill: #7b8794; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(347.904758 137.046584)">S04</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(340.742024 147.124615)">0.8065</text>
-   </g>
-   <g id="patch_9">
-    <path d="M 240.661943 204.646419 
-Q 284.575597 204.646419 327.147609 204.646419 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-    <path d="M 323.147609 202.646419 
-L 327.147609 204.646419 
-L 323.147609 206.646419 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-   </g>
-   <g id="text_5">
-    <g id="patch_10">
-     <path d="M 340.742024 218.090591 
-L 372.233586 218.090591 
-Q 376.283586 218.090591 376.283586 214.040591 
-L 376.283586 195.252247 
-Q 376.283586 191.202247 372.233586 191.202247 
-L 340.742024 191.202247 
-Q 336.692024 191.202247 336.692024 195.252247 
-L 336.692024 214.040591 
-Q 336.692024 218.090591 340.742024 218.090591 
-z
-" style="fill: #7b8794; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(347.904758 202.090841)">S05</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(340.742024 212.168872)">0.7990</text>
-   </g>
-   <g id="patch_11">
-    <path d="M 238.177672 216.185184 
-Q 284.5749 237.168226 329.749687 257.598422 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-    <path d="M 326.929207 254.127847 
-L 329.749687 257.598422 
-L 325.280939 257.772461 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-   </g>
-   <g id="text_6">
-    <g id="patch_12">
-     <path d="M 340.742024 283.134848 
-L 372.233586 283.134848 
-Q 376.283586 283.134848 376.283586 279.084848 
-L 376.283586 260.296504 
-Q 376.283586 256.246504 372.233586 256.246504 
-L 340.742024 256.246504 
-Q 336.692024 256.246504 336.692024 260.296504 
-L 336.692024 279.084848 
-Q 336.692024 283.134848 340.742024 283.134848 
-z
-" style="fill: #7b8794; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(347.904758 267.135098)">S06</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(340.742024 277.213129)">0.8185</text>
-   </g>
-   <g id="patch_13">
-    <path d="M 384.486333 269.690676 
-Q 428.399987 269.690676 470.971999 269.690676 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-    <path d="M 466.971999 267.690676 
-L 470.971999 269.690676 
-L 466.971999 271.690676 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-   </g>
-   <g id="text_7">
-    <g id="patch_14">
-     <path d="M 484.566414 283.134848 
-L 516.057976 283.134848 
-Q 520.107976 283.134848 520.107976 279.084848 
-L 520.107976 260.296504 
-Q 520.107976 256.246504 516.057976 256.246504 
-L 484.566414 256.246504 
-Q 480.516414 256.246504 480.516414 260.296504 
-L 480.516414 279.084848 
-Q 480.516414 283.134848 484.566414 283.134848 
-z
-" style="fill: #336b87; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(491.729148 267.135098)">S07</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(484.566414 277.213129)">0.8346</text>
-   </g>
-   <g id="patch_15">
-    <path d="M 516.923017 247.154056 
-Q 572.222757 172.126507 626.726484 98.178942 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-    <path d="M 622.743291 100.212207 
-L 626.726484 98.178942 
-L 625.96318 102.585456 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-   </g>
-   <g id="text_8">
-    <g id="patch_16">
-     <path d="M 628.390804 88.002077 
-L 659.882367 88.002077 
-Q 663.932367 88.002077 663.932367 83.952077 
-L 663.932367 65.163734 
-Q 663.932367 61.113734 659.882367 61.113734 
-L 628.390804 61.113734 
-Q 624.340804 61.113734 624.340804 65.163734 
-L 624.340804 83.952077 
-Q 624.340804 88.002077 628.390804 88.002077 
-z
-" style="fill: #167d59; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(635.553538 72.002327)">S08</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(628.390804 82.080359)">0.8353</text>
-   </g>
-   <g id="patch_17">
-    <path d="M 521.079563 250.906685 
-Q 572.225326 204.645573 622.376082 159.28444 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-    <path d="M 618.067936 160.48439 
-L 622.376082 159.28444 
-L 620.751155 163.450926 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-   </g>
-   <g id="text_9">
-    <g id="patch_18">
-     <path d="M 628.390804 153.046334 
-L 659.882367 153.046334 
-Q 663.932367 153.046334 663.932367 148.996334 
-L 663.932367 130.20799 
-Q 663.932367 126.15799 659.882367 126.15799 
-L 628.390804 126.15799 
-Q 624.340804 126.15799 624.340804 130.20799 
-L 624.340804 148.996334 
-Q 624.340804 153.046334 628.390804 153.046334 
-z
-" style="fill: #336b87; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(635.553538 137.046584)">S09</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(628.390804 147.124615)">0.8347</text>
-   </g>
-   <g id="patch_19">
-    <path d="M 672.135114 74.557905 
-Q 716.048767 74.557905 758.62078 74.557905 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-    <path d="M 754.62078 72.557905 
-L 758.62078 74.557905 
-L 754.62078 76.557905 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-   </g>
-   <g id="text_10">
-    <g id="patch_20">
-     <path d="M 772.215194 88.002077 
-L 803.706757 88.002077 
-Q 807.756757 88.002077 807.756757 83.952077 
-L 807.756757 65.163734 
-Q 807.756757 61.113734 803.706757 61.113734 
-L 772.215194 61.113734 
-Q 768.165194 61.113734 768.165194 65.163734 
-L 768.165194 83.952077 
-Q 768.165194 88.002077 772.215194 88.002077 
-z
-" style="fill: #7b8794; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(779.377929 72.002327)">S10</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(772.215194 82.080359)">0.8337</text>
-   </g>
-   <g id="patch_21">
-    <path d="M 525.826452 258.15191 
-Q 572.22368 237.168868 617.398467 216.738673 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-    <path d="M 612.929719 216.564634 
-L 617.398467 216.738673 
-L 614.577988 220.209248 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-   </g>
-   <g id="text_11">
-    <g id="patch_22">
-     <path d="M 628.390804 218.090591 
-L 659.882367 218.090591 
-Q 663.932367 218.090591 663.932367 214.040591 
-L 663.932367 195.252247 
-Q 663.932367 191.202247 659.882367 191.202247 
-L 628.390804 191.202247 
-Q 624.340804 191.202247 624.340804 195.252247 
-L 624.340804 214.040591 
-Q 624.340804 218.090591 628.390804 218.090591 
-z
-" style="fill: #7b8794; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(635.553538 202.090841)">S11</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(628.390804 212.168872)">0.8267</text>
-   </g>
-   <g id="patch_23">
-    <path d="M 528.310724 269.690676 
-Q 572.224377 269.690676 614.79639 269.690676 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-    <path d="M 610.79639 267.690676 
-L 614.79639 269.690676 
-L 610.79639 271.690676 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-   </g>
-   <g id="text_12">
-    <g id="patch_24">
-     <path d="M 628.390804 283.134848 
-L 659.882367 283.134848 
-Q 663.932367 283.134848 663.932367 279.084848 
-L 663.932367 260.296504 
-Q 663.932367 256.246504 659.882367 256.246504 
-L 628.390804 256.246504 
-Q 624.340804 256.246504 624.340804 260.296504 
-L 624.340804 279.084848 
-Q 624.340804 283.134848 628.390804 283.134848 
-z
-" style="fill: #7b8794; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(635.553538 267.135098)">S12</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(628.390804 277.213129)">0.8327</text>
-   </g>
-   <g id="patch_25">
-    <path d="M 525.826452 281.229441 
-Q 572.22368 302.212483 617.398467 322.642679 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-    <path d="M 614.577988 319.172103 
-L 617.398467 322.642679 
-L 612.929719 322.816717 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-   </g>
-   <g id="text_13">
-    <g id="patch_26">
-     <path d="M 628.390804 348.179104 
-L 659.882367 348.179104 
-Q 663.932367 348.179104 663.932367 344.129104 
-L 663.932367 325.340761 
-Q 663.932367 321.290761 659.882367 321.290761 
-L 628.390804 321.290761 
-Q 624.340804 321.290761 624.340804 325.340761 
-L 624.340804 344.129104 
-Q 624.340804 348.179104 628.390804 348.179104 
-z
-" style="fill: #336b87; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(635.553538 332.179354)">S13</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(628.390804 342.257386)">0.8346</text>
-   </g>
-   <g id="patch_27">
-    <path d="M 521.079563 288.474666 
-Q 572.225326 334.735778 622.376082 380.096912 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-    <path d="M 620.751155 375.930425 
-L 622.376082 380.096912 
-L 618.067936 378.896961 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-   </g>
-   <g id="text_14">
-    <g id="patch_28">
-     <path d="M 628.390804 413.223361 
-L 659.882367 413.223361 
-Q 663.932367 413.223361 663.932367 409.173361 
-L 663.932367 390.385017 
-Q 663.932367 386.335017 659.882367 386.335017 
-L 628.390804 386.335017 
-Q 624.340804 386.335017 624.340804 390.385017 
-L 624.340804 409.173361 
-Q 624.340804 413.223361 628.390804 413.223361 
-z
-" style="fill: #7b8794; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(635.553538 397.223611)">S14</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(628.390804 407.301642)">0.7739</text>
-   </g>
-   <g id="patch_29">
-    <path d="M 516.923017 292.227296 
-Q 572.222757 367.254844 626.726484 441.202409 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-    <path d="M 625.96318 436.795895 
-L 626.726484 441.202409 
-L 622.743291 439.169144 
-" style="fill: none; stroke: #9aa6b2; stroke-width: 1.2; stroke-linecap: round"/>
-   </g>
-   <g id="text_15">
-    <g id="patch_30">
-     <path d="M 628.390804 478.267618 
-L 659.882367 478.267618 
-Q 663.932367 478.267618 663.932367 474.217618 
-L 663.932367 455.429274 
-Q 663.932367 451.379274 659.882367 451.379274 
-L 628.390804 451.379274 
-Q 624.340804 451.379274 624.340804 455.429274 
-L 624.340804 474.217618 
-Q 624.340804 478.267618 628.390804 478.267618 
-z
-" style="fill: #7b8794; stroke: #ffffff; stroke-linejoin: miter"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(635.553538 462.267868)">S15</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(628.390804 472.345899)">0.8153</text>
-   </g>
-   <g id="text_16">
-    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="428.4" y="16.5225" transform="rotate(-0 428.4 16.5225)">Родословная решений: зелёный — победитель, синий — финалисты; числа — public TEDS</text>
-   </g>
-  </g>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1510 950" width="1510" height="950">
+<rect width="1510" height="950" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#182b3a">
+<text x="26" y="32" font-size="25" text-anchor="start" font-weight="bold" fill="#182b3a">Родословная решений AR-03</text>
+<text x="26" y="60" font-size="14" text-anchor="start" font-weight="normal" fill="#182b3a">Стрелка: родитель → потомок. В узлах: мутация, public TEDS и Δ.</text>
+<text x="26" y="83" font-size="14" text-anchor="start" font-weight="normal" fill="#182b3a">Зелёный — путь к S08. Синяя рамка — другие финалисты. Красный Δ — ухудшение.</text>
+<text x="26" y="106" font-size="14" text-anchor="start" font-weight="normal" fill="#182b3a">Трейс: номер сессии и строки регистрации в part-001.jsonl.</text>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8395a5"/></marker></defs>
+<path d="M245 479.5 C263 479.5,256 479.5,272 479.5" fill="none" stroke="#087f5b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M492 479.5 C510 479.5,503 189.5,519 189.5" fill="none" stroke="#8395a5" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M492 479.5 C510 479.5,503 294.5,519 294.5" fill="none" stroke="#8395a5" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M492 479.5 C510 479.5,503 399.5,519 399.5" fill="none" stroke="#8395a5" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M492 479.5 C510 479.5,503 524.5,519 524.5" fill="none" stroke="#087f5b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M739 524.5 C757 524.5,750 524.5,766 524.5" fill="none" stroke="#087f5b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M986 524.5 C1004 524.5,997 524.5,1013 524.5" fill="none" stroke="#087f5b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M986 524.5 C1004 524.5,997 194.5,1013 194.5" fill="none" stroke="#8395a5" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M1233 524.5 C1251 524.5,1244 524.5,1260 524.5" fill="none" stroke="#8395a5" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M986 524.5 C1004 524.5,997 299.5,1013 299.5" fill="none" stroke="#8395a5" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M986 524.5 C1004 524.5,997 404.5,1013 404.5" fill="none" stroke="#8395a5" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M986 524.5 C1004 524.5,997 644.5,1013 644.5" fill="none" stroke="#8395a5" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M986 524.5 C1004 524.5,997 759.5,1013 759.5" fill="none" stroke="#8395a5" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M986 524.5 C1004 524.5,997 864.5,1013 864.5" fill="none" stroke="#8395a5" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="27" y="430" width="218" height="99" rx="7" fill="#f0f8f4" stroke="#087f5b" stroke-width="2"/>
+<text x="38" y="449" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S01</text>
+<text x="38" y="467" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Baseline</text>
+<text x="38" y="504" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.779644</text>
+<text x="38" y="521" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 07:56</text>
+<rect x="274" y="430" width="218" height="99" rx="7" fill="#f0f8f4" stroke="#087f5b" stroke-width="2"/>
+<text x="285" y="449" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S02</text>
+<text x="285" y="467" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Восстановление сетки</text>
+<text x="285" y="483" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Изоляция ошибок</text>
+<text x="285" y="504" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.808576</text>
+<text x="483" y="504" font-size="12" text-anchor="end" font-weight="normal" fill="#087f5b">+2.89 п.п.</text>
+<text x="285" y="521" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 07:87</text>
+<rect x="521" y="140" width="218" height="99" rx="7" fill="white" stroke="#a4b1bd" stroke-width="2"/>
+<text x="532" y="159" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S03</text>
+<text x="532" y="177" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Построчный OCR</text>
+<text x="532" y="193" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Удаление линий</text>
+<text x="532" y="214" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.706609</text>
+<text x="730" y="214" font-size="12" text-anchor="end" font-weight="normal" fill="#b42318">-10.20 п.п.</text>
+<text x="532" y="231" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 07:114</text>
+<rect x="521" y="245" width="218" height="99" rx="7" fill="white" stroke="#a4b1bd" stroke-width="2"/>
+<text x="532" y="264" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S04</text>
+<text x="532" y="282" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Построчный OCR</text>
+<text x="532" y="298" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Без удаления линий</text>
+<text x="532" y="319" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.806480</text>
+<text x="730" y="319" font-size="12" text-anchor="end" font-weight="normal" fill="#b42318">-0.21 п.п.</text>
+<text x="532" y="336" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 08:31</text>
+<rect x="521" y="350" width="218" height="99" rx="7" fill="white" stroke="#a4b1bd" stroke-width="2"/>
+<text x="532" y="369" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S05</text>
+<text x="532" y="387" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Расширение</text>
+<text x="532" y="403" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">вырезок ячеек</text>
+<text x="532" y="424" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.799010</text>
+<text x="730" y="424" font-size="12" text-anchor="end" font-weight="normal" fill="#b42318">-0.96 п.п.</text>
+<text x="532" y="441" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 13:89</text>
+<rect x="521" y="475" width="218" height="99" rx="7" fill="#f0f8f4" stroke="#087f5b" stroke-width="2"/>
+<text x="532" y="494" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S06</text>
+<text x="532" y="512" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Две вырезки</text>
+<text x="532" y="528" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Выбор по уверенности</text>
+<text x="532" y="549" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.818479</text>
+<text x="730" y="549" font-size="12" text-anchor="end" font-weight="normal" fill="#087f5b">+0.99 п.п.</text>
+<text x="532" y="566" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 13:127</text>
+<rect x="768" y="475" width="218" height="99" rx="7" fill="#f0f8f4" stroke="#087f5b" stroke-width="2"/>
+<text x="779" y="494" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S07</text>
+<text x="779" y="512" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Третий вариант</text>
+<text x="779" y="528" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Построчное чтение</text>
+<text x="779" y="549" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.834613</text>
+<text x="977" y="549" font-size="12" text-anchor="end" font-weight="normal" fill="#087f5b">+1.61 п.п.</text>
+<text x="779" y="566" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 13:155</text>
+<rect x="1015" y="475" width="218" height="99" rx="7" fill="#d5eee3" stroke="#087f5b" stroke-width="2"/>
+<text x="1026" y="494" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S08 · победитель</text>
+<text x="1026" y="512" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Строки расширенной</text>
+<text x="1026" y="528" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">вырезки</text>
+<text x="1026" y="549" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.835311</text>
+<text x="1224" y="549" font-size="12" text-anchor="end" font-weight="normal" fill="#087f5b">+0.07 п.п.</text>
+<text x="1026" y="566" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 13:181</text>
+<rect x="1015" y="145" width="218" height="99" rx="7" fill="white" stroke="#285b87" stroke-width="2"/>
+<text x="1026" y="164" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S09</text>
+<text x="1026" y="182" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Привязка вырезок</text>
+<text x="1026" y="198" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">к линиям таблицы</text>
+<text x="1026" y="219" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.834697</text>
+<text x="1224" y="219" font-size="12" text-anchor="end" font-weight="normal" fill="#087f5b">+0.01 п.п.</text>
+<text x="1026" y="236" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 13:219</text>
+<rect x="1262" y="475" width="218" height="99" rx="7" fill="white" stroke="#a4b1bd" stroke-width="2"/>
+<text x="1273" y="494" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S10</text>
+<text x="1273" y="512" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Масштабирование</text>
+<text x="1273" y="528" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">коротких ячеек</text>
+<text x="1273" y="549" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.833708</text>
+<text x="1471" y="549" font-size="12" text-anchor="end" font-weight="normal" fill="#b42318">-0.16 п.п.</text>
+<text x="1273" y="566" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 13:245</text>
+<rect x="1015" y="250" width="218" height="99" rx="7" fill="white" stroke="#a4b1bd" stroke-width="2"/>
+<text x="1026" y="269" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S11</text>
+<text x="1026" y="287" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Одностороннее</text>
+<text x="1026" y="303" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">расширение</text>
+<text x="1026" y="324" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.826697</text>
+<text x="1224" y="324" font-size="12" text-anchor="end" font-weight="normal" fill="#b42318">-0.79 п.п.</text>
+<text x="1026" y="341" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 13:277</text>
+<rect x="1015" y="355" width="218" height="99" rx="7" fill="white" stroke="#a4b1bd" stroke-width="2"/>
+<text x="1026" y="374" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S12</text>
+<text x="1026" y="392" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Согласие вариантов</text>
+<text x="1026" y="408" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">OCR</text>
+<text x="1026" y="429" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.832736</text>
+<text x="1224" y="429" font-size="12" text-anchor="end" font-weight="normal" fill="#b42318">-0.19 п.п.</text>
+<text x="1026" y="446" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 13:319</text>
+<rect x="1015" y="595" width="218" height="99" rx="7" fill="white" stroke="#285b87" stroke-width="2"/>
+<text x="1026" y="614" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S13</text>
+<text x="1026" y="632" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Повторное чтение</text>
+<text x="1026" y="648" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">пустых ячеек</text>
+<text x="1026" y="669" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.834631</text>
+<text x="1224" y="669" font-size="12" text-anchor="end" font-weight="normal" fill="#087f5b">+0.00 п.п.</text>
+<text x="1026" y="686" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 13:367</text>
+<rect x="1015" y="710" width="218" height="99" rx="7" fill="white" stroke="#a4b1bd" stroke-width="2"/>
+<text x="1026" y="729" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S14</text>
+<text x="1026" y="747" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Объединение ячеек</text>
+<text x="1026" y="763" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">по промежуткам</text>
+<text x="1026" y="784" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.773905</text>
+<text x="1224" y="784" font-size="12" text-anchor="end" font-weight="normal" fill="#b42318">-6.07 п.п.</text>
+<text x="1026" y="801" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 13:399</text>
+<rect x="1015" y="815" width="218" height="99" rx="7" fill="white" stroke="#a4b1bd" stroke-width="2"/>
+<text x="1026" y="834" font-size="14" text-anchor="start" font-weight="bold" fill="#182b3a">S15</text>
+<text x="1026" y="852" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">Строгие условия</text>
+<text x="1026" y="868" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">объединения</text>
+<text x="1026" y="889" font-size="12" text-anchor="start" font-weight="bold" fill="#182b3a">Public 0.815271</text>
+<text x="1224" y="889" font-size="12" text-anchor="end" font-weight="normal" fill="#b42318">-1.93 п.п.</text>
+<text x="1026" y="906" font-size="11" text-anchor="start" font-weight="normal" fill="#52657a">Трейс 13:433</text>
+</g>
 </svg>
