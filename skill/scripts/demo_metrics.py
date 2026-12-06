@@ -166,17 +166,15 @@ def run(args):
         records[page]["reference_sha256"] = digest(ref_path.read_bytes())
         answer_path = output / "answers" / f"{page}.json"
         answer_path.parent.mkdir(parents=True, exist_ok=True)
-        timing = {}
         if args.answers:
             shutil.copyfile(args.answers / f"{page}.json", answer_path)
         else:
-            result = command_json(ROOT / "skill/scripts/recognize.py", "--image", image,
-                                  "--output", answer_path, "--resources", args.resources)
-            timing = {"runner_seconds": result["runner_seconds"]}
+            command_json(ROOT / "skill/scripts/recognize.py", "--image", image,
+                         "--output", answer_path, "--resources", args.resources)
         answer = json.loads(answer_path.read_text())
         report, row = evaluate(page, answer, references[page])
         reports.append(report)
-        row.update(timing, answer_sha256=digest(answer_path.read_bytes()))
+        row.update(answer_sha256=digest(answer_path.read_bytes()))
         rows.append(row)
         write_json(output / "metrics" / f"{page}.json", row)
     write_json(output / "references/provenance.json", records)

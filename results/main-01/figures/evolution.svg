@@ -1,97 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 650" width="1240" height="650">
-<rect width="1240" height="650" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 700" width="1240" height="700">
+<rect width="1240" height="700" fill="white"/>
 <g font-family="DejaVu Sans, sans-serif" fill="#182b3a">
-<text x="32" y="35" font-size="25" text-anchor="start" font-weight="bold" fill="#182b3a">Эволюция качества и public AUC</text>
-<text x="32" y="60" font-size="15" text-anchor="start" font-weight="normal" fill="#182b3a">Фактические оценки и лучший public к каждому предложению</text>
-<text x="32" y="84" font-size="15" text-anchor="start" font-weight="normal" fill="#182b3a">AUC без S01 = 11.569880 (14 шагов), среднее = 0.826420</text>
-<path d="M80 520.0H1190" stroke="#e0e7ed"/>
-<text x="68" y="525.0" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.0</text>
-<path d="M80 438.0H1190" stroke="#e0e7ed"/>
-<text x="68" y="443.0" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.2</text>
-<path d="M80 356.0H1190" stroke="#e0e7ed"/>
-<text x="68" y="361.0" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.4</text>
-<path d="M80 274.0H1190" stroke="#e0e7ed"/>
-<text x="68" y="279.0" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.6</text>
-<path d="M80 192.0H1190" stroke="#e0e7ed"/>
-<text x="68" y="197.0" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.8</text>
-<path d="M80 110.0H1190" stroke="#e0e7ed"/>
-<text x="68" y="115.0" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">1.0</text>
-<rect x="154.000" y="188.484" width="74.000" height="331.516" fill="#d5eee3"/>
-<rect x="228.000" y="188.484" width="74.000" height="331.516" fill="#d5eee3"/>
-<rect x="302.000" y="188.484" width="74.000" height="331.516" fill="#d5eee3"/>
-<rect x="376.000" y="188.484" width="74.000" height="331.516" fill="#d5eee3"/>
-<rect x="450.000" y="184.424" width="74.000" height="335.576" fill="#d5eee3"/>
-<rect x="524.000" y="177.809" width="74.000" height="342.191" fill="#d5eee3"/>
-<rect x="598.000" y="177.523" width="74.000" height="342.477" fill="#d5eee3"/>
-<rect x="672.000" y="177.523" width="74.000" height="342.477" fill="#d5eee3"/>
-<rect x="746.000" y="177.523" width="74.000" height="342.477" fill="#d5eee3"/>
-<rect x="820.000" y="177.523" width="74.000" height="342.477" fill="#d5eee3"/>
-<rect x="894.000" y="177.523" width="74.000" height="342.477" fill="#d5eee3"/>
-<rect x="968.000" y="177.523" width="74.000" height="342.477" fill="#d5eee3"/>
-<rect x="1042.000" y="177.523" width="74.000" height="342.477" fill="#d5eee3"/>
-<rect x="1116.000" y="177.523" width="74.000" height="342.477" fill="#d5eee3"/>
-<path d="M80 110V520H1190" fill="none" stroke="#64748b"/>
-<text x="20" y="106" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">TEDS</text>
-<polyline points="117.000,190.253 191.000,187.340 265.000,242.229 339.000,192.485 413.000,188.788 487.000,179.829 561.000,176.609 635.000,176.294 709.000,176.899 783.000,176.584 857.000,181.267 931.000,177.165 1005.000,176.773 1079.000,202.165 1153.000,181.202" fill="none" stroke="#64748b" stroke-width="2.3"/>
-<circle cx="117.000" cy="190.253" r="4" fill="#64748b"><title>S01 train: 0.804262</title></circle>
-<circle cx="191.000" cy="187.340" r="4" fill="#64748b"><title>S02 train: 0.811367</title></circle>
-<circle cx="265.000" cy="242.229" r="4" fill="#64748b"><title>S03 train: 0.677489</title></circle>
-<circle cx="339.000" cy="192.485" r="4" fill="#64748b"><title>S04 train: 0.798816</title></circle>
-<circle cx="413.000" cy="188.788" r="4" fill="#64748b"><title>S05 train: 0.807834</title></circle>
-<circle cx="487.000" cy="179.829" r="4" fill="#64748b"><title>S06 train: 0.829686</title></circle>
-<circle cx="561.000" cy="176.609" r="4" fill="#64748b"><title>S07 train: 0.837538</title></circle>
-<circle cx="635.000" cy="176.294" r="4" fill="#64748b"><title>S08 train: 0.838307</title></circle>
-<circle cx="709.000" cy="176.899" r="4" fill="#64748b"><title>S09 train: 0.836832</title></circle>
-<circle cx="783.000" cy="176.584" r="4" fill="#64748b"><title>S10 train: 0.837601</title></circle>
-<circle cx="857.000" cy="181.267" r="4" fill="#64748b"><title>S11 train: 0.826179</title></circle>
-<circle cx="931.000" cy="177.165" r="4" fill="#64748b"><title>S12 train: 0.836182</title></circle>
-<circle cx="1005.000" cy="176.773" r="4" fill="#64748b"><title>S13 train: 0.837139</title></circle>
-<circle cx="1079.000" cy="202.165" r="4" fill="#64748b"><title>S14 train: 0.775206</title></circle>
-<circle cx="1153.000" cy="181.202" r="4" fill="#64748b"><title>S15 train: 0.826336</title></circle>
-<polyline points="117.000,200.346 191.000,188.484 265.000,230.290 339.000,189.343 413.000,192.406 487.000,184.424 561.000,177.809 635.000,177.523 709.000,177.774 783.000,178.180 857.000,181.054 931.000,178.578 1005.000,177.801 1079.000,202.699 1153.000,185.739" fill="none" stroke="#285b87" stroke-width="2.3"/>
-<circle cx="117.000" cy="200.346" r="4" fill="#285b87"><title>S01 public: 0.779644</title></circle>
-<circle cx="191.000" cy="188.484" r="4" fill="#285b87"><title>S02 public: 0.808576</title></circle>
-<circle cx="265.000" cy="230.290" r="4" fill="#285b87"><title>S03 public: 0.706609</title></circle>
-<circle cx="339.000" cy="189.343" r="4" fill="#285b87"><title>S04 public: 0.806480</title></circle>
-<circle cx="413.000" cy="192.406" r="4" fill="#285b87"><title>S05 public: 0.799010</title></circle>
-<circle cx="487.000" cy="184.424" r="4" fill="#285b87"><title>S06 public: 0.818479</title></circle>
-<circle cx="561.000" cy="177.809" r="4" fill="#285b87"><title>S07 public: 0.834613</title></circle>
-<circle cx="635.000" cy="177.523" r="4" fill="#285b87"><title>S08 public: 0.835311</title></circle>
-<circle cx="709.000" cy="177.774" r="4" fill="#285b87"><title>S09 public: 0.834697</title></circle>
-<circle cx="783.000" cy="178.180" r="4" fill="#285b87"><title>S10 public: 0.833708</title></circle>
-<circle cx="857.000" cy="181.054" r="4" fill="#285b87"><title>S11 public: 0.826697</title></circle>
-<circle cx="931.000" cy="178.578" r="4" fill="#285b87"><title>S12 public: 0.832736</title></circle>
-<circle cx="1005.000" cy="177.801" r="4" fill="#285b87"><title>S13 public: 0.834631</title></circle>
-<circle cx="1079.000" cy="202.699" r="4" fill="#285b87"><title>S14 public: 0.773905</title></circle>
-<circle cx="1153.000" cy="185.739" r="4" fill="#285b87"><title>S15 public: 0.815271</title></circle>
-<path d="M154.000 188.484 H228.000 V188.484 H302.000 V188.484 H376.000 V188.484 H450.000 V184.424 H524.000 V177.809 H598.000 V177.523 H672.000 V177.523 H746.000 V177.523 H820.000 V177.523 H894.000 V177.523 H968.000 V177.523 H1042.000 V177.523 H1116.000 V177.523 H1190.000" stroke="#087f5b" stroke-width="3" fill="none"/>
-<text x="117.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S01</text>
-<text x="191.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S02</text>
-<text x="265.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S03</text>
-<text x="339.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S04</text>
-<text x="413.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S05</text>
-<text x="487.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S06</text>
-<text x="561.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S07</text>
-<text x="635.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S08</text>
-<text x="709.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S09</text>
-<text x="783.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S10</text>
-<text x="857.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S11</text>
-<text x="931.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S12</text>
-<text x="1005.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S13</text>
-<text x="1079.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S14</text>
-<text x="1153.0" y="545" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S15</text>
-<path d="M635.0 172.5226551536992v-32" stroke="#087f5b"/>
-<text x="635.0" y="138.5226551536992" font-size="15" text-anchor="middle" font-weight="bold" fill="#182b3a">S08: 0.835311</text>
-<text x="1182" y="160.5226551536992" font-size="14" text-anchor="end" font-weight="normal" fill="#087f5b">Плато после S08</text>
-<text x="117.0" y="564" font-size="12" text-anchor="middle" font-weight="normal" fill="#64748b">baseline</text>
-<path d="M80 587h35" stroke="#64748b" stroke-width="3"/>
-<text x="123" y="592" font-size="14" text-anchor="start" font-weight="normal" fill="#182b3a">Train</text>
-<path d="M240 587h35" stroke="#285b87" stroke-width="3"/>
-<text x="283" y="592" font-size="14" text-anchor="start" font-weight="normal" fill="#182b3a">Public</text>
-<path d="M400 587h35" stroke="#087f5b" stroke-width="3"/>
-<text x="443" y="592" font-size="14" text-anchor="start" font-weight="normal" fill="#182b3a">Лучший public</text>
-<rect x="660" y="577" width="30" height="16" fill="#d5eee3"/>
-<text x="700" y="591" font-size="14" text-anchor="start" font-weight="normal" fill="#182b3a">Площадь AUC: S02–S15</text>
-<text x="80" y="624" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">S01 показан для сравнения. Каждый вариант занимает один шаг.</text>
+<text x="80" y="24" font-size="14" text-anchor="start" font-weight="normal" fill="#52657a">TEDS · увеличенный масштаб</text>
+<path d="M80 418.0H1190" stroke="#e0e7ed"/>
+<text x="68" y="423.0" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.66</text>
+<path d="M80 381.49999999999994H1190" stroke="#e0e7ed"/>
+<text x="68" y="386.49999999999994" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.68</text>
+<path d="M80 344.9999999999999H1190" stroke="#e0e7ed"/>
+<text x="68" y="349.9999999999999" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.70</text>
+<path d="M80 308.5000000000001H1190" stroke="#e0e7ed"/>
+<text x="68" y="313.5000000000001" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.72</text>
+<path d="M80 272.0H1190" stroke="#e0e7ed"/>
+<text x="68" y="277.0" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.74</text>
+<path d="M80 235.5H1190" stroke="#e0e7ed"/>
+<text x="68" y="240.5" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.76</text>
+<path d="M80 198.99999999999997H1190" stroke="#e0e7ed"/>
+<text x="68" y="203.99999999999997" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.78</text>
+<path d="M80 162.49999999999994H1190" stroke="#e0e7ed"/>
+<text x="68" y="167.49999999999994" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.80</text>
+<path d="M80 125.99999999999989H1190" stroke="#e0e7ed"/>
+<text x="68" y="130.9999999999999" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.82</text>
+<path d="M80 89.49999999999983H1190" stroke="#e0e7ed"/>
+<text x="68" y="94.49999999999983" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.84</text>
+<path d="M80 52.99999999999977H1190" stroke="#e0e7ed"/>
+<text x="68" y="57.99999999999977" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0.86</text>
+<path d="M80 53.0V418H1190" fill="none" stroke="#64748b"/>
+<polyline points="117.000,154.722 191.000,141.756 265.000,386.082 339.000,164.660 413.000,148.204 487.000,108.322 561.000,93.993 635.000,92.589 709.000,95.281 783.000,93.879 857.000,114.724 931.000,96.468 1005.000,94.722 1079.000,207.749 1153.000,114.436" fill="none" stroke="#64748b" stroke-width="2.3"/>
+<circle cx="117.000" cy="154.722" r="4" fill="#64748b"><title>S01 train: 0.804262</title></circle>
+<circle cx="191.000" cy="141.756" r="4" fill="#64748b"><title>S02 train: 0.811367</title></circle>
+<circle cx="265.000" cy="386.082" r="4" fill="#64748b"><title>S03 train: 0.677489</title></circle>
+<circle cx="339.000" cy="164.660" r="4" fill="#64748b"><title>S04 train: 0.798816</title></circle>
+<circle cx="413.000" cy="148.204" r="4" fill="#64748b"><title>S05 train: 0.807834</title></circle>
+<circle cx="487.000" cy="108.322" r="4" fill="#64748b"><title>S06 train: 0.829686</title></circle>
+<circle cx="561.000" cy="93.993" r="4" fill="#64748b"><title>S07 train: 0.837538</title></circle>
+<circle cx="635.000" cy="92.589" r="4" fill="#64748b"><title>S08 train: 0.838307</title></circle>
+<circle cx="709.000" cy="95.281" r="4" fill="#64748b"><title>S09 train: 0.836832</title></circle>
+<circle cx="783.000" cy="93.879" r="4" fill="#64748b"><title>S10 train: 0.837601</title></circle>
+<circle cx="857.000" cy="114.724" r="4" fill="#64748b"><title>S11 train: 0.826179</title></circle>
+<circle cx="931.000" cy="96.468" r="4" fill="#64748b"><title>S12 train: 0.836182</title></circle>
+<circle cx="1005.000" cy="94.722" r="4" fill="#64748b"><title>S13 train: 0.837139</title></circle>
+<circle cx="1079.000" cy="207.749" r="4" fill="#64748b"><title>S14 train: 0.775206</title></circle>
+<circle cx="1153.000" cy="114.436" r="4" fill="#64748b"><title>S15 train: 0.826336</title></circle>
+<polyline points="117.000,199.650 191.000,146.849 265.000,332.938 339.000,150.674 413.000,164.307 487.000,128.776 561.000,99.332 635.000,98.058 709.000,99.179 783.000,100.983 857.000,113.778 931.000,102.756 1005.000,99.299 1079.000,210.123 1153.000,134.631" fill="none" stroke="#285b87" stroke-width="2.3"/>
+<circle cx="117.000" cy="199.650" r="4" fill="#285b87"><title>S01 public: 0.779644</title></circle>
+<circle cx="191.000" cy="146.849" r="4" fill="#285b87"><title>S02 public: 0.808576</title></circle>
+<circle cx="265.000" cy="332.938" r="4" fill="#285b87"><title>S03 public: 0.706609</title></circle>
+<circle cx="339.000" cy="150.674" r="4" fill="#285b87"><title>S04 public: 0.806480</title></circle>
+<circle cx="413.000" cy="164.307" r="4" fill="#285b87"><title>S05 public: 0.799010</title></circle>
+<circle cx="487.000" cy="128.776" r="4" fill="#285b87"><title>S06 public: 0.818479</title></circle>
+<circle cx="561.000" cy="99.332" r="4" fill="#285b87"><title>S07 public: 0.834613</title></circle>
+<circle cx="635.000" cy="98.058" r="4" fill="#285b87"><title>S08 public: 0.835311</title></circle>
+<circle cx="709.000" cy="99.179" r="4" fill="#285b87"><title>S09 public: 0.834697</title></circle>
+<circle cx="783.000" cy="100.983" r="4" fill="#285b87"><title>S10 public: 0.833708</title></circle>
+<circle cx="857.000" cy="113.778" r="4" fill="#285b87"><title>S11 public: 0.826697</title></circle>
+<circle cx="931.000" cy="102.756" r="4" fill="#285b87"><title>S12 public: 0.832736</title></circle>
+<circle cx="1005.000" cy="99.299" r="4" fill="#285b87"><title>S13 public: 0.834631</title></circle>
+<circle cx="1079.000" cy="210.123" r="4" fill="#285b87"><title>S14 public: 0.773905</title></circle>
+<circle cx="1153.000" cy="134.631" r="4" fill="#285b87"><title>S15 public: 0.815271</title></circle>
+<path d="M80.000 199.650 H154.000 V146.849 H228.000 V146.849 H302.000 V146.849 H376.000 V146.849 H450.000 V128.776 H524.000 V99.332 H598.000 V98.058 H672.000 V98.058 H746.000 V98.058 H820.000 V98.058 H894.000 V98.058 H968.000 V98.058 H1042.000 V98.058 H1116.000 V98.058 H1190.000" stroke="#087f5b" stroke-width="3" fill="none"/>
+<text x="117.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S01</text>
+<text x="191.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S02</text>
+<text x="265.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S03</text>
+<text x="339.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S04</text>
+<text x="413.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S05</text>
+<text x="487.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S06</text>
+<text x="561.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S07</text>
+<text x="635.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S08</text>
+<text x="709.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S09</text>
+<text x="783.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S10</text>
+<text x="857.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S11</text>
+<text x="931.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S12</text>
+<text x="1005.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S13</text>
+<text x="1079.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S14</text>
+<text x="1153.0" y="442" font-size="13" text-anchor="middle" font-weight="normal" fill="#182b3a">S15</text>
+<path d="M635.0 93.05816013536827v-15" stroke="#087f5b"/>
+<text x="635.0" y="77.05816013536827" font-size="15" text-anchor="middle" font-weight="bold" fill="#182b3a">S08: 0.835311</text>
+<text x="1182" y="86.05816013536827" font-size="14" text-anchor="end" font-weight="normal" fill="#087f5b">Плато после S08</text>
+<path d="M80 474h35" stroke="#64748b" stroke-width="3"/>
+<text x="123" y="479" font-size="14" text-anchor="start" font-weight="normal" fill="#182b3a">Train</text>
+<path d="M240 474h35" stroke="#285b87" stroke-width="3"/>
+<text x="283" y="479" font-size="14" text-anchor="start" font-weight="normal" fill="#182b3a">Public</text>
+<path d="M400 474h35" stroke="#087f5b" stroke-width="3"/>
+<text x="443" y="479" font-size="14" text-anchor="start" font-weight="normal" fill="#182b3a">Лучший public</text>
+<text x="80" y="515" font-size="15" text-anchor="start" font-weight="normal" fill="#182b3a">AUC без S01 = 11.569880 · 14 шагов · шкала 0–1</text>
+<text x="68" y="545" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">1</text>
+<text x="68" y="665" font-size="14" text-anchor="end" font-weight="normal" fill="#182b3a">0</text>
+<rect x="154.000" y="562.971" width="74.000" height="97.029" fill="#d5eee3"/>
+<rect x="228.000" y="562.971" width="74.000" height="97.029" fill="#d5eee3"/>
+<rect x="302.000" y="562.971" width="74.000" height="97.029" fill="#d5eee3"/>
+<rect x="376.000" y="562.971" width="74.000" height="97.029" fill="#d5eee3"/>
+<rect x="450.000" y="561.783" width="74.000" height="98.217" fill="#d5eee3"/>
+<rect x="524.000" y="559.846" width="74.000" height="100.154" fill="#d5eee3"/>
+<rect x="598.000" y="559.763" width="74.000" height="100.237" fill="#d5eee3"/>
+<rect x="672.000" y="559.763" width="74.000" height="100.237" fill="#d5eee3"/>
+<rect x="746.000" y="559.763" width="74.000" height="100.237" fill="#d5eee3"/>
+<rect x="820.000" y="559.763" width="74.000" height="100.237" fill="#d5eee3"/>
+<rect x="894.000" y="559.763" width="74.000" height="100.237" fill="#d5eee3"/>
+<rect x="968.000" y="559.763" width="74.000" height="100.237" fill="#d5eee3"/>
+<rect x="1042.000" y="559.763" width="74.000" height="100.237" fill="#d5eee3"/>
+<rect x="1116.000" y="559.763" width="74.000" height="100.237" fill="#d5eee3"/>
+<path d="M80 540V660H1190" fill="none" stroke="#64748b"/>
+<path d="M154.000 562.971 H228.000 V562.971 H302.000 V562.971 H376.000 V562.971 H450.000 V561.783 H524.000 V559.846 H598.000 V559.763 H672.000 V559.763 H746.000 V559.763 H820.000 V559.763 H894.000 V559.763 H968.000 V559.763 H1042.000 V559.763 H1116.000 V559.763 H1190.000" stroke="#087f5b" stroke-width="2" fill="none"/>
+<text x="117.0" y="682" font-size="12" text-anchor="middle" font-weight="normal" fill="#64748b">S01 вне AUC</text>
+<text x="228.0" y="682" font-size="13" text-anchor="start" font-weight="normal" fill="#182b3a">S02–S15: каждый вариант занимает один шаг</text>
 </g>
 </svg>

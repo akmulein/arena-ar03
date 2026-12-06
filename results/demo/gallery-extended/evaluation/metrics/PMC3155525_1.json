@@ -17,6 +17,5 @@
   "detection_recall": 1.0,
   "detection_f1": 1.0,
   "recognition_error": false,
-  "runner_seconds": 5.731822375208139,
   "answer_sha256": "b2e03522f0f66c9d4f3fd85c6ddf4d36b6ccbbfe1d459e416f263644910bdc43"
 }

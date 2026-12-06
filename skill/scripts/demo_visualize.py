@@ -222,10 +222,10 @@ def render(images, evaluation):
     metric_svg(figures / "demo-metrics.svg", pages)
     fields = ["image_id", *(key for key, _ in FIELDS), "valid", "cell_correct",
               "cell_predicted", "cell_true", "numeric_correct", "numeric_total",
-              "detection_tp", "detection_fp", "detection_fn", "recognition_error",
-              "runner_seconds"]
+              "detection_tp", "detection_fp", "detection_fn", "recognition_error"]
     with (evaluation / "metrics.csv").open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=fields, extrasaction="ignore")
+        writer = csv.DictWriter(stream, fieldnames=fields, extrasaction="ignore",
+                                lineterminator="\n")
         writer.writeheader()
         writer.writerows(pages)
     headers = ["Page", *(name for _, name in FIELDS)]

@@ -70,3 +70,6 @@ def test_nine_demo_pages_and_report_assets():
         assert list((run / "figures").glob(f"{page}-table-*.svg"))
     assert (run / "report.html").is_file()
     assert (run / "report.md").is_file()
+    assert all("runner_seconds" not in row for row in metrics["pages"])
+    assert "runner_seconds" not in (run / "metrics.csv").read_text().splitlines()[0]
+    assert "private_runner_seconds_per_page" not in (CAMPAIGN / "results.csv").read_text().splitlines()[0]

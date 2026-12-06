@@ -67,7 +67,7 @@ def recognize(image, output, *, runner):
     with output.open("x") as target:
         json.dump(answer, target, ensure_ascii=False, allow_nan=False, indent=2)
         target.write("\n")
-    return {**summary, "runner_seconds": result.wall_seconds, "output": str(output)}
+    return {**summary, "output": str(output)}
 
 
 def main():

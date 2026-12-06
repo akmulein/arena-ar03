@@ -43,6 +43,18 @@ def test_arena_is_importable_as_an_installed_dependency():
     assert Path(result.stdout.strip()).resolve() == ROOT / "arena/evaluator/__init__.py"
 
 
+def test_researcher_image_uses_locked_python_environment():
+    dockerfile = (ROOT / "case/deploy/container.Dockerfile").read_text()
+    assert "uv sync --frozen --no-dev --no-install-project" in dockerfile
+    assert "PATH=/opt/arena/.venv/bin:$PATH" in dockerfile
+
+
+def test_researcher_proxy_has_no_external_allowlist():
+    config = (ROOT / "case/deploy/squid.conf").read_text()
+    assert "http_access deny all" in config
+    assert not any(line.startswith("http_access allow ") for line in config.splitlines())
+
+
 @pytest.mark.parametrize("dockerfile,allowed", [
     ("arena/Dockerfile", {
         "pyproject.toml", "uv.lock", "arena/evaluator/example.py", "arena/runner/main.py",

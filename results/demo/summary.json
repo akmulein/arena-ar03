@@ -13,7 +13,6 @@
         "tables": 2,
         "cells": 92,
         "nonempty_cells": 84,
-        "runner_seconds": 11.388193000108004,
         "output": "answers/PMC4967509_3.json"
       }
     },
@@ -25,7 +24,6 @@
         "tables": 1,
         "cells": 112,
         "nonempty_cells": 112,
-        "runner_seconds": 11.271179917035624,
         "output": "answers/PMC4608101_2.json"
       }
     }

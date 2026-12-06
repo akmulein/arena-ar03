@@ -108,7 +108,7 @@ def test_fresh_mode_calls_existing_s08_cli_for_both_pages(benchmark, tmp_path, m
         calls.append(args[1].stem)
         args[3].write_text(json.dumps({"prediction": {"tables": []},
                                        "detections": [], "error": None}))
-        return {"runner_seconds": 1.25}
+        return {"valid": True}
 
     monkeypatch.setattr(benchmark, "command_json", fake_command)
     result = benchmark.run(SimpleNamespace(
@@ -117,4 +117,4 @@ def test_fresh_mode_calls_existing_s08_cli_for_both_pages(benchmark, tmp_path, m
     ))
     assert calls == list(benchmark.PAGES)
     assert result["mode"] == "fresh_s08"
-    assert all(row["runner_seconds"] == 1.25 for row in result["pages"])
+    assert all("runner_seconds" not in row for row in result["pages"])

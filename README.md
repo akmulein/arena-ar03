@@ -25,7 +25,7 @@ S08 находит таблицы, восстанавливает строки, 
 
 - [docs/domain.md](docs/domain.md) — задача и классические подходы.
 - [docs/arena.md](docs/arena.md) — Arena, роли, протоколы и границы доступа.
-- [docs/evolution.md](docs/evolution.md) — анализ мутаций, тупиков и вклада компонентов.
+- [docs/evolution.md](docs/evolution.md) — подробное описание S01–S15, разбор мутаций, тупиков и вклада компонентов.
 - [docs/solution.md](docs/solution.md) — алгоритм S08 и характерные ошибки.
 - [docs/adr/](docs/adr) — инженерные решения и альтернативы.
 - [case/](case/README.md) — кейс, данные, метрика, кампания и baseline.

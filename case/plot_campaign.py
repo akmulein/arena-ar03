@@ -46,30 +46,25 @@ def quality_curve(rows):
 def evolution(rows):
     best = quality_curve(rows)
     area = sum(best[1:])
-    width, height = 1240, 650
-    x0, y0, plot_w, plot_h = 80, 520, 1110, 410
+    width, height = 1240, 700
+    x0, y0, plot_w, plot_h = 80, 418, 1110, 365
     dx = plot_w / len(rows)
+    lo, hi = .66, .86
 
     def x(i):
         return x0 + (i + .5) * dx
 
     def y(value):
-        return y0 - value * plot_h
+        return y0 - (value - lo) / (hi - lo) * plot_h
 
-    body = [text(32, 35, "Эволюция качества и public AUC", 25, weight="bold"),
-            text(32, 60, "Фактические оценки и лучший public к каждому предложению", 15),
-            text(32, 84, f"AUC без S01 = {area:.6f} (14 шагов), среднее = {area/14:.6f}", 15)]
-    for n in range(6):
-        value = n / 5
+    body = [text(80, 24, "TEDS · увеличенный масштаб", 14, color="#52657a")]
+    for n in range(11):
+        value = lo + n * .02
         yy = y(value)
         body += [f'<path d="M{x0} {yy}H{x0+plot_w}" stroke="#e0e7ed"/>',
-                 text(x0 - 12, yy + 5, f"{value:.1f}", anchor="end")]
-    # Proposal i owns a unit interval. S01 is a reference, not part of the area.
-    for i in range(1, len(rows)):
-        body.append(f'<rect x="{x0+i*dx:.3f}" y="{y(best[i]):.3f}" '
-                    f'width="{dx:.3f}" height="{best[i]*plot_h:.3f}" fill="#d5eee3"/>')
-    body += [f'<path d="M{x0} {y(1)}V{y0}H{x0+plot_w}" fill="none" stroke="#64748b"/>',
-             text(20, 106, "TEDS", 13)]
+                 text(x0 - 12, yy + 5, f"{value:.2f}", anchor="end")]
+    body.append(f'<path d="M{x0} {y(hi)}V{y0}H{x0+plot_w}" '
+                'fill="none" stroke="#64748b"/>')
     for split, color in (("train", "#64748b"), ("public", "#285b87")):
         coords = " ".join(f"{x(i):.3f},{y(row[split]['score']):.3f}"
                           for i, row in enumerate(rows))
@@ -80,27 +75,41 @@ def evolution(rows):
             body.append(f'<circle cx="{x(i):.3f}" cy="{y(score):.3f}" r="4" '
                         f'fill="{color}"><title>{row["solution_id"]} {split}: '
                         f'{score:.6f}</title></circle>')
-    step = f'M{x0+dx:.3f} {y(best[1]):.3f}'
-    for i in range(1, len(rows)):
+    step = f'M{x0:.3f} {y(best[0]):.3f}'
+    for i in range(len(rows)):
         step += f' H{x0+(i+1)*dx:.3f}'
         if i + 1 < len(rows):
             step += f' V{y(best[i+1]):.3f}'
     body.append(f'<path d="{step}" stroke="#087f5b" stroke-width="3" fill="none"/>')
     for i, row in enumerate(rows):
-        body.append(text(x(i), y0 + 25, row["solution_id"], 13, "middle"))
+        body.append(text(x(i), y0 + 24, row["solution_id"], 13, "middle"))
     winner = max(range(len(rows)), key=lambda i: rows[i]["public"]["score"])
-    body += [f'<path d="M{x(winner)} {y(best[winner])-5}v-32" stroke="#087f5b"/>',
-             text(x(winner), y(best[winner])-39,
+    body += [f'<path d="M{x(winner)} {y(best[winner])-5}v-15" stroke="#087f5b"/>',
+             text(x(winner), y(best[winner])-21,
                   f"{rows[winner]['solution_id']}: {best[winner]:.6f}", 15, "middle", "bold"),
-             text(x0+plot_w-8, y(best[-1])-17, "Плато после S08", 14, "end", color="#087f5b"),
-             text(x(0), y0 + 44, "baseline", 12, "middle", color="#64748b")]
+             text(x0+plot_w-8, y(best[-1])-12, "Плато после S08", 14, "end", color="#087f5b")]
     for xx, name, color in [(80, "Train", "#64748b"), (240, "Public", "#285b87"),
                             (400, "Лучший public", "#087f5b")]:
-        body += [f'<path d="M{xx} 587h35" stroke="{color}" stroke-width="3"/>',
-                 text(xx+43, 592, name)]
-    body += ['<rect x="660" y="577" width="30" height="16" fill="#d5eee3"/>',
-             text(700, 591, "Площадь AUC: S02–S15"),
-             text(80, 624, "S01 показан для сравнения. Каждый вариант занимает один шаг.", 13)]
+        body += [f'<path d="M{xx} 474h35" stroke="{color}" stroke-width="3"/>',
+                 text(xx+43, 479, name)]
+    # The inset uses the entire 0–1 scale, so the shaded area represents actual AUC.
+    inset_y, inset_h = 660, 120
+    body += [text(x0, 515, f"AUC без S01 = {area:.6f} · 14 шагов · шкала 0–1", 15),
+             text(x0-12, inset_y-inset_h+5, "1", anchor="end"),
+             text(x0-12, inset_y+5, "0", anchor="end")]
+    for i in range(1, len(rows)):
+        body.append(f'<rect x="{x0+i*dx:.3f}" y="{inset_y-best[i]*inset_h:.3f}" '
+                    f'width="{dx:.3f}" height="{best[i]*inset_h:.3f}" fill="#d5eee3"/>')
+    body.append(f'<path d="M{x0} {inset_y-inset_h}V{inset_y}H{x0+plot_w}" '
+                'fill="none" stroke="#64748b"/>')
+    step = f'M{x0+dx:.3f} {inset_y-best[1]*inset_h:.3f}'
+    for i in range(1, len(rows)):
+        step += f' H{x0+(i+1)*dx:.3f}'
+        if i + 1 < len(rows):
+            step += f' V{inset_y-best[i+1]*inset_h:.3f}'
+    body.append(f'<path d="{step}" stroke="#087f5b" stroke-width="2" fill="none"/>')
+    body += [text(x(0), 682, "S01 вне AUC", 12, "middle", color="#64748b"),
+             text(x0+2*dx, 682, "S02–S15: каждый вариант занимает один шаг", 13)]
     return svg(width, height, body)
 
 

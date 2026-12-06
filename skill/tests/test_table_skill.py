@@ -46,7 +46,7 @@ def test_skill_invokes_frozen_s08_and_persists_its_actual_answer(skill, tmp_path
         "version": "ar03-page-v1", "image_base64": "c3ludGhldGljIGltYWdlIGJ5dGVz",
     }, {})]
     assert json.loads(output.read_text()) == answer()
-    assert result["tables"] == 1 and result["runner_seconds"] == 1.25
+    assert result["tables"] == 1 and "runner_seconds" not in result
 
 
 @pytest.mark.parametrize("change", ["error", "overlap", "hole", "empty"])
